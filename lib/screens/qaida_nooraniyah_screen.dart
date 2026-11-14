@@ -1992,11 +1992,11 @@ const List<QaidaPage> _kQaidaPages = [
             QaidaSegment('طۡ', _kGreen),
             QaidaSegment('شَ', _kBlue)
           ]),
-          QaidaCell(text: 'سَعۡىُ'),
+          QaidaCell(text: 'سَعۡىَ'),
           QaidaCell(segments: [
             QaidaSegment('كُ', _kBlue),
             QaidaSegment('نۡ', _kRed),
-            QaidaSegment('تُ', _kBlue)
+            QaidaSegment('تَ', _kBlue)
           ]),
         ],
       ),
@@ -2091,7 +2091,7 @@ const List<QaidaPage> _kQaidaPages = [
           QaidaCell(text: 'مِسۡكٌ', color: _kBlue),
           QaidaCell(text: 'نَخۡلًا'),
           QaidaCell(text: 'نَشۡطًا', color: _kBlue),
-          QaidaCell(text: 'نَفۡسٍ'),
+          QaidaCell(text: 'نَفْسٌ'),
           QaidaCell(segments: [
             QaidaSegment('نَ', _kBlue),
             QaidaSegment('قۡ', _kGreen),
@@ -2226,9 +2226,9 @@ const List<QaidaPage> _kQaidaPages = [
           QaidaCell(text: 'تَرۡهَقُ'),
           QaidaCell(text: 'تَعۡرِفُ', color: _kBlue),
           QaidaCell(segments: [
-            QaidaSegment('أُ'),
+            QaidaSegment('أَ'),
             QaidaSegment('قۡ', _kGreen),
-            QaidaSegment('سِمُ')
+            QaidaSegment('سَمَ')
           ]),
         ],
       ),
@@ -2247,7 +2247,7 @@ const List<QaidaPage> _kQaidaPages = [
             QaidaSegment('فَخُ', _kBlue)
           ]),
           QaidaCell(segments: [
-            QaidaSegment('يُ'),
+            QaidaSegment('يَ'),
             QaidaSegment('نۡ', _kRed),
             QaidaSegment('قَلِبُ')
           ]),
@@ -2270,12 +2270,8 @@ const List<QaidaPage> _kQaidaPages = [
       QaidaRow(
         cells: [
           QaidaCell(text: 'نُصِبَتۡ'),
-          QaidaCell(text: 'أَثۡرَنَ', color: _kBlue),
-          QaidaCell(segments: [
-            QaidaSegment('وَسَ'),
-            QaidaSegment('طۡ', _kGreen),
-            QaidaSegment('نَ')
-          ]),
+          QaidaCell(text: 'أَثۡرًا', color: _kBlue),
+          QaidaCell(text: 'وَسَطًا'),
           QaidaCell(text: 'فَرَغۡتَ', color: _kBlue),
           QaidaCell(text: 'تَأۡتُونَ'),
         ],
@@ -2284,7 +2280,7 @@ const List<QaidaPage> _kQaidaPages = [
       // Row 8 (4 items)
       QaidaRow(
         cells: [
-          QaidaCell(text: 'يَسۡقُونَ'),
+          QaidaCell(text: 'يُسۡقَوْنَ'),
           QaidaCell(text: 'يَفۡعَلُونَ', color: _kBlue),
           QaidaCell(text: 'يَعۡمَلُونَ'),
           QaidaCell(text: 'يَعۡلَمُونَ', color: _kBlue),

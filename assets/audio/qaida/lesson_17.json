@@ -1,0 +1,760 @@
+{
+  "lesson_id": "lesson_17",
+  "audio_source": "100% Pure Adobe Enhanced",
+  "pause_between_clips_ms": 650,
+  "total_grid_boxes": 41,
+  "total_audio_items": 43,
+  "duration_sec": 1296.64,
+  "grid_boxes": [
+    {
+      "grid_box_number": 1,
+      "tahaajji_text": "تهجئة ونطق جَزَآءً",
+      "direct_text": "جَزَآءً",
+      "single_tap_start_ms": 17957,
+      "single_tap_end_ms": 30702,
+      "tahaajji_sequence_end_ms": 30702,
+      "direct_only_start_ms": 17957,
+      "direct_only_end_ms": 30702,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 2,
+      "tahaajji_text": "تهجئة ونطق ٱلۡمَلَآئِكَةُ",
+      "direct_text": "ٱلۡمَلَآئِكَةُ",
+      "single_tap_start_ms": 32316,
+      "single_tap_end_ms": 54006,
+      "tahaajji_sequence_end_ms": 54006,
+      "direct_only_start_ms": 32316,
+      "direct_only_end_ms": 54006,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 3,
+      "tahaajji_text": "تهجئة ونطق إِنَّآ أَعۡطَيۡنَٰكَ",
+      "direct_text": "إِنَّآ أَعۡطَيۡنَٰكَ",
+      "single_tap_start_ms": 55288,
+      "single_tap_end_ms": 93258,
+      "tahaajji_sequence_end_ms": 93258,
+      "direct_only_start_ms": 55288,
+      "direct_only_end_ms": 93258,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 4,
+      "tahaajji_text": "تهجئة ونطق إِلَيۡنَآ",
+      "direct_text": "إِلَيۡنَآ",
+      "single_tap_start_ms": 95165,
+      "single_tap_end_ms": 105520,
+      "tahaajji_sequence_end_ms": 105520,
+      "direct_only_start_ms": 95165,
+      "direct_only_end_ms": 105520,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 5,
+      "tahaajji_text": "تهجئة ونطق إِيَابَهُمۡ",
+      "direct_text": "إِيَابَهُمۡ",
+      "single_tap_start_ms": 107452,
+      "single_tap_end_ms": 129267,
+      "tahaajji_sequence_end_ms": 129267,
+      "direct_only_start_ms": 107452,
+      "direct_only_end_ms": 129267,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 6,
+      "tahaajji_text": "تهجئة ونطق خَيۡرٗا يَرَهُۥ",
+      "direct_text": "خَيۡرٗا يَرَهُۥ",
+      "single_tap_start_ms": 130624,
+      "single_tap_end_ms": 146444,
+      "tahaajji_sequence_end_ms": 146444,
+      "direct_only_start_ms": 130624,
+      "direct_only_end_ms": 146444,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 7,
+      "tahaajji_text": "تهجئة ونطق شَرّٗا يَرَهُۥ",
+      "direct_text": "شَرّٗا يَرَهُۥ",
+      "single_tap_start_ms": 147192,
+      "single_tap_end_ms": 172037,
+      "tahaajji_sequence_end_ms": 172037,
+      "direct_only_start_ms": 147192,
+      "direct_only_end_ms": 172037,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 8,
+      "tahaajji_text": "تهجئة ونطق مِيقَٰتٗا",
+      "direct_text": "مِيقَٰتٗا",
+      "single_tap_start_ms": 173249,
+      "single_tap_end_ms": 187454,
+      "tahaajji_sequence_end_ms": 187454,
+      "direct_only_start_ms": 173249,
+      "direct_only_end_ms": 187454,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 9,
+      "tahaajji_text": "تهجئة ونطق يَوۡمَ",
+      "direct_text": "يَوۡمَ",
+      "single_tap_start_ms": 191130,
+      "single_tap_end_ms": 198785,
+      "tahaajji_sequence_end_ms": 198785,
+      "direct_only_start_ms": 191130,
+      "direct_only_end_ms": 198785,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 10,
+      "tahaajji_text": "تهجئة ونطق فَمَن يَعۡمَلۡ",
+      "direct_text": "فَمَن يَعۡمَلۡ",
+      "single_tap_start_ms": 202943,
+      "single_tap_end_ms": 217188,
+      "tahaajji_sequence_end_ms": 217188,
+      "direct_only_start_ms": 202943,
+      "direct_only_end_ms": 217188,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 11,
+      "tahaajji_text": "تهجئة ونطق يَوۡمَئِذٍ يَصۡدُرُ",
+      "direct_text": "يَوۡمَئِذٍ يَصۡدُرُ",
+      "single_tap_start_ms": 221259,
+      "single_tap_end_ms": 244239,
+      "tahaajji_sequence_end_ms": 244239,
+      "direct_only_start_ms": 221259,
+      "direct_only_end_ms": 244239,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 12,
+      "tahaajji_text": "تهجئة ونطق ٱلنَّاسُ",
+      "direct_text": "ٱلنَّاسُ",
+      "single_tap_start_ms": 246171,
+      "single_tap_end_ms": 262221,
+      "tahaajji_sequence_end_ms": 262221,
+      "direct_only_start_ms": 246171,
+      "direct_only_end_ms": 262221,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 13,
+      "tahaajji_text": "تهجئة ونطق مِن رَّبِّكَ",
+      "direct_text": "مِن رَّبِّكَ",
+      "single_tap_start_ms": 270631,
+      "single_tap_end_ms": 281576,
+      "tahaajji_sequence_end_ms": 281576,
+      "direct_only_start_ms": 270631,
+      "direct_only_end_ms": 281576,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 14,
+      "tahaajji_text": "تهجئة ونطق رَّسُولٌ مِّنَ ٱللَّهِ",
+      "direct_text": "رَّسُولٌ مِّنَ ٱللَّهِ",
+      "single_tap_start_ms": 282684,
+      "single_tap_end_ms": 306359,
+      "tahaajji_sequence_end_ms": 306359,
+      "direct_only_start_ms": 282684,
+      "direct_only_end_ms": 306359,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 15,
+      "tahaajji_text": "تهجئة ونطق صُحُفٗا مُّطَهَّرَةٗ",
+      "direct_text": "صُحُفٗا مُّطَهَّرَةٗ",
+      "single_tap_start_ms": 307821,
+      "single_tap_end_ms": 329261,
+      "tahaajji_sequence_end_ms": 329261,
+      "direct_only_start_ms": 307821,
+      "direct_only_end_ms": 329261,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 16,
+      "tahaajji_text": "تهجئة ونطق صَفّٗا لَّا يَتَكَلَّمُونَ",
+      "direct_text": "صَفّٗا لَّا يَتَكَلَّمُونَ",
+      "single_tap_start_ms": 400000,
+      "single_tap_end_ms": 444800,
+      "tahaajji_sequence_end_ms": 444800,
+      "direct_only_start_ms": 400000,
+      "direct_only_end_ms": 444800,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 استبعاد 61 ثانية كاملة من التكرار القديم لبوكس 15 والحوارات الجانبية وضبط البوكس على التلاوة الصافية"
+    },
+    {
+      "grid_box_number": 17,
+      "tahaajji_text": "تهجئة ونطق قُلُوبٌ يَوۡمَئِذٍ وَاجِفَةٌ أَبۡصَٰرُهَا",
+      "direct_text": "قُلُوبٌ يَوۡمَئِذٍ وَاجِفَةٌ أَبۡصَٰرُهَا",
+      "single_tap_start_ms": 446961,
+      "single_tap_end_ms": 502376,
+      "tahaajji_sequence_end_ms": 502376,
+      "direct_only_start_ms": 446961,
+      "direct_only_end_ms": 502376,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 18,
+      "tahaajji_text": "تهجئة ونطق سِرَاجٗا",
+      "direct_text": "سِرَاجٗا",
+      "single_tap_start_ms": 505505,
+      "single_tap_end_ms": 517850,
+      "tahaajji_sequence_end_ms": 517850,
+      "direct_only_start_ms": 505505,
+      "direct_only_end_ms": 517850,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 19,
+      "tahaajji_text": "تهجئة ونطق وَهَّاجٗا",
+      "direct_text": "وَهَّاجٗا",
+      "single_tap_start_ms": 518446,
+      "single_tap_end_ms": 529236,
+      "tahaajji_sequence_end_ms": 529236,
+      "direct_only_start_ms": 518446,
+      "direct_only_end_ms": 529236,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 20,
+      "tahaajji_text": "تهجئة ونطق وَأَنزَلۡنَا",
+      "direct_text": "وَأَنزَلۡنَا",
+      "single_tap_start_ms": 530479,
+      "single_tap_end_ms": 559444,
+      "tahaajji_sequence_end_ms": 559444,
+      "direct_only_start_ms": 530479,
+      "direct_only_end_ms": 559444,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 21,
+      "tahaajji_text": "تهجئة ونطق أَكۡلٗا لَّمّٗا",
+      "direct_text": "أَكۡلٗا لَّمّٗا",
+      "single_tap_start_ms": 560715,
+      "single_tap_end_ms": 604945,
+      "tahaajji_sequence_end_ms": 604945,
+      "direct_only_start_ms": 560715,
+      "direct_only_end_ms": 604945,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 22,
+      "tahaajji_text": "تهجئة ونطق وَتُحِبُّونَ",
+      "direct_text": "وَتُحِبُّونَ",
+      "single_tap_start_ms": 606048,
+      "single_tap_end_ms": 623568,
+      "tahaajji_sequence_end_ms": 623568,
+      "direct_only_start_ms": 606048,
+      "direct_only_end_ms": 623568,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 23,
+      "tahaajji_text": "تهجئة ونطق ٱلۡمَالَ حُبّٗا جَمّٗا",
+      "direct_text": "ٱلۡمَالَ حُبّٗا جَمّٗا",
+      "single_tap_start_ms": 624744,
+      "single_tap_end_ms": 642009,
+      "tahaajji_sequence_end_ms": 642009,
+      "direct_only_start_ms": 624744,
+      "direct_only_end_ms": 642009,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 24,
+      "tahaajji_text": "تهجئة ونطق غُثَآءً أَحۡوَىٰ",
+      "direct_text": "غُثَآءً أَحۡوَىٰ",
+      "single_tap_start_ms": 646612,
+      "single_tap_end_ms": 669137,
+      "tahaajji_sequence_end_ms": 669137,
+      "direct_only_start_ms": 646612,
+      "direct_only_end_ms": 669137,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 25,
+      "tahaajji_text": "تهجئة ونطق مُعۡتَدٍ",
+      "direct_text": "مُعۡتَدٍ",
+      "single_tap_start_ms": 670410,
+      "single_tap_end_ms": 680730,
+      "tahaajji_sequence_end_ms": 680730,
+      "direct_only_start_ms": 670410,
+      "direct_only_end_ms": 680730,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 26,
+      "tahaajji_text": "تهجئة ونطق أَثِيمٍ إِذَا تُتۡلَىٰ",
+      "direct_text": "أَثِيمٍ إِذَا تُتۡلَىٰ",
+      "single_tap_start_ms": 682317,
+      "single_tap_end_ms": 723842,
+      "tahaajji_sequence_end_ms": 723842,
+      "direct_only_start_ms": 682317,
+      "direct_only_end_ms": 723842,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 27,
+      "tahaajji_text": "تهجئة ونطق نَارًا حَامِيَةً تُسۡقَىٰ مِنۡ عَيۡنٍ ءَانِيَةٍ",
+      "direct_text": "نَارًا حَامِيَةً تُسۡقَىٰ مِنۡ عَيۡنٍ ءَانِيَةٍ",
+      "single_tap_start_ms": 727574,
+      "single_tap_end_ms": 810519,
+      "tahaajji_sequence_end_ms": 810519,
+      "direct_only_start_ms": 727574,
+      "direct_only_end_ms": 810519,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 28,
+      "tahaajji_text": "تهجئة ونطق مَّن بَخِلَ",
+      "direct_text": "مَّن بَخِلَ",
+      "single_tap_start_ms": 815170,
+      "single_tap_end_ms": 827585,
+      "tahaajji_sequence_end_ms": 827585,
+      "direct_only_start_ms": 815170,
+      "direct_only_end_ms": 827585,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 29,
+      "tahaajji_text": "تهجئة ونطق لَيُنۢبَذَنَّ",
+      "direct_text": "لَيُنۢبَذَنَّ",
+      "single_tap_start_ms": 829001,
+      "single_tap_end_ms": 857606,
+      "tahaajji_sequence_end_ms": 857606,
+      "direct_only_start_ms": 829001,
+      "direct_only_end_ms": 857606,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 30,
+      "tahaajji_text": "تهجئة ونطق مِنۢ بَعۡدِ",
+      "direct_text": "مِنۢ بَعۡدِ",
+      "single_tap_start_ms": 858733,
+      "single_tap_end_ms": 881798,
+      "tahaajji_sequence_end_ms": 881798,
+      "direct_only_start_ms": 858733,
+      "direct_only_end_ms": 881798,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 31,
+      "tahaajji_text": "تهجئة ونطق مِنۢ بَيۡنِ ٱلصُّلۡبِ",
+      "direct_text": "مِنۢ بَيۡنِ ٱلصُّلۡبِ",
+      "single_tap_start_ms": 883757,
+      "single_tap_end_ms": 895542,
+      "tahaajji_sequence_end_ms": 895542,
+      "direct_only_start_ms": 883757,
+      "direct_only_end_ms": 895542,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 32,
+      "tahaajji_text": "تهجئة ونطق لَنَسۡفَعَۢا",
+      "direct_text": "لَنَسۡفَعَۢا",
+      "single_tap_start_ms": 896466,
+      "single_tap_end_ms": 918661,
+      "tahaajji_sequence_end_ms": 918661,
+      "direct_only_start_ms": 896466,
+      "direct_only_end_ms": 918661,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 33,
+      "tahaajji_text": "تهجئة ونطق بِٱلنَّاصِيَةِ",
+      "direct_text": "بِٱلنَّاصِيَةِ",
+      "single_tap_start_ms": 919564,
+      "single_tap_end_ms": 936339,
+      "tahaajji_sequence_end_ms": 936339,
+      "direct_only_start_ms": 919564,
+      "direct_only_end_ms": 936339,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 34,
+      "tahaajji_text": "تهجئة ونطق بِذَنۢبِهِمۡ",
+      "direct_text": "بِذَنۢبِهِمۡ",
+      "single_tap_start_ms": 937953,
+      "single_tap_end_ms": 953638,
+      "tahaajji_sequence_end_ms": 953638,
+      "direct_only_start_ms": 937953,
+      "direct_only_end_ms": 953638,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 35,
+      "tahaajji_text": "تهجئة ونطق مُّطَهَّرَةٍۭ بِأَيۡدِى سَفَرَةٍ كِرَامٍۭ بَرَرَةٍ",
+      "direct_text": "مُّطَهَّرَةٍۭ بِأَيۡدِى سَفَرَةٍ كِرَامٍۭ بَرَرَةٍ",
+      "single_tap_start_ms": 954548,
+      "single_tap_end_ms": 1038088,
+      "tahaajji_sequence_end_ms": 1038088,
+      "direct_only_start_ms": 954548,
+      "direct_only_end_ms": 1038088,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 36,
+      "tahaajji_text": "تهجئة ونطق هُمۡ فِيهَا",
+      "direct_text": "هُمۡ فِيهَا",
+      "single_tap_start_ms": 1041431,
+      "single_tap_end_ms": 1055356,
+      "tahaajji_sequence_end_ms": 1055356,
+      "direct_only_start_ms": 1041431,
+      "direct_only_end_ms": 1055356,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 37,
+      "tahaajji_text": "تهجئة ونطق لَكُمۡ دِينُكُمۡ وَلِىَ دِينِ",
+      "direct_text": "لَكُمۡ دِينُكُمۡ وَلِىَ دِينِ",
+      "single_tap_start_ms": 1056666,
+      "single_tap_end_ms": 1108096,
+      "tahaajji_sequence_end_ms": 1108096,
+      "direct_only_start_ms": 1056666,
+      "direct_only_end_ms": 1108096,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 38,
+      "tahaajji_text": "تهجئة ونطق إِنَّ رَبَّهُم بِهِمۡ",
+      "direct_text": "إِنَّ رَبَّهُم بِهِمۡ",
+      "single_tap_start_ms": 1110845,
+      "single_tap_end_ms": 1149070,
+      "tahaajji_sequence_end_ms": 1149070,
+      "direct_only_start_ms": 1110845,
+      "direct_only_end_ms": 1149070,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 39,
+      "tahaajji_text": "تهجئة ونطق تَرۡمِيهِم بِحِجَارَةٍ",
+      "direct_text": "تَرۡمِيهِم بِحِجَارَةٍ",
+      "single_tap_start_ms": 1149680,
+      "single_tap_end_ms": 1187525,
+      "tahaajji_sequence_end_ms": 1187525,
+      "direct_only_start_ms": 1149680,
+      "direct_only_end_ms": 1187525,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 40,
+      "tahaajji_text": "تهجئة ونطق لَهُم مَّايَشَآءُونَ",
+      "direct_text": "لَهُم مَّايَشَآءُونَ",
+      "single_tap_start_ms": 1192165,
+      "single_tap_end_ms": 1230125,
+      "tahaajji_sequence_end_ms": 1230125,
+      "direct_only_start_ms": 1192165,
+      "direct_only_end_ms": 1230125,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 تطبيق هوامش منع بتر الحروف الرخوة والهمس والمدود (+220ms/+180ms)"
+    },
+    {
+      "grid_box_number": 41,
+      "tahaajji_text": "تهجئة ونطق مِّمۡ ٱللَّهُمَّ",
+      "direct_text": "مِّمۡ ٱللَّهُمَّ",
+      "single_tap_start_ms": 1232681,
+      "single_tap_end_ms": 1271500,
+      "tahaajji_sequence_end_ms": 1271500,
+      "direct_only_start_ms": 1232681,
+      "direct_only_end_ms": 1271500,
+      "has_combo_or_direct": false,
+      "ai_edited": true,
+      "ai_note": "🎯 ضبط نهاية البوكس الأخير بدقة واستبعاد الحوارات الختامية في نهاية التسجيل"
+    }
+  ],
+  "items": [
+    {
+      "start_ms": 8800,
+      "end_ms": 11960,
+      "arabic_text": "الدرس السابع عشر"
+    },
+    {
+      "start_ms": 11900,
+      "end_ms": 16100,
+      "arabic_text": "تدريبات على ما سبق"
+    },
+    {
+      "start_ms": 18237,
+      "end_ms": 30458,
+      "arabic_text": "جَزَآءً"
+    },
+    {
+      "start_ms": 32591,
+      "end_ms": 53763,
+      "arabic_text": "ٱلۡمَلَآئِكَةُ"
+    },
+    {
+      "start_ms": 55563,
+      "end_ms": 93013,
+      "arabic_text": "إِنَّآ أَعۡطَيۡنَٰكَ"
+    },
+    {
+      "start_ms": 95440,
+      "end_ms": 105280,
+      "arabic_text": "إِلَيۡنَآ"
+    },
+    {
+      "start_ms": 107727,
+      "end_ms": 129010,
+      "arabic_text": "إِيَابَهُمۡ"
+    },
+    {
+      "start_ms": 130904,
+      "end_ms": 146199,
+      "arabic_text": "خَيۡرٗا يَرَهُۥ"
+    },
+    {
+      "start_ms": 147467,
+      "end_ms": 171791,
+      "arabic_text": "شَرّٗا يَرَهُۥ"
+    },
+    {
+      "start_ms": 173524,
+      "end_ms": 187203,
+      "arabic_text": "مِيقَٰتٗا"
+    },
+    {
+      "start_ms": 191410,
+      "end_ms": 198541,
+      "arabic_text": "يَوۡمَ"
+    },
+    {
+      "start_ms": 203218,
+      "end_ms": 216944,
+      "arabic_text": "فَمَن يَعۡمَلۡ"
+    },
+    {
+      "start_ms": 221534,
+      "end_ms": 243981,
+      "arabic_text": "يَوۡمَئِذٍ يَصۡدُرُ"
+    },
+    {
+      "start_ms": 246441,
+      "end_ms": 261975,
+      "arabic_text": "ٱلنَّاسُ"
+    },
+    {
+      "start_ms": 267906,
+      "end_ms": 281332,
+      "arabic_text": "مِن رَّبِّكَ"
+    },
+    {
+      "start_ms": 282989,
+      "end_ms": 306117,
+      "arabic_text": "رَّسُولٌ مِّنَ ٱللَّهِ"
+    },
+    {
+      "start_ms": 308096,
+      "end_ms": 329019,
+      "arabic_text": "صُحُفٗا مُّطَهَّرَةٗ"
+    },
+    {
+      "start_ms": 339184,
+      "end_ms": 444599,
+      "arabic_text": "صَفّٗا لَّا يَتَكَلَّمُونَ"
+    },
+    {
+      "start_ms": 447226,
+      "end_ms": 502139,
+      "arabic_text": "قُلُوبٌ يَوۡمَئِذٍ وَاجِفَةٌ أَبۡصَٰرُهَا"
+    },
+    {
+      "start_ms": 505785,
+      "end_ms": 517607,
+      "arabic_text": "سِرَاجٗا"
+    },
+    {
+      "start_ms": 518721,
+      "end_ms": 528991,
+      "arabic_text": "وَهَّاجٗا"
+    },
+    {
+      "start_ms": 530724,
+      "end_ms": 559236,
+      "arabic_text": "وَأَنزَلۡنَا"
+    },
+    {
+      "start_ms": 560990,
+      "end_ms": 604702,
+      "arabic_text": "أَكۡلٗا لَّمّٗا"
+    },
+    {
+      "start_ms": 606318,
+      "end_ms": 623326,
+      "arabic_text": "وَتُحِبُّونَ"
+    },
+    {
+      "start_ms": 625019,
+      "end_ms": 641767,
+      "arabic_text": "ٱلۡمَالَ حُبّٗا جَمّٗا"
+    },
+    {
+      "start_ms": 646922,
+      "end_ms": 668897,
+      "arabic_text": "غُثَآءً أَحۡوَىٰ"
+    },
+    {
+      "start_ms": 670685,
+      "end_ms": 680487,
+      "arabic_text": "مُعۡتَدٍ"
+    },
+    {
+      "start_ms": 682592,
+      "end_ms": 723619,
+      "arabic_text": "أَثِيمٍ إِذَا تُتۡلَىٰ"
+    },
+    {
+      "start_ms": 727849,
+      "end_ms": 810277,
+      "arabic_text": "نَارًا حَامِيَةً تُسۡقَىٰ مِنۡ عَيۡنٍ ءَانِيَةٍ"
+    },
+    {
+      "start_ms": 815445,
+      "end_ms": 827341,
+      "arabic_text": "مَّن بَخِلَ"
+    },
+    {
+      "start_ms": 829276,
+      "end_ms": 857365,
+      "arabic_text": "لَيُنۢبَذَنَّ"
+    },
+    {
+      "start_ms": 859003,
+      "end_ms": 881560,
+      "arabic_text": "مِنۢ بَعۡدِ"
+    },
+    {
+      "start_ms": 884032,
+      "end_ms": 895298,
+      "arabic_text": "مِنۢ بَيۡنِ ٱلصُّلۡبِ"
+    },
+    {
+      "start_ms": 896741,
+      "end_ms": 918420,
+      "arabic_text": "لَنَسۡفَعَۢا"
+    },
+    {
+      "start_ms": 919874,
+      "end_ms": 936092,
+      "arabic_text": "بِٱلنَّاصِيَةِ"
+    },
+    {
+      "start_ms": 938243,
+      "end_ms": 953395,
+      "arabic_text": "بِذَنۢبِهِمۡ"
+    },
+    {
+      "start_ms": 954823,
+      "end_ms": 1037845,
+      "arabic_text": "مُّطَهَّرَةٍۭ بِأَيۡدِى سَفَرَةٍ كِرَامٍۭ بَرَرَةٍ"
+    },
+    {
+      "start_ms": 1041706,
+      "end_ms": 1055114,
+      "arabic_text": "هُمۡ فِيهَا"
+    },
+    {
+      "start_ms": 1056946,
+      "end_ms": 1106930,
+      "arabic_text": "لَكُمۡ دِينُكُمۡ وَلِىَ دِينِ"
+    },
+    {
+      "start_ms": 1109980,
+      "end_ms": 1149200,
+      "arabic_text": "إِنَّ رَبَّهُم بِهِمۡ"
+    },
+    {
+      "start_ms": 1149960,
+      "end_ms": 1187285,
+      "arabic_text": "تَرۡمِيهِم بِحِجَارَةٍ"
+    },
+    {
+      "start_ms": 1191940,
+      "end_ms": 1229882,
+      "arabic_text": "لَهُم مَّايَشَآءُونَ"
+    },
+    {
+      "start_ms": 1232716,
+      "end_ms": 1271772,
+      "arabic_text": "مِّمۡ ٱللَّهُمَّ"
+    }
+  ]
+}

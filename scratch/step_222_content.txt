@@ -1,0 +1,84 @@
+Created At: 2026-11-10T11:56:09+03:00
+Completed At: 2026-11-10T11:56:09+03:00
+Showing lines 80-160 of 917
+80:       tahaajjiSequenceEndMs: json['tahaajji_sequence_end_ms'] as int? ?? 0,
+81:       directOnlyStartMs: json['direct_only_start_ms'] as int? ?? 0,
+82:       directOnlyEndMs: json['direct_only_end_ms'] as int? ?? 0,
+83:       hasComboOrDirect: json['has_combo_or_direct'] as bool? ?? false,
+84:     );
+85:   }
+86: }
+87: 
+88: class QaidaLessonData {
+89:   final String lessonId;
+90:   final int totalGridBoxes;
+91:   final int totalAudioItems;
+92:   final double durationSec;
+93:   final List<QaidaGridBox> gridBoxes;
+94:   final List<QaidaAudioItem> items;
+95: 
+96:   QaidaLessonData({
+97:     required this.lessonId,
+98:     required this.totalGridBoxes,
+99:     required this.totalAudioItems,
+100:     required this.durationSec,
+101:     required this.gridBoxes,
+102:     required this.items,
+103:   });
+104: 
+105:   factory QaidaLessonData.fromJson(Map<String, dynamic> json) {
+106:     return QaidaLessonData(
+107:       lessonId: json['lesson_id'] as String? ?? '',
+108:       totalGridBoxes: json['total_grid_boxes'] as int? ?? 0,
+109:       totalAudioItems: json['total_audio_items'] as int? ?? 0,
+110:       durationSec: (json['duration_sec'] as num?)?.toDouble() ?? 0.0,
+111:       gridBoxes: (json['grid_boxes'] as List<dynamic>? ?? [])
+112:           .map((e) => QaidaGridBox.fromJson(e as Map<String, dynamic>))
+113:           .toList(),
+114:       items: (json['items'] as List<dynamic>? ?? [])
+115:           .map((e) => QaidaAudioItem.fromJson(e as Map<String, dynamic>))
+116:           .toList(),
+117:     );
+118:   }
+119: }
+120: 
+121: class QaidaClipRange {
+122:   final int lessonNumber;
+123:   final int startMs;
+124:   final int endMs;
+125: 
+126:   const QaidaClipRange({
+127:     required this.lessonNumber,
+128:     required this.startMs,
+129:     required this.endMs,
+130:   });
+131: }
+132: 
+133: class QaidaBoxMapping {
+134:   final int lessonNumber;
+135:   final int gridBoxNumber;
+136:   final String cellId;
+137: 
+138:   const QaidaBoxMapping({
+139:     required this.lessonNumber,
+140:     required this.gridBoxNumber,
+141:     required this.cellId,
+142:   });
+143: }
+144: 
+145: class QaidaAudioService {
+146:   static final QaidaAudioService instance = QaidaAudioService._internal();
+147:   QaidaAudioService._internal();
+148: 
+149:   static const Map<int, QaidaClipRange> lessonNumberClips = {
+150:     1: QaidaClipRange(lessonNumber: 1, startMs: 2500, endMs: 4800),
+151:     2: QaidaClipRange(lessonNumber: 2, startMs: 0, endMs: 1750),
+152:     3: QaidaClipRange(lessonNumber: 3, startMs: 0, endMs: 1960),
+153:     4: QaidaClipRange(lessonNumber: 4, startMs: 5000, endMs: 8320),
+154:     5: QaidaClipRange(lessonNumber: 5, startMs: 1500, endMs: 4700),
+155:     6: QaidaClipRange(lessonNumber: 6, startMs: 5500, endMs: 8720),
+156:     7: QaidaClipRange(lessonNumber: 7, startMs: 6500, endMs: 9800),
+157:     8: QaidaClipRange(lessonNumber: 8, startMs: 4800, endMs: 8020),
+158:     9: QaidaClipRange(lessonNumber: 9, startMs: 5300, endMs: 8500),
+159:     10: QaidaClipRange(lessonNumber: 10, startMs: 4600, endMs: 8260),
+160:     11: QaidaClipRange(lessonNumber: 11, startMs: 8500, endMs: 12040),
