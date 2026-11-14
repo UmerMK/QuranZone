@@ -1,0 +1,2503 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qaida Studio - Audio Timeline Editor</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-darkest: #090b10;
+  --bg-dark: #0f121a;
+  --bg-card: #161b26;
+  --bg-hover: #1e2433;
+  --bg-active: #252d40;
+  --border: #262e42;
+  --border-light: #3b4664;
+  
+  --primary: #10b981;
+  --primary-glow: rgba(16, 185, 129, 0.3);
+  --accent: #38bdf8;
+  --accent-glow: rgba(56, 189, 248, 0.3);
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --purple: #a855f7;
+  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  
+  --playhead: #ef4444;
+  --ruler-bg: #111522;
+  --wave-color: #38bdf8;
+  --wave-progress: #10b981;
+  --clip-bg: rgba(56, 189, 248, 0.16);
+  --clip-border: #38bdf8;
+  --clip-active-bg: rgba(16, 185, 129, 0.28);
+  --clip-active-border: #10b981;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-darkest);
+  color: var(--text-main);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ================= HEADER / TOP BAR ================= */
+header {
+  background: var(--bg-dark);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  z-index: 50;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand .logo {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(135deg, var(--accent), var(--primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--accent);
+  border: 1px solid var(--border);
+}
+
+.lesson-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.lesson-selector select {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-light);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  min-width: 210px;
+}
+.lesson-selector select:focus {
+  border-color: var(--accent);
+}
+
+.playback-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.btn:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-light);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-primary {
+  background: var(--primary);
+  color: #042f1a;
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background: #34d399;
+}
+.btn-accent {
+  background: var(--accent);
+  color: #082f49;
+  border-color: var(--accent);
+}
+.btn-accent:hover {
+  background: #7dd3fc;
+}
+.btn-save {
+  background: var(--primary);
+  color: #042f1a;
+  font-weight: 700;
+  border-color: var(--primary);
+  box-shadow: 0 0 12px var(--primary-glow);
+}
+.btn-save.has-changes {
+  animation: pulse-border 1.5s infinite;
+  background: var(--warning);
+  color: #451a03;
+  border-color: var(--warning);
+}
+@keyframes pulse-border {
+  0%, 100% { box-shadow: 0 0 0 rgba(245, 158, 11, 0.4); }
+  50% { box-shadow: 0 0 16px rgba(245, 158, 11, 0.8); }
+}
+
+.time-counter {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--bg-card);
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  min-width: 105px;
+  text-align: center;
+}
+
+/* ================= TOP PANEL: WORD CARDS GRID ================= */
+.top-section {
+  flex: 1;
+  background: var(--bg-darkest);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-bottom: 2px solid var(--border);
+}
+
+.top-toolbar {
+  padding: 10px 20px;
+  background: var(--bg-dark);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.cards-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.word-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+.word-card:hover {
+  background: var(--bg-hover);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+.word-card.active {
+  background: var(--bg-active);
+  border: 2px solid var(--primary);
+  box-shadow: 0 0 18px var(--primary-glow);
+}
+.word-card.ai-edited {
+  border: 1.5px solid #8b5cf6 !important;
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.28);
+}
+.region-clip.ai-edited {
+  border: 2px solid #8b5cf6 !important;
+  background: rgba(139, 92, 246, 0.28) !important;
+}
+.badge-ai {
+  background: #7c3aed;
+  color: #ffffff;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+.word-card.modified {
+  border-color: var(--warning);
+}
+.word-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: var(--text-dim);
+}
+.word-card .card-num {
+  font-family: 'JetBrains Mono', monospace;
+  background: var(--bg-darkest);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.word-card .card-arabic {
+  font-family: 'Amiri', serif;
+  font-size: 34px;
+  font-weight: 700;
+  text-align: center;
+  color: #fff;
+  padding: 8px 0;
+  line-height: 1.3;
+  direction: rtl;
+}
+.word-card .card-tahaajji {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 10px;
+  direction: rtl;
+}
+.word-card .card-timings {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  background: var(--bg-darkest);
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+.word-card .card-timings .start { color: var(--primary); }
+.word-card .card-timings .end { color: var(--danger); }
+.word-card .card-timings .dur { color: var(--accent); }
+
+/* Quick Nudge Buttons inside Card */
+.card-nudge {
+  display: flex;
+  gap: 4px;
+  margin-top: 10px;
+  justify-content: center;
+}
+.nudge-btn {
+  background: var(--bg-darkest);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.nudge-btn:hover {
+  background: var(--bg-hover);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ================= BOTTOM PANEL: TIMELINE (CAPCUT / DAW STYLE) ================= */
+.timeline-section {
+  background: var(--bg-dark);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+  height: 310px;
+}
+
+/* Timeline Controls Bar */
+.timeline-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px;
+  background: var(--bg-darkest);
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.timeline-bar-left, .timeline-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.zoom-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.zoom-control input[type="range"] {
+  accent-color: var(--accent);
+  width: 140px;
+  cursor: pointer;
+}
+
+/* Timeline Viewport (Scrollable container, strictly LTR) */
+.timeline-viewport {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  background: var(--bg-dark);
+  cursor: default;
+  direction: ltr;
+}
+.timeline-viewport::-webkit-scrollbar {
+  height: 10px;
+}
+.timeline-viewport::-webkit-scrollbar-track {
+  background: var(--bg-darkest);
+}
+.timeline-viewport::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 5px;
+}
+
+/* Timeline Content (Canvas + Tracks) */
+.timeline-content {
+  position: relative;
+  height: 100%;
+  min-width: 100%;
+  direction: ltr;
+}
+
+/* Time Ruler */
+.timeline-ruler {
+  height: 28px;
+  background: var(--ruler-bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+.timeline-ruler canvas {
+  display: block;
+}
+
+/* Audio Track & Waveform */
+.track-waveform {
+  height: 110px;
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  background: #0a0d14;
+}
+.track-waveform canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Region Clips Track (CapCut Blocks) */
+.track-regions {
+  height: 115px;
+  position: relative;
+  background: var(--bg-dark);
+  border-bottom: 1px solid var(--border);
+  overflow: visible;
+}
+
+/* Draggable Region Clip Block */
+.region-clip {
+  position: absolute;
+  top: 6px;
+  height: 102px;
+  background: var(--clip-bg);
+  border: 1px solid var(--clip-border);
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 6px 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+  overflow: hidden;
+  z-index: 10;
+}
+.region-clip:hover {
+  background: rgba(56, 189, 248, 0.28);
+  border-color: #7dd3fc;
+  box-shadow: 0 4px 16px rgba(56, 189, 248, 0.2);
+}
+.region-clip.active {
+  background: var(--clip-active-bg) !important;
+  border: 2px solid var(--clip-active-border) !important;
+  box-shadow: 0 0 18px var(--primary-glow) !important;
+  z-index: 15;
+}
+.region-clip.modified {
+  border-color: var(--warning) !important;
+}
+
+/* Clip Internal Info */
+.clip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+  pointer-events: none;
+}
+.clip-title {
+  font-family: 'Amiri', serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+  pointer-events: none;
+  line-height: 1.2;
+  direction: rtl;
+}
+.clip-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-dim);
+  font-family: 'JetBrains Mono', monospace;
+  pointer-events: none;
+}
+
+/* CapCut / DAW Draggable Edge Handles */
+.clip-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 14px;
+  cursor: col-resize;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.clip-handle::after {
+  content: '';
+  width: 4px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 2px;
+  transition: all 0.15s ease;
+}
+.clip-handle:hover::after {
+  width: 6px;
+  height: 52px;
+  background: #ffffff;
+  box-shadow: 0 0 10px #ffffff;
+}
+.clip-handle-left {
+  left: 0;
+  border-top-left-radius: 7px;
+  border-bottom-left-radius: 7px;
+  background: linear-gradient(to right, rgba(16, 185, 129, 0.45), transparent);
+}
+.clip-handle-left:hover::after {
+  background: var(--primary);
+  box-shadow: 0 0 12px var(--primary);
+}
+.clip-handle-right {
+  right: 0;
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;
+  background: linear-gradient(to left, rgba(239, 68, 68, 0.45), transparent);
+}
+.clip-handle-right:hover::after {
+  background: var(--danger);
+  box-shadow: 0 0 12px var(--danger);
+}
+
+/* Playhead Needle (The Red Scrubber Line) */
+.cut-selection-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: rgba(239, 68, 68, 0.22);
+  border-left: 2px dashed var(--danger);
+  border-right: 2px dashed var(--danger);
+  z-index: 25;
+  pointer-events: none;
+}
+.cut-edge-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 16px;
+  cursor: ew-resize;
+  pointer-events: all;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  z-index: 30;
+}
+.cut-edge-left {
+  left: -8px;
+  border-left: 3px solid var(--danger);
+}
+.cut-edge-right {
+  right: -8px;
+  border-right: 3px solid var(--danger);
+}
+.cut-tag {
+  background: var(--danger);
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-top: 4px;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+  user-select: none;
+}
+.floating-cut-hud {
+  position: fixed;
+  bottom: 230px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.95);
+  border: 1.5px solid var(--danger);
+  box-shadow: 0 8px 32px rgba(239, 68, 68, 0.35);
+  backdrop-filter: blur(8px);
+  padding: 8px 16px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1000;
+  animation: fadeIn 0.15s ease-out;
+}
+.cut-hud-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: #ffffff;
+}
+.btn-razor-active {
+  background: rgba(239, 68, 68, 0.25) !important;
+  border-color: var(--danger) !important;
+  color: #fca5a5 !important;
+}
+.playhead-needle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--playhead);
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.9);
+  pointer-events: none;
+  z-index: 30;
+  transform: translateX(-50%);
+}
+.playhead-head {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 18px;
+  background: var(--playhead);
+  clip-path: polygon(0 0, 100% 0, 100% 65%, 50% 100%, 0 65%);
+  cursor: ew-resize;
+  pointer-events: auto;
+  z-index: 31;
+}
+
+/* Floating Scrub / Drag Tooltip */
+.drag-tooltip {
+  position: fixed;
+  background: #000000f0;
+  color: #ffffff;
+  border: 1px solid var(--accent);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  pointer-events: none;
+  z-index: 9999;
+  display: none;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.6);
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+  z-index: 10000;
+  transform: translateY(100px);
+  transition: transform 0.3s ease;
+  pointer-events: none;
+}
+.toast.show {
+  transform: translateY(0);
+}
+.toast.error {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+/* Keyboard Help Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+.modal-content {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  width: 90%;
+  max-width: 520px;
+  padding: 24px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+.modal-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.shortcut-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+}
+.shortcut-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.kbd {
+  background: var(--bg-darkest);
+  border: 1px solid var(--border-light);
+  color: var(--accent);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+
+/* Virtual Cuts Overlay */
+.virtual-cut-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(239, 68, 68, 0.28),
+    rgba(239, 68, 68, 0.28) 10px,
+    rgba(185, 28, 28, 0.42) 10px,
+    rgba(185, 28, 28, 0.42) 20px
+  );
+  border-left: 2px dashed #ef4444;
+  border-right: 2px dashed #ef4444;
+  pointer-events: auto;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.virtual-cut-overlay:hover {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(239, 68, 68, 0.45),
+    rgba(239, 68, 68, 0.45) 10px,
+    rgba(185, 28, 28, 0.6) 10px,
+    rgba(185, 28, 28, 0.6) 20px
+  );
+}
+
+.virtual-cut-overlay .cut-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(185, 28, 28, 0.9);
+  padding: 2px 6px;
+  border-radius: 4px;
+  pointer-events: none;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+.virtual-cut-overlay .cut-remove-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ef4444;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.6);
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s, background 0.15s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}
+
+.virtual-cut-overlay .cut-remove-btn:hover {
+  background: #dc2626;
+  transform: scale(1.2);
+}
+
+</style>
+</head>
+<body>
+
+<!-- Standard audio element for reliable streaming -->
+<audio id="mainAudio" preload="auto"></audio>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="brand">
+    <div class="logo">⚡ Qaida Studio Pro</div>
+    <span class="badge">CapCut DAW Style</span>
+  </div>
+
+  <div class="lesson-selector">
+    <label for="lessonSelect" style="font-size:12px;color:var(--text-muted);font-weight:600;">Lesson:</label>
+    <select id="lessonSelect" onchange="onLessonChange(this.value)">
+      <option value="">Loading lessons...</option>
+    </select>
+  </div>
+
+  <div class="playback-controls">
+    <button class="btn btn-accent" id="btnPlay" onclick="togglePlay()" title="Play / Pause (Spacebar)">
+      <span id="playIcon">▶</span> Play
+    </button>
+    <button class="btn" id="btnPlayWord" onclick="playActiveWord()" title="Loop Active Word (L)">
+      <span>🔁</span> Active Word
+    </button>
+    <div class="time-counter" id="timeDisplay">00:00.000</div>
+    <span id="gapStatusBadge" class="badge" style="font-family:'JetBrains Mono',monospace;font-size:11px;">GAP</span>
+    <button class="btn" id="btnMuteGaps" onclick="toggleMuteGaps()" title="Mute audio during empty gaps between words (M)">
+      <span id="muteGapsIcon">🔇</span> Mute Gaps: <b id="muteGapsState" style="color:var(--primary)">ON</b>
+    </button>
+    <button class="btn" id="btnSkipGaps" onclick="toggleSkipGaps()" title="Auto-skip empty gaps between words (K)">
+      <span id="skipGapsIcon">⏭️</span> Skip Gaps: <b id="skipGapsState" style="color:var(--text-dim)">OFF</b>
+    </button>
+    <select id="speedSelect" onchange="setSpeed(this.value)" style="background:var(--bg-card);color:var(--text-main);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px;">
+      <option value="0.5">0.5x</option>
+      <option value="0.75">0.75x</option>
+      <option value="1" selected>1.0x</option>
+      <option value="1.25">1.25x</option>
+      <option value="1.5">1.5x</option>
+    </select>
+  </div>
+
+  <div style="display:flex;gap:8px;align-items:center;">
+    <button class="btn" style="color:var(--danger);border-color:rgba(239,68,68,0.5);" onclick="openCutModal()" title="Cut / Splice audio segment in the middle">✂️ Cut Audio</button>
+    <button class="btn" onclick="openHelp()" title="Keyboard Shortcuts">⌨️ Shortcuts</button>
+    <button class="btn btn-save" id="btnSave" onclick="saveAllChanges()" title="Save changes directly to JSON (Ctrl+S)">
+      💾 Save Changes
+    </button>
+  </div>
+</header>
+
+<!-- ================= TOP SECTION: WORD CARDS GRID ================= -->
+<div class="top-section">
+  <div class="top-toolbar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <span style="font-weight:700;color:var(--primary);">Lesson Word Grid</span>
+      <span id="wordsCountBadge" class="badge">0 boxes</span>
+      <button class="btn" id="btnFilterAI" onclick="toggleAIFilter()" style="background:rgba(139,92,246,0.15);border:1px solid #8b5cf6;color:#c084fc;padding:3px 10px;font-size:11px;border-radius:6px;cursor:pointer;font-weight:600;">🤖 AI Edited: <span id="aiCountBadge">0</span></button>
+      <span style="color:var(--text-dim);font-size:11px;">Click any card to jump playhead and zoom timeline</span>
+    </div>
+    <div style="display:flex;gap:6px;">
+      <button class="btn" style="padding:4px 10px;font-size:12px;" onclick="selectPrevWord()">Previous (←)</button>
+      <button class="btn" style="padding:4px 10px;font-size:12px;" onclick="selectNextWord()">Next (→)</button>
+    </div>
+  </div>
+
+  <div class="cards-container" id="cardsContainer">
+    <!-- Word cards rendered here -->
+  </div>
+</div>
+
+<!-- ================= BOTTOM SECTION: CAPCUT TIMELINE ================= -->
+<div class="timeline-section" id="timelineSection">
+  <!-- Timeline Controls Bar -->
+  <div class="timeline-bar">
+    <div class="timeline-bar-left">
+      <span style="font-weight:700;color:var(--text-muted);">Audio Waveform & Trim Track</span>
+      <span id="audioLoadingStatus" style="color:var(--accent);font-size:11px;"></span>
+      <button class="btn" id="btnRazorTool" onclick="toggleRazorTool()" title="CapCut Razor Tool (C or Shift+Drag) - Drag mouse on waveform to select audio to delete" style="padding:2px 10px;font-size:11px;border-color:rgba(239,68,68,0.5);">
+        <span id="razorIcon">✂️</span> Razor Cut: <b id="razorState">OFF</b>
+      </button>
+    </div>
+    <div class="timeline-bar-right">
+      <div class="zoom-control">
+        <span style="font-size:11px;color:var(--text-dim)">Zoom:</span>
+        <button class="nudge-btn" onclick="zoomChange(-20)" title="Zoom Out">-</button>
+        <input type="range" id="zoomSlider" min="20" max="300" value="80" oninput="setZoom(this.value)">
+        <button class="nudge-btn" onclick="zoomChange(20)" title="Zoom In">+</button>
+        <button class="btn" style="padding:2px 8px;font-size:11px;" onclick="zoomToActiveWord()">🔍 Focus Word</button>
+        <button class="btn" style="padding:2px 8px;font-size:11px;" onclick="fitAllTimeline()">↔ Fit All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline Viewport (Strictly LTR) -->
+  <div class="timeline-viewport" id="timelineViewport">
+    <div class="timeline-content" id="timelineContent">
+      <!-- Time Ruler Canvas -->
+      <div class="timeline-ruler" id="timelineRuler">
+        <canvas id="rulerCanvas"></canvas>
+      </div>
+
+      <!-- Waveform Canvas Track -->
+      <div class="track-waveform" id="waveformTrack">
+        <canvas id="waveCanvas"></canvas>
+      </div>
+
+      <!-- Region Clips Track (Words as draggable CapCut blocks) -->
+      <div class="track-regions" id="regionsTrack">
+        <!-- Draggable clips rendered here -->
+      </div>
+
+      <!-- Red Playhead Needle -->
+      <!-- Interactive Cut Selection Overlay (CapCut Range Tool) -->
+      <div class="cut-selection-overlay" id="cutSelectionOverlay" style="display:none;">
+        <div class="cut-edge-handle cut-edge-left" id="cutEdgeLeft" title="Drag to adjust Cut Start">
+          <div class="cut-tag">✂️ IN</div>
+        </div>
+        <div class="cut-edge-handle cut-edge-right" id="cutEdgeRight" title="Drag to adjust Cut End">
+          <div class="cut-tag">✂️ OUT</div>
+        </div>
+      </div>
+
+      <div class="playhead-needle" id="playheadNeedle">
+        <div class="playhead-head" id="playheadHead"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Cut Toolbar HUD (CapCut Style) -->
+<div class="floating-cut-hud" id="floatingCutHud" style="display:none;">
+  <span class="cut-hud-title">✂️ Cut: <b id="hudCutTimes">00:00 - 00:00</b> (<span id="hudCutDur">0.0s</span>)</span>
+  <button class="nudge-btn" onclick="previewCutRangeDirect()" title="Listen to what will be deleted">▶ Listen Cut</button>
+  <button class="nudge-btn" onclick="previewSpliceResultDirect()" title="Preview how it sounds joined together">🎧 Preview Splice</button>
+  <button class="nudge-btn" style="background:var(--danger);color:#fff;border-color:var(--danger);font-weight:700;" onclick="executeDirectCut()" title="Permanently delete from MP3 & ripple shift all subsequent timings (Delete / Backspace)">🗑️ Cut & Ripple (Delete)</button>
+  <button class="nudge-btn" onclick="clearCutSelection()" title="Cancel selection (Esc)">✕</button>
+</div>
+
+<!-- Floating Drag Tooltip -->
+<div class="drag-tooltip" id="dragTooltip"></div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- Keyboard Help Modal -->
+<div class="modal-overlay" id="helpModal" onclick="closeHelp(event)">
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="modal-title">⌨️ DAW / Video Editor Keyboard Shortcuts</div>
+      <button class="nudge-btn" onclick="closeHelp()">✕</button>
+    </div>
+    <div class="shortcut-list">
+      <div class="shortcut-item"><span>Play / Pause</span><span class="kbd">Space</span></div>
+      <div class="shortcut-item"><span>Play Active Word</span><span class="kbd">L</span></div>
+      <div class="shortcut-item"><span>Toggle Mute Gaps</span><span class="kbd">M</span></div>
+      <div class="shortcut-item"><span>Toggle Auto-Skip Gaps</span><span class="kbd">K</span></div>
+      <div class="shortcut-item"><span>Set Start at Playhead (In Point)</span><span class="kbd">I</span></div>
+      <div class="shortcut-item"><span>Set End at Playhead (Out Point)</span><span class="kbd">O</span></div>
+      <div class="shortcut-item"><span>Nudge Start by +50ms</span><span class="kbd">]</span></div>
+      <div class="shortcut-item"><span>Nudge Start by -50ms</span><span class="kbd">[</span></div>
+      <div class="shortcut-item"><span>Nudge End by +50ms</span><span class="kbd">'</span></div>
+      <div class="shortcut-item"><span>Nudge End by -50ms</span><span class="kbd">;</span></div>
+      <div class="shortcut-item"><span>Next / Previous Word</span><span class="kbd">Tab / Shift+Tab</span></div>
+      <div class="shortcut-item"><span>Nudge Playhead 100ms</span><span class="kbd">Arrow Left / Right</span></div>
+      <div class="shortcut-item"><span>Zoom Timeline In / Out</span><span class="kbd">Ctrl + Mouse Wheel</span></div>
+      <div class="shortcut-item"><span>Save JSON Changes</span><span class="kbd">Ctrl + S</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- Cut Audio Segment Modal -->
+<div class="modal-overlay" id="cutModal" onclick="closeCutModal(event)">
+  <div class="modal-content" onclick="event.stopPropagation()" style="max-width:540px;">
+    <div class="modal-header">
+      <div class="modal-title" style="color:var(--danger)">✂️ Cut / Delete Audio Segment (حذف خطأ أو سكوت في الوسط)</div>
+      <button class="nudge-btn" onclick="closeCutModal()">✕</button>
+    </div>
+    <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;line-height:1.6;">
+      Delete stumbles, false starts, or silence from inside a word.
+      <br><span style="color:var(--primary);font-weight:600;">✅ Automatic backup created before cut. All subsequent box timings shift automatically to stay 100% in sync!</span>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:16px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-darkest);padding:8px 12px;border-radius:8px;border:1px solid var(--border);">
+        <span style="font-size:13px;font-weight:600;color:var(--primary);">Cut Start (From):</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <input type="number" id="cutStartInput" style="background:var(--bg-card);color:#fff;border:1px solid var(--border-light);padding:5px 8px;border-radius:4px;font-family:monospace;width:120px;" oninput="updateCutDurationDisplay()">
+          <button class="nudge-btn" onclick="setCutPoint('start')" title="Set to current playhead">📍 Playhead</button>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;background:var(--bg-darkest);padding:8px 12px;border-radius:8px;border:1px solid var(--border);">
+        <span style="font-size:13px;font-weight:600;color:var(--danger);">Cut End (To):</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <input type="number" id="cutEndInput" style="background:var(--bg-card);color:#fff;border:1px solid var(--border-light);padding:5px 8px;border-radius:4px;font-family:monospace;width:120px;" oninput="updateCutDurationDisplay()">
+          <button class="nudge-btn" onclick="setCutPoint('end')" title="Set to current playhead">📍 Playhead</button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);padding:4px 8px;">
+        <span>Duration to remove:</span>
+        <span id="cutDurationDisplay">0 ms (0.00s)</span>
+      </div>
+    </div>
+
+    <!-- Preview buttons -->
+    <div style="display:flex;gap:8px;margin-bottom:16px;">
+      <button class="btn" style="flex:1;justify-content:center;" onclick="previewCutRange()">▶ Play Section to Delete</button>
+      <button class="btn" style="flex:1;justify-content:center;" onclick="previewSpliceResult()">🎧 Preview Splice</button>
+    </div>
+
+    <!-- Confirm delete -->
+    <button class="btn btn-save" style="width:100%;background:var(--danger);color:#fff;border-color:var(--danger);padding:10px;font-size:14px;justify-content:center;" onclick="executeAudioCut()">
+      ✂️ Permanently Delete Segment & Shift Timings
+    </button>
+  </div>
+</div>
+
+<script>
+// ================= GLOBAL STATE =================
+let lessons = [];
+let currentLessonNum = null;
+let currentLessonData = null;
+let originalData = null;
+let activeBoxIndex = 0;
+let modifiedBoxes = new Set();
+let isAIFilterActive = false;
+let virtualCuts = []; // [{ startMs, endMs, id }]
+let isExplicitCutPreview = false;
+
+// Timeline & Waveform Engine
+let audio = document.getElementById('mainAudio');
+let audioContext = null;
+let audioBuffer = null;
+let pcmPeaks = null; // Downsampled audio peaks
+let pixelsPerSecond = 80; // 80px per 1 second
+let totalDuration = 0;
+let isPlaying = false;
+let isPlayingWordOnly = false;
+let stopWordTimer = null;
+let muteGaps = true; // Mute audio when outside boxes (Default ON as requested by user)
+let skipGaps = false; // Auto-skip to next box when a box finishes
+
+// Dragging State
+let isDraggingPlayhead = false;
+let dragTarget = null; // { type: 'handle-left'|'handle-right'|'clip-body', boxIndex, initialMouseX, initialStart, initialEnd }
+
+// CapCut Direct Razor & Cut Selection State
+let isRazorActive = false;
+let activeCutSelection = null; // { startMs, endMs }
+let isSelectingCutRange = false;
+let cutDragStartMs = 0;
+let isDraggingCutEdge = null; // 'left' | 'right' | null
+
+// UI Elements
+const timelineViewport = document.getElementById('timelineViewport');
+const timelineContent = document.getElementById('timelineContent');
+const rulerCanvas = document.getElementById('rulerCanvas');
+const waveCanvas = document.getElementById('waveCanvas');
+const regionsTrack = document.getElementById('regionsTrack');
+const playheadNeedle = document.getElementById('playheadNeedle');
+const playheadHead = document.getElementById('playheadHead');
+const timeDisplay = document.getElementById('timeDisplay');
+const dragTooltip = document.getElementById('dragTooltip');
+const btnSave = document.getElementById('btnSave');
+const cutOverlay = document.getElementById('cutSelectionOverlay');
+const cutEdgeLeft = document.getElementById('cutEdgeLeft');
+const cutEdgeRight = document.getElementById('cutEdgeRight');
+const cutHud = document.getElementById('floatingCutHud');
+const hudCutTimes = document.getElementById('hudCutTimes');
+const hudCutDur = document.getElementById('hudCutDur');
+const btnRazor = document.getElementById('btnRazorTool');
+const razorState = document.getElementById('razorState');
+
+// ================= INITIALIZATION =================
+window.addEventListener('DOMContentLoaded', async () => {
+  setupTimelineEvents();
+  setupKeyboardShortcuts();
+  await loadLessonsList();
+});
+
+// Load lessons list from server
+async function loadLessonsList() {
+  try {
+    const res = await fetch('/api/lessons');
+    lessons = await res.json();
+    
+    const select = document.getElementById('lessonSelect');
+    select.innerHTML = '';
+    
+    // Priority lessons (11-17) at the top, then 1-10
+    const priority = lessons.filter(l => l.number >= 11).sort((a,b) => a.number - b.number);
+    const regular = lessons.filter(l => l.number < 11).sort((a,b) => a.number - b.number);
+
+    const optGroupP = document.createElement('optgroup');
+    optGroupP.label = '⭐ Priority Lessons (11 - 17)';
+    priority.forEach(l => {
+      const opt = document.createElement('option');
+      opt.value = l.number;
+      opt.textContent = `Lesson ${l.number} (${l.total_boxes} boxes)`;
+      optGroupP.appendChild(opt);
+    });
+    select.appendChild(optGroupP);
+
+    const optGroupR = document.createElement('optgroup');
+    optGroupR.label = 'Lessons 1 - 10';
+    regular.forEach(l => {
+      const opt = document.createElement('option');
+      opt.value = l.number;
+      opt.textContent = `Lesson ${l.number} (${l.total_boxes} boxes)`;
+      optGroupR.appendChild(opt);
+    });
+    select.appendChild(optGroupR);
+
+    // Default to Lesson 11 or 14
+    const defaultLesson = priority.length > 0 ? priority[0].number : 11;
+    select.value = defaultLesson;
+    await loadLesson(defaultLesson);
+
+  } catch (err) {
+    showToast('Failed to load lessons list: ' + err.message, true);
+  }
+}
+
+function onLessonChange(val) {
+  if (modifiedBoxes.size > 0) {
+    if (!confirm(`You have ${modifiedBoxes.size} unsaved modifications. Continue without saving?`)) {
+      document.getElementById('lessonSelect').value = currentLessonNum;
+      return;
+    }
+  }
+  loadLesson(parseInt(val));
+}
+
+// Load a specific lesson JSON and its Audio
+async function loadLesson(num) {
+  currentLessonNum = num;
+  modifiedBoxes.clear();
+  virtualCuts = [];
+  renderVirtualCutRegions();
+  updateSaveButton();
+  pauseAudio();
+
+  showStatus('Loading lesson data and audio...');
+
+  try {
+    // 1. Fetch JSON
+    const res = await fetch(`/api/lesson/${num}`);
+    currentLessonData = await res.json();
+    originalData = JSON.parse(JSON.stringify(currentLessonData));
+    
+    document.getElementById('wordsCountBadge').textContent = `${currentLessonData.grid_boxes.length} boxes`;
+
+    // 2. Setup Audio element
+    audio.src = `/audio/lesson_${String(num).padStart(2, '0')}.mp3?t=${Date.now()}`;
+    audio.load();
+
+    // 3. Render Cards immediately
+    activeBoxIndex = 0;
+    renderWordCards();
+
+    // 4. Decode Audio for Waveform in background
+    loadAndDecodeAudio(num);
+
+  } catch (err) {
+    showToast('Error loading lesson: ' + err.message, true);
+    showStatus('');
+  }
+}
+
+// Web Audio API: Decode MP3 to real PCM Peaks for high-res waveform
+async function loadAndDecodeAudio(num) {
+  try {
+    showStatus('Rendering audio waveform...');
+    if (!audioContext) {
+      audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    }
+
+    const audioUrl = `/audio/lesson_${String(num).padStart(2, '0')}.mp3?t=${Date.now()}`;
+    const response = await fetch(audioUrl);
+    const arrayBuffer = await response.arrayBuffer();
+    
+    audioBuffer = await audioContext.decodeAudioData(arrayBuffer);
+    totalDuration = audioBuffer.duration;
+
+    // Generate downsampled peaks (100 peaks per second for smooth rendering)
+    generatePeaks(audioBuffer);
+
+    showStatus('');
+    updateTimelineWidth();
+    renderRuler();
+    renderWaveform();
+    renderRegionClips();
+    updatePlayheadPosition(0);
+
+    // Zoom to first word
+    zoomToActiveWord();
+
+  } catch (err) {
+    console.error('Audio decode error:', err);
+    showStatus('Audio loaded (waveform preview unavailable)');
+    // Fallback: use audio element duration
+    audio.onloadedmetadata = () => {
+      totalDuration = audio.duration;
+      updateTimelineWidth();
+      renderRuler();
+      renderRegionClips();
+    };
+  }
+}
+
+// Generate downsampled peak data
+function generatePeaks(buffer) {
+  const channelData = buffer.getChannelData(0); // Left channel
+  const sampleRate = buffer.sampleRate;
+  const peaksPerSecond = 100; // Resolution: 10ms per peak
+  const step = Math.floor(sampleRate / peaksPerSecond);
+  const totalPeaks = Math.floor(channelData.length / step);
+
+  pcmPeaks = new Float32Array(totalPeaks);
+  for (let i = 0; i < totalPeaks; i++) {
+    let max = 0;
+    const start = i * step;
+    const end = Math.min(start + step, channelData.length);
+    for (let j = start; j < end; j++) {
+      const abs = Math.abs(channelData[j]);
+      if (abs > max) max = abs;
+    }
+    pcmPeaks[i] = max;
+  }
+}
+
+// ================= TIMELINE RENDERING =================
+
+function updateTimelineWidth() {
+  if (!totalDuration) return;
+  const width = Math.max(timelineViewport.clientWidth, totalDuration * pixelsPerSecond);
+  timelineContent.style.width = `${width}px`;
+  
+  rulerCanvas.width = width;
+  rulerCanvas.height = 28;
+  
+  waveCanvas.width = width;
+  waveCanvas.height = 110;
+}
+
+// Render Time Ruler (timestamps, seconds ticks flowing LTR)
+function renderRuler() {
+  if (!totalDuration) return;
+  const ctx = rulerCanvas.getContext('2d');
+  const width = rulerCanvas.width;
+  const height = rulerCanvas.height;
+
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = '#111522';
+  ctx.fillRect(0, 0, width, height);
+
+  ctx.strokeStyle = '#3b4664';
+  ctx.fillStyle = '#94a3b8';
+  ctx.font = '10px JetBrains Mono, monospace';
+
+  // Tick intervals depending on zoom
+  let majorInterval = 1; // seconds
+  let minorInterval = 0.2;
+  if (pixelsPerSecond < 40) {
+    majorInterval = 5;
+    minorInterval = 1;
+  } else if (pixelsPerSecond > 150) {
+    majorInterval = 0.5;
+    minorInterval = 0.1;
+  }
+
+  for (let sec = 0; sec <= totalDuration; sec += minorInterval) {
+    const x = sec * pixelsPerSecond;
+    const isMajor = Math.abs(sec % majorInterval) < 0.001 || Math.abs((sec % majorInterval) - majorInterval) < 0.001;
+
+    ctx.beginPath();
+    ctx.moveTo(x, height);
+    if (isMajor) {
+      ctx.lineTo(x, height - 12);
+      ctx.stroke();
+      const timeStr = formatSeconds(sec);
+      ctx.fillText(timeStr, x + 4, 14);
+    } else {
+      ctx.lineTo(x, height - 6);
+      ctx.stroke();
+    }
+  }
+}
+
+// Render real Waveform on Canvas
+function renderWaveform() {
+  if (!pcmPeaks || !totalDuration) return;
+  const ctx = waveCanvas.getContext('2d');
+  const width = waveCanvas.width;
+  const height = waveCanvas.height;
+  const halfH = height / 2;
+
+  ctx.clearRect(0, 0, width, height);
+
+  // Background
+  ctx.fillStyle = '#0a0d14';
+  ctx.fillRect(0, 0, width, height);
+
+  // Centerline
+  ctx.strokeStyle = '#1a2233';
+  ctx.beginPath();
+  ctx.moveTo(0, halfH);
+  ctx.lineTo(width, halfH);
+  ctx.stroke();
+
+  // Waveform bars
+  const peaksPerSec = 100;
+  const currentSec = audio.currentTime;
+
+  for (let i = 0; i < pcmPeaks.length; i++) {
+    const sec = i / peaksPerSec;
+    const x = sec * pixelsPerSecond;
+    const amp = pcmPeaks[i] * (halfH - 4);
+
+    if (sec <= currentSec) {
+      ctx.fillStyle = '#10b981'; // Green for played audio
+    } else {
+      ctx.fillStyle = '#38bdf8'; // Cyan for upcoming audio
+    }
+
+    ctx.fillRect(x, halfH - amp, Math.max(1, pixelsPerSecond / peaksPerSec), amp * 2);
+  }
+}
+
+// Render Draggable Region Clips (CapCut Style Blocks)
+function renderRegionClips() {
+  if (!currentLessonData) return;
+  regionsTrack.innerHTML = '';
+
+  const boxes = currentLessonData.grid_boxes;
+  const aiCount = boxes.filter(b => b.ai_edited).length;
+  const badge = document.getElementById('aiCountBadge');
+  if (badge) badge.textContent = aiCount;
+
+  boxes.forEach((box, idx) => {
+    if (isAIFilterActive && !box.ai_edited) return;
+    const startSec = box.single_tap_start_ms / 1000;
+    const endSec = box.single_tap_end_ms / 1000;
+    const leftPx = startSec * pixelsPerSecond;
+    const widthPx = Math.max(20, (endSec - startSec) * pixelsPerSecond);
+
+    const clip = document.createElement('div');
+    clip.className = `region-clip ${idx === activeBoxIndex ? 'active' : ''} ${modifiedBoxes.has(idx) ? 'modified' : ''} ${box.ai_edited ? 'ai-edited' : ''}`;
+    clip.id = `clip-${idx}`;
+    clip.style.left = `${leftPx}px`;
+    clip.style.width = `${widthPx}px`;
+
+    clip.innerHTML = `
+      <div class="clip-handle clip-handle-left" data-action="handle-left" data-idx="${idx}" title="Drag to trim Start"></div>
+      
+      <div class="clip-header">
+        <span>#${box.grid_box_number}${box.ai_edited ? ' 🤖' : ''}</span>
+        <span>${((box.single_tap_end_ms - box.single_tap_start_ms) / 1000).toFixed(2)}s</span>
+      </div>
+      
+      <div class="clip-title">${box.direct_text || ''}</div>
+      
+      <div class="clip-footer">
+        <span>${formatMs(box.single_tap_start_ms)}</span>
+        <span>${formatMs(box.single_tap_end_ms)}</span>
+      </div>
+
+      <div class="clip-handle clip-handle-right" data-action="handle-right" data-idx="${idx}" title="Drag to trim End"></div>
+    `;
+
+    // Click & drag listeners
+    clip.addEventListener('mousedown', (e) => {
+      const action = e.target.getAttribute('data-action');
+      if (action) {
+        startHandleDrag(e, idx, action);
+      } else {
+        selectWord(idx);
+        startClipBodyDrag(e, idx);
+      }
+    });
+
+    regionsTrack.appendChild(clip);
+  });
+  renderVirtualCutRegions();
+}
+
+// ================= TIMELINE INTERACTION & DRAGGING =================
+
+function setupTimelineEvents() {
+  // Click on Ruler or Waveform to seek
+  const handleSeekClick = (e) => {
+    if (isDraggingPlayhead || dragTarget || isSelectingCutRange || isDraggingCutEdge) return;
+    if (isRazorActive || e.shiftKey) return; // Handled by razor selection
+    const rect = timelineContent.getBoundingClientRect();
+    const clickX = e.clientX - rect.left;
+    const targetSec = Math.max(0, Math.min(totalDuration, clickX / pixelsPerSecond));
+    seekAudio(targetSec);
+  };
+
+  // Razor Cut Range Selection (Mouse Drag on Timeline / Waveform)
+  timelineContent.addEventListener('mousedown', (e) => {
+    if (isDraggingPlayhead || dragTarget || isDraggingCutEdge) return;
+    if (!isRazorActive && !e.shiftKey) return;
+    
+    e.preventDefault();
+    const rect = timelineContent.getBoundingClientRect();
+    const clickX = Math.max(0, e.clientX - rect.left);
+    cutDragStartMs = Math.round((clickX / pixelsPerSecond) * 1000);
+    isSelectingCutRange = true;
+    setCutSelection(cutDragStartMs, cutDragStartMs + 50);
+  });
+
+  timelineRuler.addEventListener('click', handleSeekClick);
+  waveformTrack.addEventListener('click', handleSeekClick);
+
+  // Cut Edge Handles dragging
+  if (cutEdgeLeft) {
+    cutEdgeLeft.addEventListener('mousedown', (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      isDraggingCutEdge = 'left';
+    });
+  }
+  if (cutEdgeRight) {
+    cutEdgeRight.addEventListener('mousedown', (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      isDraggingCutEdge = 'right';
+    });
+  }
+
+  // Playhead scrubber drag
+  playheadHead.addEventListener('mousedown', (e) => {
+    isDraggingPlayhead = true;
+    e.preventDefault();
+  });
+
+  // Global mousemove for dragging
+  window.addEventListener('mousemove', (e) => {
+    // 1. Playhead dragging
+    if (isDraggingPlayhead) {
+      const rect = timelineContent.getBoundingClientRect();
+      const currentX = e.clientX - rect.left;
+      const targetSec = Math.max(0, Math.min(totalDuration, currentX / pixelsPerSecond));
+      seekAudio(targetSec);
+      showDragTooltip(e.clientX, e.clientY, `${formatSeconds(targetSec)}`);
+      return;
+    }
+
+    // CapCut Razor Cut Range Dragging
+    if (isSelectingCutRange) {
+      const rect = timelineContent.getBoundingClientRect();
+      const curX = Math.max(0, e.clientX - rect.left);
+      const curMs = Math.round((curX / pixelsPerSecond) * 1000);
+      const s = Math.min(cutDragStartMs, curMs);
+      const eMs = Math.max(cutDragStartMs, curMs);
+      setCutSelection(s, eMs);
+      showDragTooltip(e.clientX, e.clientY, `Cut: ${formatMs(s)} → ${formatMs(eMs)} (${((eMs-s)/1000).toFixed(2)}s)`);
+      return;
+    }
+
+    // Cut Edge Handles Dragging
+    if (isDraggingCutEdge && activeCutSelection) {
+      const rect = timelineContent.getBoundingClientRect();
+      const curX = Math.max(0, e.clientX - rect.left);
+      const curMs = Math.max(0, Math.min(Math.round(totalDuration * 1000), Math.round((curX / pixelsPerSecond) * 1000)));
+      
+      if (isDraggingCutEdge === 'left') {
+        activeCutSelection.startMs = Math.min(curMs, activeCutSelection.endMs - 100);
+      } else {
+        activeCutSelection.endMs = Math.max(curMs, activeCutSelection.startMs + 100);
+      }
+      updateCutSelectionUI();
+      const dur = activeCutSelection.endMs - activeCutSelection.startMs;
+      showDragTooltip(e.clientX, e.clientY, `Cut: ${formatMs(activeCutSelection.startMs)} → ${formatMs(activeCutSelection.endMs)} (${(dur/1000).toFixed(2)}s)`);
+      return;
+    }
+
+    // 2. Region Handle dragging (CapCut Style Trim)
+    if (dragTarget) {
+      const deltaX = e.clientX - dragTarget.initialMouseX;
+      const deltaMs = Math.round((deltaX / pixelsPerSecond) * 1000);
+      const box = currentLessonData.grid_boxes[dragTarget.boxIndex];
+
+      if (dragTarget.type === 'handle-left') {
+        // Trimming start time
+        let newStart = dragTarget.initialStart + deltaMs;
+        newStart = Math.max(0, Math.min(newStart, box.single_tap_end_ms - 150));
+        box.single_tap_start_ms = newStart;
+        showDragTooltip(e.clientX, e.clientY, `Start: ${formatMs(newStart)} (${deltaMs > 0 ? '+' : ''}${deltaMs}ms)`);
+      } else if (dragTarget.type === 'handle-right') {
+        // Trimming end time
+        let newEnd = dragTarget.initialEnd + deltaMs;
+        newEnd = Math.max(box.single_tap_start_ms + 150, Math.min(newEnd, totalDuration * 1000));
+        box.single_tap_end_ms = newEnd;
+        showDragTooltip(e.clientX, e.clientY, `End: ${formatMs(newEnd)} (${deltaMs > 0 ? '+' : ''}${deltaMs}ms)`);
+      } else if (dragTarget.type === 'clip-body') {
+        // Shifting entire clip
+        const duration = dragTarget.initialEnd - dragTarget.initialStart;
+        let newStart = dragTarget.initialStart + deltaMs;
+        let newEnd = newStart + duration;
+        if (newStart >= 0 && newEnd <= totalDuration * 1000) {
+          box.single_tap_start_ms = newStart;
+          box.single_tap_end_ms = newEnd;
+          showDragTooltip(e.clientX, e.clientY, `Shift: ${formatMs(newStart)} → ${formatMs(newEnd)}`);
+        }
+      }
+
+      markBoxModified(dragTarget.boxIndex);
+      updateClipElement(dragTarget.boxIndex);
+      updateWordCardTimings(dragTarget.boxIndex);
+    }
+  });
+
+  // Global mouseup to finish drag
+  window.addEventListener('mouseup', () => {
+    if (isSelectingCutRange) {
+      isSelectingCutRange = false;
+      hideDragTooltip();
+      if (activeCutSelection && (activeCutSelection.endMs - activeCutSelection.startMs < 100)) {
+        clearCutSelection();
+      }
+    }
+    if (isDraggingCutEdge) {
+      isDraggingCutEdge = null;
+      hideDragTooltip();
+    }
+    if (isDraggingPlayhead) {
+      isDraggingPlayhead = false;
+      hideDragTooltip();
+    }
+    if (dragTarget) {
+      const idx = dragTarget.boxIndex;
+      dragTarget = null;
+      hideDragTooltip();
+      // Auto-preview segment after trim
+      playWordOnly(idx);
+    }
+  });
+
+  // Zoom with Ctrl + Wheel
+  timelineViewport.addEventListener('wheel', (e) => {
+    if (e.ctrlKey) {
+      e.preventDefault();
+      const zoomDelta = e.deltaY < 0 ? 15 : -15;
+      zoomChange(zoomDelta);
+    }
+  });
+
+  // Audio timeupdate
+  audio.addEventListener('timeupdate', () => {
+    const curTime = audio.currentTime;
+    const curMs = Math.round(curTime * 1000);
+  // 0. Virtual Cut seamless skipping during normal playback
+  if (virtualCuts.length > 0 && isPlaying && !isExplicitCutPreview) {
+    for (const cut of virtualCuts) {
+      if (curMs >= cut.startMs && curMs < cut.endMs) {
+        seekAudio((cut.endMs + 10) / 1000);
+        return;
+      }
+    }
+  }
+
+    timeDisplay.textContent = formatSeconds(curTime);
+    updatePlayheadPosition(curTime);
+    renderWaveform(); // Update waveform progress color
+
+    const match = findBoxAtTime(curMs);
+    const gapBadge = document.getElementById('gapStatusBadge');
+
+    if (match) {
+      if (gapBadge) {
+        gapBadge.textContent = `#${match.box.grid_box_number} ${match.box.direct_text}`;
+        gapBadge.style.color = 'var(--primary)';
+        gapBadge.style.borderColor = 'var(--primary)';
+        gapBadge.style.background = 'rgba(16, 185, 129, 0.2)';
+      }
+      audio.muted = false;
+    } else {
+      // In Gap outside all boxes
+      if (muteGaps && isPlaying && !isPlayingWordOnly) {
+        audio.muted = true;
+        if (gapBadge) {
+          gapBadge.textContent = '🔇 MUTED GAP';
+          gapBadge.style.color = 'var(--warning)';
+          gapBadge.style.borderColor = 'var(--warning)';
+          gapBadge.style.background = 'rgba(245, 158, 11, 0.2)';
+        }
+      } else {
+        audio.muted = false;
+        if (gapBadge) {
+          gapBadge.textContent = 'GAP';
+          gapBadge.style.color = 'var(--text-dim)';
+          gapBadge.style.borderColor = 'var(--border)';
+          gapBadge.style.background = 'var(--bg-card)';
+        }
+      }
+
+      // Auto-skip gaps if enabled
+      if (skipGaps && isPlaying && !isPlayingWordOnly) {
+        const next = findNextBox(curMs);
+        if (next) {
+          seekAudio(next.box.single_tap_start_ms / 1000.0);
+          selectWord(next.index);
+        }
+      }
+    }
+  });
+
+  audio.addEventListener('ended', () => {
+    pauseAudio();
+  });
+}
+
+function startHandleDrag(e, idx, action) {
+  e.stopPropagation();
+  e.preventDefault();
+  selectWord(idx);
+  const box = currentLessonData.grid_boxes[idx];
+  dragTarget = {
+    type: action,
+    boxIndex: idx,
+    initialMouseX: e.clientX,
+    initialStart: box.single_tap_start_ms,
+    initialEnd: box.single_tap_end_ms
+  };
+}
+
+function startClipBodyDrag(e, idx) {
+  e.preventDefault();
+  const box = currentLessonData.grid_boxes[idx];
+  dragTarget = {
+    type: 'clip-body',
+    boxIndex: idx,
+    initialMouseX: e.clientX,
+    initialStart: box.single_tap_start_ms,
+    initialEnd: box.single_tap_end_ms
+  };
+}
+
+// Update single clip DOM without re-rendering all
+function updateClipElement(idx) {
+  const box = currentLessonData.grid_boxes[idx];
+  const clip = document.getElementById(`clip-${idx}`);
+  if (!clip) return;
+
+  const startSec = box.single_tap_start_ms / 1000;
+  const endSec = box.single_tap_end_ms / 1000;
+  const leftPx = startSec * pixelsPerSecond;
+  const widthPx = Math.max(20, (endSec - startSec) * pixelsPerSecond);
+
+  clip.style.left = `${leftPx}px`;
+  clip.style.width = `${widthPx}px`;
+  clip.classList.add('modified');
+
+  const durSpan = clip.querySelector('.clip-header span:last-child');
+  if (durSpan) durSpan.textContent = `${((box.single_tap_end_ms - box.single_tap_start_ms) / 1000).toFixed(2)}s`;
+
+  const footerSpans = clip.querySelectorAll('.clip-footer span');
+  if (footerSpans.length === 2) {
+    footerSpans[0].textContent = formatMs(box.single_tap_start_ms);
+    footerSpans[1].textContent = formatMs(box.single_tap_end_ms);
+  }
+}
+
+function showDragTooltip(x, y, text) {
+  dragTooltip.textContent = text;
+  dragTooltip.style.left = `${x + 12}px`;
+  dragTooltip.style.top = `${y - 28}px`;
+  dragTooltip.style.display = 'block';
+}
+
+function hideDragTooltip() {
+  dragTooltip.style.display = 'none';
+}
+
+// ================= ZOOM & NAVIGATION =================
+
+function setZoom(val) {
+  pixelsPerSecond = parseInt(val);
+  document.getElementById('zoomSlider').value = val;
+  updateTimelineWidth();
+  renderRuler();
+  renderWaveform();
+  renderRegionClips();
+  updatePlayheadPosition(audio.currentTime);
+}
+
+function zoomChange(delta) {
+  const current = parseInt(document.getElementById('zoomSlider').value);
+  const next = Math.max(20, Math.min(300, current + delta));
+  setZoom(next);
+}
+
+// Auto-zoom and center around the active word
+function zoomToActiveWord() {
+  if (!currentLessonData) return;
+  const box = currentLessonData.grid_boxes[activeBoxIndex];
+  if (!box) return;
+
+  setZoom(120);
+
+  const startSec = box.single_tap_start_ms / 1000;
+  const centerPx = startSec * pixelsPerSecond;
+  timelineViewport.scrollLeft = centerPx - (timelineViewport.clientWidth / 2);
+}
+
+function fitAllTimeline() {
+  if (!totalDuration) return;
+  const autoZoom = Math.max(20, Math.floor(timelineViewport.clientWidth / totalDuration));
+  setZoom(autoZoom);
+  timelineViewport.scrollLeft = 0;
+}
+
+// ================= GAP MUTING & SKIPPING HELPERS =================
+
+function findBoxAtTime(curMs) {
+  if (!currentLessonData || !currentLessonData.grid_boxes) return null;
+  const boxes = currentLessonData.grid_boxes;
+  for (let i = 0; i < boxes.length; i++) {
+    if (curMs >= boxes[i].single_tap_start_ms && curMs <= boxes[i].single_tap_end_ms) {
+      return { box: boxes[i], index: i };
+    }
+  }
+  return null;
+}
+
+function findNextBox(curMs) {
+  if (!currentLessonData || !currentLessonData.grid_boxes) return null;
+  const boxes = currentLessonData.grid_boxes;
+  for (let i = 0; i < boxes.length; i++) {
+    if (boxes[i].single_tap_start_ms > curMs + 30) {
+      return { box: boxes[i], index: i };
+    }
+  }
+  return null;
+}
+
+function toggleMuteGaps() {
+  muteGaps = !muteGaps;
+  const stateEl = document.getElementById('muteGapsState');
+  if (stateEl) {
+    stateEl.textContent = muteGaps ? 'ON' : 'OFF';
+    stateEl.style.color = muteGaps ? 'var(--primary)' : 'var(--text-dim)';
+  }
+  if (!muteGaps) audio.muted = false;
+  showToast(muteGaps ? '🔇 Mute Gaps ON: Silence enforced between boxes' : '🔊 Mute Gaps OFF: Raw gaps audible');
+}
+
+function toggleSkipGaps() {
+  skipGaps = !skipGaps;
+  const stateEl = document.getElementById('skipGapsState');
+  if (stateEl) {
+    stateEl.textContent = skipGaps ? 'ON' : 'OFF';
+    stateEl.style.color = skipGaps ? 'var(--primary)' : 'var(--text-dim)';
+  }
+  showToast(skipGaps ? '⏭️ Skip Gaps ON: Auto-jumps directly to next word' : '⏸️ Skip Gaps OFF');
+}
+
+// ================= PLAYBACK CONTROLS =================
+
+function togglePlay() {
+  if (isPlaying) {
+    pauseAudio();
+  } else {
+    playAudio();
+  }
+}
+
+function playAudio() {
+  audio.play();
+  isPlaying = true;
+  document.getElementById('playIcon').textContent = '⏸';
+  document.getElementById('btnPlay').classList.add('btn-primary');
+}
+
+function pauseAudio() {
+  audio.pause();
+  isPlaying = false;
+  isPlayingWordOnly = false;
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+  document.getElementById('playIcon').textContent = '▶';
+  document.getElementById('btnPlay').classList.remove('btn-primary');
+}
+
+function seekAudio(sec) {
+  audio.currentTime = sec;
+  updatePlayheadPosition(sec);
+  timeDisplay.textContent = formatSeconds(sec);
+}
+
+function updatePlayheadPosition(sec) {
+  const x = sec * pixelsPerSecond;
+  playheadNeedle.style.left = `${x}px`;
+
+  // Auto-scroll timeline to follow playhead if playing
+  if (isPlaying) {
+    const scrollL = timelineViewport.scrollLeft;
+    const viewW = timelineViewport.clientWidth;
+    if (x > scrollL + viewW - 50 || x < scrollL) {
+      timelineViewport.scrollLeft = x - 50;
+    }
+  }
+}
+
+function setSpeed(rate) {
+  audio.playbackRate = parseFloat(rate);
+}
+
+// Play only the selected word clip
+function playWordOnly(idx) {
+  if (!currentLessonData) return;
+  const box = currentLessonData.grid_boxes[idx];
+  if (!box) return;
+
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+
+  const startSec = box.single_tap_start_ms / 1000;
+  const durationMs = box.single_tap_end_ms - box.single_tap_start_ms;
+
+  seekAudio(startSec);
+  playAudio();
+  isPlayingWordOnly = true;
+
+  stopWordTimer = setTimeout(() => {
+    if (isPlayingWordOnly) {
+      pauseAudio();
+    }
+  }, durationMs / audio.playbackRate);
+}
+
+function playActiveWord() {
+  playWordOnly(activeBoxIndex);
+}
+
+// ================= WORD SELECTION & CARDS =================
+
+function selectWord(idx) {
+  activeBoxIndex = idx;
+
+  // Highlight clip
+  document.querySelectorAll('.region-clip').forEach(c => c.classList.remove('active'));
+  const activeClip = document.getElementById(`clip-${idx}`);
+  if (activeClip) activeClip.classList.add('active');
+
+  // Highlight card
+  document.querySelectorAll('.word-card').forEach(c => c.classList.remove('active'));
+  const activeCard = document.getElementById(`card-${idx}`);
+  if (activeCard) {
+    activeCard.classList.add('active');
+    activeCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  // Scroll timeline to word
+  const box = currentLessonData.grid_boxes[idx];
+  const centerPx = (box.single_tap_start_ms / 1000) * pixelsPerSecond;
+  timelineViewport.scrollTo({
+    left: centerPx - (timelineViewport.clientWidth / 2),
+    behavior: 'smooth'
+  });
+}
+
+function selectNextWord() {
+  if (!currentLessonData) return;
+  if (activeBoxIndex < currentLessonData.grid_boxes.length - 1) {
+    selectWord(activeBoxIndex + 1);
+    playWordOnly(activeBoxIndex);
+  }
+}
+
+function selectPrevWord() {
+  if (!currentLessonData) return;
+  if (activeBoxIndex > 0) {
+    selectWord(activeBoxIndex - 1);
+    playWordOnly(activeBoxIndex);
+  }
+}
+
+function toggleAIFilter() {
+  isAIFilterActive = !isAIFilterActive;
+  const btn = document.getElementById('btnFilterAI');
+  if (isAIFilterActive) {
+    btn.style.background = '#7c3aed';
+    btn.style.color = '#ffffff';
+  } else {
+    btn.style.background = 'rgba(139,92,246,0.15)';
+    btn.style.color = '#c084fc';
+  }
+  renderWordCards();
+}
+
+function renderWordCards() {
+  const container = document.getElementById('cardsContainer');
+  container.innerHTML = '';
+
+  const boxes = currentLessonData.grid_boxes;
+  boxes.forEach((box, idx) => {
+    const isModified = modifiedBoxes.has(idx);
+    const card = document.createElement('div');
+    card.className = `word-card ${idx === activeBoxIndex ? 'active' : ''} ${isModified ? 'modified' : ''} ${box.ai_edited ? 'ai-edited' : ''}`;
+    card.id = `card-${idx}`;
+
+    const dur = ((box.single_tap_end_ms - box.single_tap_start_ms) / 1000).toFixed(2);
+
+    card.innerHTML = `
+      <div class="card-top">
+        <span class="card-num">#${box.grid_box_number}</span>
+        ${box.ai_edited ? `<span class="badge-ai" title="${box.ai_note || 'AI Cleaned'}">🤖 AI Cleaned</span>` : `<span style="font-size:10px;color:var(--text-dim);">Click to jump & edit</span>`}
+      </div>
+      
+      <div class="card-arabic">${box.direct_text || ''}</div>
+      ${box.tahaajji_text ? `<div class="card-tahaajji">${box.tahaajji_text}</div>` : ''}
+
+      <div class="card-timings" id="timings-${idx}">
+        <span class="start">Start: ${formatMs(box.single_tap_start_ms)}</span>
+        <span class="end">End: ${formatMs(box.single_tap_end_ms)}</span>
+        <span class="dur">${dur}s</span>
+      </div>
+
+      <div class="card-nudge">
+        <button class="nudge-btn" onclick="event.stopPropagation(); nudgeBox(${idx}, 'start', -50)" title="Start -50ms">◀ -50ms</button>
+        <button class="nudge-btn" onclick="event.stopPropagation(); nudgeBox(${idx}, 'start', 50)" title="Start +50ms">+50ms ▶</button>
+        <button class="nudge-btn" onclick="event.stopPropagation(); nudgeBox(${idx}, 'end', -50)" title="End -50ms">◀ -50ms</button>
+        <button class="nudge-btn" onclick="event.stopPropagation(); nudgeBox(${idx}, 'end', 50)" title="End +50ms">+50ms ▶</button>
+      </div>
+    `;
+
+    card.addEventListener('click', () => {
+      selectWord(idx);
+      playWordOnly(idx);
+    });
+
+    container.appendChild(card);
+  });
+}
+
+function updateWordCardTimings(idx) {
+  const box = currentLessonData.grid_boxes[idx];
+  const el = document.getElementById(`timings-${idx}`);
+  if (!el) return;
+
+  const dur = ((box.single_tap_end_ms - box.single_tap_start_ms) / 1000).toFixed(2);
+  el.innerHTML = `
+    <span class="start">Start: ${formatMs(box.single_tap_start_ms)}</span>
+    <span class="end">End: ${formatMs(box.single_tap_end_ms)}</span>
+    <span class="dur">${dur}s</span>
+  `;
+
+  const card = document.getElementById(`card-${idx}`);
+  if (card) card.classList.add('modified');
+}
+
+function nudgeBox(idx, which, deltaMs) {
+  const box = currentLessonData.grid_boxes[idx];
+  if (which === 'start') {
+    box.single_tap_start_ms = Math.max(0, box.single_tap_start_ms + deltaMs);
+  } else {
+    box.single_tap_end_ms = Math.max(box.single_tap_start_ms + 100, box.single_tap_end_ms + deltaMs);
+  }
+  markBoxModified(idx);
+  updateClipElement(idx);
+  updateWordCardTimings(idx);
+  playWordOnly(idx);
+}
+
+// ================= PROFESSIONAL DAW KEYBOARD SHORTCUTS =================
+
+function setupKeyboardShortcuts() {
+  window.addEventListener('keydown', (e) => {
+    // Ignore if typing inside input
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+
+    switch (e.code) {
+      case 'Space':
+        e.preventDefault();
+        togglePlay();
+        break;
+
+      case 'KeyL':
+        e.preventDefault();
+        playActiveWord();
+        break;
+
+      case 'KeyM':
+        e.preventDefault();
+        toggleMuteGaps();
+        break;
+
+      case 'KeyK':
+        e.preventDefault();
+        toggleSkipGaps();
+        break;
+
+      // In Point (I): set start to current playhead
+      case 'KeyI':
+        e.preventDefault();
+        setInPointAtPlayhead();
+        break;
+
+      // Out Point (O): set end to current playhead
+      case 'KeyO':
+        e.preventDefault();
+        setOutPointAtPlayhead();
+        break;
+
+      case 'KeyC':
+        e.preventDefault();
+        toggleRazorTool();
+        break;
+
+      case 'Delete':
+      case 'Backspace':
+        if (activeCutSelection && !e.target.matches('input, textarea')) {
+          e.preventDefault();
+          executeDirectCut();
+        }
+        break;
+
+      case 'Escape':
+        if (activeCutSelection) {
+          e.preventDefault();
+          clearCutSelection();
+        } else {
+          closeHelp();
+          closeCutModal();
+        }
+        break;
+
+      // Nudge Start
+      case 'BracketLeft':
+        e.preventDefault();
+        nudgeBox(activeBoxIndex, 'start', -50);
+        break;
+      case 'BracketRight':
+        e.preventDefault();
+        nudgeBox(activeBoxIndex, 'start', 50);
+        break;
+
+      // Nudge End
+      case 'Semicolon':
+        e.preventDefault();
+        nudgeBox(activeBoxIndex, 'end', -50);
+        break;
+      case 'Quote':
+        e.preventDefault();
+        nudgeBox(activeBoxIndex, 'end', 50);
+        break;
+
+      // Next / Prev word
+      case 'Tab':
+        e.preventDefault();
+        if (e.shiftKey) selectPrevWord();
+        else selectNextWord();
+        break;
+
+      // Arrow keys: seek audio by 100ms
+      case 'ArrowRight':
+        e.preventDefault();
+        seekAudio(Math.min(totalDuration, audio.currentTime + 0.1));
+        break;
+      case 'ArrowLeft':
+        e.preventDefault();
+        seekAudio(Math.max(0, audio.currentTime - 0.1));
+        break;
+
+      // Save
+      case 'KeyS':
+        if (e.ctrlKey) {
+          e.preventDefault();
+          saveAllChanges();
+        }
+        break;
+    }
+  });
+}
+
+function setInPointAtPlayhead() {
+  const curMs = Math.round(audio.currentTime * 1000);
+  const box = currentLessonData.grid_boxes[activeBoxIndex];
+  if (curMs < box.single_tap_end_ms) {
+    box.single_tap_start_ms = curMs;
+    markBoxModified(activeBoxIndex);
+    updateClipElement(activeBoxIndex);
+    updateWordCardTimings(activeBoxIndex);
+    showToast(`✅ Start of #${box.grid_box_number} set to: ${formatMs(curMs)}`);
+  }
+}
+
+function setOutPointAtPlayhead() {
+  const curMs = Math.round(audio.currentTime * 1000);
+  const box = currentLessonData.grid_boxes[activeBoxIndex];
+  if (curMs > box.single_tap_start_ms) {
+    box.single_tap_end_ms = curMs;
+    markBoxModified(activeBoxIndex);
+    updateClipElement(activeBoxIndex);
+    updateWordCardTimings(activeBoxIndex);
+    showToast(`✅ End of #${box.grid_box_number} set to: ${formatMs(curMs)}`);
+  }
+}
+
+// ================= SAVE & NOTIFICATION =================
+
+function markBoxModified(idx) {
+  modifiedBoxes.add(idx);
+  updateSaveButton();
+}
+
+
+function updateSaveButton() {
+  const btnSave = document.getElementById('btnSave');
+  const count = modifiedBoxes.size;
+  const cutsCount = virtualCuts.length;
+  if (count > 0 || cutsCount > 0) {
+    btnSave.classList.add('has-changes');
+    const items = [];
+    if (cutsCount > 0) items.push(`${cutsCount} ✂️`);
+    if (count > 0) items.push(`${count} 📦`);
+    btnSave.textContent = `💾 Save Changes (${items.join(', ')})`;
+  } else {
+    btnSave.classList.remove('has-changes');
+    btnSave.textContent = '💾 Save Changes';
+  }
+}
+
+async function saveAllChanges() {
+  const hasCuts = virtualCuts.length > 0;
+  const hasBoxEdits = modifiedBoxes.size > 0;
+  if (!currentLessonData || (!hasCuts && !hasBoxEdits)) {
+    showToast('No unsaved changes or cuts to commit.');
+    return;
+  }
+
+  const cutsCount = virtualCuts.length;
+  showStatus(hasCuts 
+    ? `Applying ${cutsCount} cuts to audio and saving lesson...` 
+    : 'Saving changes to JSON file...'
+  );
+
+  try {
+    const payload = {
+      lesson_data: currentLessonData,
+      cuts: virtualCuts.map(c => ({ start_ms: c.startMs, end_ms: c.endMs }))
+    };
+
+    const res = await fetch(`/api/lesson/${currentLessonNum}/save`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const result = await res.json();
+    if (result.status === 'ok') {
+      virtualCuts = [];
+      renderVirtualCutRegions();
+      modifiedBoxes.clear();
+      updateSaveButton();
+      document.querySelectorAll('.modified').forEach(el => el.classList.remove('modified'));
+      showToast(`🎉 Lesson ${currentLessonNum} saved successfully! ${hasCuts ? `(${result.cuts_applied} cuts applied, ${result.total_cut_ms}ms removed)` : ''}`);
+      showStatus('');
+
+      // If cuts were applied to MP3, refresh audio with cache-buster
+      if (hasCuts) {
+        audio.src = `/audio/lesson_${String(currentLessonNum).padStart(2, '0')}.mp3?t=${Date.now()}`;
+        loadAndDecodeAudio(currentLessonNum);
+      }
+    } else {
+      showToast('Error saving changes: ' + result.message, true);
+    }
+  } catch (err) {
+    showToast('Failed to save: ' + err.message, true);
+  }
+}
+
+
+// ================= UTILITIES =================
+
+function formatSeconds(sec) {
+  const mins = Math.floor(sec / 60);
+  const secs = Math.floor(sec % 60);
+  const ms = Math.floor((sec % 1) * 1000);
+  return `${String(mins).padStart(2,'0')}:${String(secs).padStart(2,'0')}.${String(ms).padStart(3,'0')}`;
+}
+
+function formatMs(ms) {
+  return formatSeconds(ms / 1000);
+}
+
+function showToast(msg, isError = false) {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.className = `toast show ${isError ? 'error' : ''}`;
+  setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+function showStatus(text) {
+  document.getElementById('audioLoadingStatus').textContent = text;
+}
+
+function openHelp() {
+  document.getElementById('helpModal').style.display = 'flex';
+}
+
+function closeHelp(e) {
+  document.getElementById('helpModal').style.display = 'none';
+}
+
+// ================= AUDIO CUT & SPLICE =================
+
+function openCutModal() {
+  const modal = document.getElementById('cutModal');
+  modal.style.display = 'flex';
+  
+  // Default values to current playhead
+  const curMs = Math.round(audio.currentTime * 1000);
+  const startInput = document.getElementById('cutStartInput');
+  const endInput = document.getElementById('cutEndInput');
+  
+  if (!startInput.value) startInput.value = curMs;
+  if (!endInput.value) endInput.value = curMs + 1000;
+  updateCutDurationDisplay();
+}
+
+function closeCutModal(e) {
+  document.getElementById('cutModal').style.display = 'none';
+  pauseAudio();
+}
+
+function setCutPoint(which) {
+  const curMs = Math.round(audio.currentTime * 1000);
+  if (which === 'start') {
+    document.getElementById('cutStartInput').value = curMs;
+  } else {
+    document.getElementById('cutEndInput').value = curMs;
+  }
+  updateCutDurationDisplay();
+}
+
+function updateCutDurationDisplay() {
+  const s = parseInt(document.getElementById('cutStartInput').value) || 0;
+  const e = parseInt(document.getElementById('cutEndInput').value) || 0;
+  const dur = Math.max(0, e - s);
+  const disp = document.getElementById('cutDurationDisplay');
+  disp.textContent = `${dur.toLocaleString()} ms (${(dur/1000).toFixed(2)}s)`;
+  if (e <= s) {
+    disp.style.color = 'var(--danger)';
+  } else {
+    disp.style.color = 'var(--accent)';
+  }
+}
+
+function previewCutRange() {
+  const s = parseInt(document.getElementById('cutStartInput').value) || 0;
+  const e = parseInt(document.getElementById('cutEndInput').value) || 0;
+  if (e <= s) {
+    showToast('Cut End must be greater than Cut Start', true);
+    return;
+  }
+  seekAudio(s / 1000.0);
+  playAudio();
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+  stopWordTimer = setTimeout(() => {
+    pauseAudio();
+  }, (e - s) / audio.playbackRate);
+}
+
+function previewSpliceResult() {
+  const s = parseInt(document.getElementById('cutStartInput').value) || 0;
+  const e = parseInt(document.getElementById('cutEndInput').value) || 0;
+  if (e <= s) {
+    showToast('Cut End must be greater than Cut Start', true);
+    return;
+  }
+  // Play 1s before cut, then jump to after cut
+  const preStart = Math.max(0, s - 1000);
+  seekAudio(preStart / 1000.0);
+  playAudio();
+  
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+  stopWordTimer = setTimeout(() => {
+    // Jump over cut segment!
+    seekAudio(e / 1000.0);
+    setTimeout(() => {
+      pauseAudio();
+    }, 1200 / audio.playbackRate);
+  }, (s - preStart) / audio.playbackRate);
+}
+
+function toggleRazorTool(forceState) {
+  if (typeof forceState === 'boolean') {
+    isRazorActive = forceState;
+  } else {
+    isRazorActive = !isRazorActive;
+  }
+  if (btnRazor) {
+    if (isRazorActive) {
+      btnRazor.classList.add('btn-razor-active');
+      razorState.textContent = 'ON (Drag waveform)';
+      razorState.style.color = 'var(--danger)';
+      showToast('✂️ Razor Cut Tool ON: Drag mouse on timeline waveform to select audio to delete!');
+    } else {
+      btnRazor.classList.remove('btn-razor-active');
+      razorState.textContent = 'OFF';
+      razorState.style.color = 'var(--text-dim)';
+    }
+  }
+}
+
+function setCutSelection(startMs, endMs) {
+  startMs = Math.max(0, Math.round(startMs));
+  endMs = Math.min(Math.round(totalDuration * 1000), Math.round(endMs));
+  if (endMs <= startMs) endMs = startMs + 100;
+  activeCutSelection = { startMs, endMs };
+  updateCutSelectionUI();
+}
+
+function updateCutSelectionUI() {
+  if (!activeCutSelection || !cutOverlay) return;
+  const s = activeCutSelection.startMs;
+  const e = activeCutSelection.endMs;
+  const leftPx = (s / 1000.0) * pixelsPerSecond;
+  const widthPx = Math.max(10, ((e - s) / 1000.0) * pixelsPerSecond);
+  
+  cutOverlay.style.display = 'block';
+  cutOverlay.style.left = `${leftPx}px`;
+  cutOverlay.style.width = `${widthPx}px`;
+
+  // Update floating HUD
+  if (cutHud) {
+    cutHud.style.display = 'flex';
+    hudCutTimes.textContent = `${formatSeconds(s/1000)} - ${formatSeconds(e/1000)}`;
+    const durSec = ((e - s) / 1000.0).toFixed(2);
+    hudCutDur.textContent = `${durSec}s (${(e - s).toLocaleString()}ms)`;
+  }
+
+  // Also sync modal inputs if opened
+  const startInput = document.getElementById('cutStartInput');
+  const endInput = document.getElementById('cutEndInput');
+  if (startInput) startInput.value = s;
+  if (endInput) endInput.value = e;
+  if (typeof updateCutDurationDisplay === 'function') updateCutDurationDisplay();
+}
+
+function clearCutSelection() {
+  activeCutSelection = null;
+  isSelectingCutRange = false;
+  isDraggingCutEdge = null;
+  if (cutOverlay) cutOverlay.style.display = 'none';
+  if (cutHud) cutHud.style.display = 'none';
+}
+
+function previewCutRangeDirect() {
+  if (!activeCutSelection) return;
+  const s = activeCutSelection.startMs;
+  const e = activeCutSelection.endMs;
+  seekAudio(s / 1000.0);
+  playAudio();
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+  stopWordTimer = setTimeout(() => {
+    pauseAudio();
+  }, (e - s) / audio.playbackRate);
+}
+
+function previewSpliceResultDirect() {
+  if (!activeCutSelection) return;
+  const s = activeCutSelection.startMs;
+  const e = activeCutSelection.endMs;
+  const preStart = Math.max(0, s - 1000);
+  seekAudio(preStart / 1000.0);
+  playAudio();
+  if (stopWordTimer) clearTimeout(stopWordTimer);
+  stopWordTimer = setTimeout(() => {
+    seekAudio(e / 1000.0);
+    setTimeout(() => {
+      pauseAudio();
+    }, 1200 / audio.playbackRate);
+  }, (s - preStart) / audio.playbackRate);
+}
+
+
+// ================= VIRTUAL CUTS & INSTANT PLAYBACK ENGINE =================
+
+function renderVirtualCutRegions() {
+  document.querySelectorAll('.virtual-cut-overlay').forEach(el => el.remove());
+  if (!timelineContent || !totalDuration || virtualCuts.length === 0) return;
+
+  virtualCuts.forEach((cut, idx) => {
+    const leftPx = (cut.startMs / 1000) * pixelsPerSecond;
+    const durSec = (cut.endMs - cut.startMs) / 1000;
+    const widthPx = Math.max(durSec * pixelsPerSecond, 18);
+
+    const cutEl = document.createElement('div');
+    cutEl.className = 'virtual-cut-overlay';
+    cutEl.style.left = `${leftPx}px`;
+    cutEl.style.width = `${widthPx}px`;
+    cutEl.style.top = '28px'; // below ruler
+    cutEl.style.bottom = '0px';
+    cutEl.title = `✂️ Cut #${idx+1}: ${cut.endMs - cut.startMs}ms (${formatMs(cut.startMs)} - ${formatMs(cut.endMs)})\nClick ✕ to restore`;
+
+    cutEl.innerHTML = `
+      <span class="cut-tag">✂️ ${cut.endMs - cut.startMs}ms</span>
+      <button class="cut-remove-btn" title="Undo this cut" onclick="undoVirtualCut(${cut.id}, event)">✕</button>
+    `;
+    timelineContent.appendChild(cutEl);
+  });
+}
+
+function undoVirtualCut(cutId, e) {
+  if (e) e.stopPropagation();
+  virtualCuts = virtualCuts.filter(c => c.id !== cutId);
+  renderVirtualCutRegions();
+  updateSaveButton();
+  showToast('↩️ Cut restored!');
+}
+
+function executeDirectCut() {
+  if (!activeCutSelection) {
+    showToast('No cut range selected! Drag mouse on waveform to select.', true);
+    return;
+  }
+  const s = activeCutSelection.startMs;
+  const e = activeCutSelection.endMs;
+  const dur = e - s;
+  if (dur < 50) {
+    showToast('Cut duration is too small (<50ms)', true);
+    return;
+  }
+
+  // 1. Add to virtual cuts (Instant 0ms, No reload, No freezing!)
+  virtualCuts.push({
+    id: Date.now() + Math.random(),
+    startMs: s,
+    endMs: e
+  });
+  virtualCuts.sort((a, b) => a.startMs - b.startMs);
+
+  // 2. Clear current razor selection
+  clearCutSelection();
+  closeCutModal();
+
+  // 3. Render and update
+  renderVirtualCutRegions();
+  updateSaveButton();
+  showToast(`✂️ Cut marked (${dur}ms)! Instant playback skipping active. Will permanently splice on Save.`);
+}
+
+function executeAudioCut() {
+  const s = parseInt(document.getElementById('cutStartInput').value) || 0;
+  const e = parseInt(document.getElementById('cutEndInput').value) || 0;
+  if (e <= s) {
+    showToast('Cut End must be greater than Cut Start', true);
+    return;
+  }
+  const dur = e - s;
+  virtualCuts.push({
+    id: Date.now() + Math.random(),
+    startMs: s,
+    endMs: e
+  });
+  virtualCuts.sort((a, b) => a.startMs - b.startMs);
+  closeCutModal();
+  renderVirtualCutRegions();
+  updateSaveButton();
+  showToast(`✂️ Cut marked (${dur}ms)! Skipped during playback. Will splice on Save.`);
+}
+
+function previewCutRangeDirect() {
+  if (!activeCutSelection) return;
+  isExplicitCutPreview = true;
+  playRange(activeCutSelection.startMs / 1000, activeCutSelection.endMs / 1000);
+  setTimeout(() => { isExplicitCutPreview = false; }, (activeCutSelection.endMs - activeCutSelection.startMs) / audio.playbackRate + 100);
+}
+
+function previewSpliceResultDirect() {
+  if (!activeCutSelection) return;
+  const s = activeCutSelection.startMs / 1000;
+  const e = activeCutSelection.endMs / 1000;
+  const preStart = Math.max(0, s - 1.5);
+  seekAudio(preStart);
+  playAudio();
+  setTimeout(() => {
+    seekAudio(e);
+  }, ((s - preStart) * 1000) / audio.playbackRate);
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,5977 @@
+{
+  "duration": 569.63,
+  "segments": [
+    {
+      "start": 7.42,
+      "end": 14.06,
+      "text": " ادَّرسُ الرابع عشر تدريباتٌ على الشدَّة والسُكُون",
+      "words": [
+        {
+          "word": " ادَّرسُ",
+          "start": 7.42,
+          "end": 8.82,
+          "probability": 0.4
+        },
+        {
+          "word": " الرابع",
+          "start": 8.82,
+          "end": 9.46,
+          "probability": 0.89
+        },
+        {
+          "word": " عشر",
+          "start": 9.46,
+          "end": 9.9,
+          "probability": 0.91
+        },
+        {
+          "word": " تدريباتٌ",
+          "start": 9.9,
+          "end": 12.28,
+          "probability": 0.83
+        },
+        {
+          "word": " على",
+          "start": 12.28,
+          "end": 12.52,
+          "probability": 0.95
+        },
+        {
+          "word": " الشدَّة",
+          "start": 12.52,
+          "end": 13.22,
+          "probability": 0.85
+        },
+        {
+          "word": " والسُكُون",
+          "start": 13.22,
+          "end": 14.06,
+          "probability": 0.7
+        }
+      ]
+    },
+    {
+      "start": 14.06,
+      "end": 24.72,
+      "text": " مِنْ فَتْحَ رَاجَ الدَّى مَرْدْ رَاطَمَّ وَوْسْكُونْ هُوْ مَرْرُوْكِ",
+      "words": [
+        {
+          "word": " مِنْ",
+          "start": 14.06,
+          "end": 16.78,
+          "probability": 0.24
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 16.78,
+          "end": 17.14,
+          "probability": 0.94
+        },
+        {
+          "word": " رَاجَ",
+          "start": 17.14,
+          "end": 17.72,
+          "probability": 0.55
+        },
+        {
+          "word": " الدَّى",
+          "start": 17.72,
+          "end": 18.1,
+          "probability": 0.73
+        },
+        {
+          "word": " مَرْدْ",
+          "start": 18.1,
+          "end": 18.76,
+          "probability": 0.66
+        },
+        {
+          "word": " رَاطَمَّ",
+          "start": 18.76,
+          "end": 20.66,
+          "probability": 0.74
+        },
+        {
+          "word": " وَوْسْكُونْ",
+          "start": 20.66,
+          "end": 21.52,
+          "probability": 0.81
+        },
+        {
+          "word": " هُوْ",
+          "start": 21.52,
+          "end": 22.9,
+          "probability": 0.76
+        },
+        {
+          "word": " مَرْرُوْكِ",
+          "start": 22.9,
+          "end": 24.72,
+          "probability": 0.69
+        }
+      ]
+    },
+    {
+      "start": 28.5,
+      "end": 29.98,
+      "text": " رَافَتْحَ بِالسُكُونْ هُوْ مَرْرُوكِ",
+      "words": [
+        {
+          "word": " رَافَتْحَ",
+          "start": 28.5,
+          "end": 29.9,
+          "probability": 0.74
+        },
+        {
+          "word": " بِالسُكُونْ",
+          "start": 29.9,
+          "end": 29.98,
+          "probability": 0.51
+        },
+        {
+          "word": " هُوْ",
+          "start": 29.98,
+          "end": 29.98,
+          "probability": 0.75
+        },
+        {
+          "word": " مَرْرُوكِ",
+          "start": 29.98,
+          "end": 29.98,
+          "probability": 0.81
+        }
+      ]
+    },
+    {
+      "start": 29.98,
+      "end": 50.98,
+      "text": " بَا شَدَّ رَبْ بَا كَسْرَيَا سُكُونْ بِرَبِّ مِنْ ضَمَّ دَالْ شَدَّ مُدْ دَالْ فَتْحَ تَسْكُونْ دَتْ مُتَّتْ حَا ضُمَّ قَافْ شَدَّ حُقْ",
+      "words": [
+        {
+          "word": " بَا",
+          "start": 29.98,
+          "end": 30.32,
+          "probability": 0.33
+        },
+        {
+          "word": " شَدَّ",
+          "start": 30.32,
+          "end": 30.82,
+          "probability": 0.65
+        },
+        {
+          "word": " رَبْ",
+          "start": 30.82,
+          "end": 31.82,
+          "probability": 0.62
+        },
+        {
+          "word": " بَا",
+          "start": 31.82,
+          "end": 33.42,
+          "probability": 0.89
+        },
+        {
+          "word": " كَسْرَيَا",
+          "start": 33.42,
+          "end": 34.06,
+          "probability": 0.77
+        },
+        {
+          "word": " سُكُونْ",
+          "start": 34.06,
+          "end": 34.64,
+          "probability": 0.82
+        },
+        {
+          "word": " بِرَبِّ",
+          "start": 34.64,
+          "end": 37.46,
+          "probability": 0.76
+        },
+        {
+          "word": " مِنْ",
+          "start": 37.46,
+          "end": 39.86,
+          "probability": 0.63
+        },
+        {
+          "word": " ضَمَّ",
+          "start": 39.86,
+          "end": 40.22,
+          "probability": 0.68
+        },
+        {
+          "word": " دَالْ",
+          "start": 40.22,
+          "end": 40.76,
+          "probability": 0.79
+        },
+        {
+          "word": " شَدَّ",
+          "start": 40.76,
+          "end": 41.08,
+          "probability": 0.97
+        },
+        {
+          "word": " مُدْ",
+          "start": 41.08,
+          "end": 42.62,
+          "probability": 0.91
+        },
+        {
+          "word": " دَالْ",
+          "start": 42.62,
+          "end": 43.28,
+          "probability": 0.95
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 43.28,
+          "end": 43.62,
+          "probability": 0.96
+        },
+        {
+          "word": " تَسْكُونْ",
+          "start": 43.62,
+          "end": 44.6,
+          "probability": 0.76
+        },
+        {
+          "word": " دَتْ",
+          "start": 44.6,
+          "end": 45.34,
+          "probability": 0.92
+        },
+        {
+          "word": " مُتَّتْ",
+          "start": 45.34,
+          "end": 48.22,
+          "probability": 0.9
+        },
+        {
+          "word": " حَا",
+          "start": 48.22,
+          "end": 48.94,
+          "probability": 0.63
+        },
+        {
+          "word": " ضُمَّ",
+          "start": 48.94,
+          "end": 49.26,
+          "probability": 0.78
+        },
+        {
+          "word": " قَافْ",
+          "start": 49.26,
+          "end": 49.86,
+          "probability": 0.77
+        },
+        {
+          "word": " شَدَّ",
+          "start": 49.86,
+          "end": 50.3,
+          "probability": 0.98
+        },
+        {
+          "word": " حُقْ",
+          "start": 50.3,
+          "end": 50.98,
+          "probability": 0.95
+        }
+      ]
+    },
+    {
+      "start": 51.98,
+      "end": 71.44,
+      "text": " قَافْتْحَ تَسْكُونْ قَتْ حُقْطْ خَافْتْحَ فَا شَدَّ خَفْ فَا فَتْحَ تَسْكُونْ فَتْ خَفْتْ تَفْتْحَ بَا شَدَّ تَبْ",
+      "words": [
+        {
+          "word": " قَافْتْحَ",
+          "start": 51.98,
+          "end": 53.12,
+          "probability": 0.41
+        },
+        {
+          "word": " تَسْكُونْ",
+          "start": 53.12,
+          "end": 54.06,
+          "probability": 0.52
+        },
+        {
+          "word": " قَتْ",
+          "start": 54.06,
+          "end": 54.66,
+          "probability": 0.81
+        },
+        {
+          "word": " حُقْطْ",
+          "start": 54.66,
+          "end": 57.16,
+          "probability": 0.63
+        },
+        {
+          "word": " خَافْتْحَ",
+          "start": 57.16,
+          "end": 59.5,
+          "probability": 0.91
+        },
+        {
+          "word": " فَا",
+          "start": 59.5,
+          "end": 59.92,
+          "probability": 0.7
+        },
+        {
+          "word": " شَدَّ",
+          "start": 59.92,
+          "end": 60.36,
+          "probability": 0.81
+        },
+        {
+          "word": " خَفْ",
+          "start": 60.36,
+          "end": 62.1,
+          "probability": 0.89
+        },
+        {
+          "word": " فَا",
+          "start": 62.1,
+          "end": 62.98,
+          "probability": 0.82
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 62.98,
+          "end": 63.4,
+          "probability": 0.98
+        },
+        {
+          "word": " تَسْكُونْ",
+          "start": 63.4,
+          "end": 64.38,
+          "probability": 0.95
+        },
+        {
+          "word": " فَتْ",
+          "start": 64.38,
+          "end": 65.52,
+          "probability": 0.98
+        },
+        {
+          "word": " خَفْتْ",
+          "start": 65.52,
+          "end": 67.78,
+          "probability": 0.94
+        },
+        {
+          "word": " تَفْتْحَ",
+          "start": 67.78,
+          "end": 69.62,
+          "probability": 0.87
+        },
+        {
+          "word": " بَا",
+          "start": 69.62,
+          "end": 70.06,
+          "probability": 0.84
+        },
+        {
+          "word": " شَدَّ",
+          "start": 70.06,
+          "end": 70.44,
+          "probability": 0.98
+        },
+        {
+          "word": " تَبْ",
+          "start": 70.44,
+          "end": 71.44,
+          "probability": 0.91
+        }
+      ]
+    },
+    {
+      "start": 72.44,
+      "end": 101.42,
+      "text": " بَا فَتْحَ تَسْكُونْ بَتْ تَبْتْ تَفْتْحَ تَخَافْتْحَ لَامْ شَدَّ خَلْ لَامْ فَتْحَ تَسْكُونْ لَتْ تَخَلْ لَتْ",
+      "words": [
+        {
+          "word": " بَا",
+          "start": 72.0,
+          "end": 72.7,
+          "probability": 0.2
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 72.7,
+          "end": 73.08,
+          "probability": 0.93
+        },
+        {
+          "word": " تَسْكُونْ",
+          "start": 73.08,
+          "end": 74.08,
+          "probability": 0.56
+        },
+        {
+          "word": " بَتْ",
+          "start": 74.08,
+          "end": 74.62,
+          "probability": 0.91
+        },
+        {
+          "word": " تَبْتْ",
+          "start": 74.62,
+          "end": 77.38,
+          "probability": 0.63
+        },
+        {
+          "word": " تَفْتْحَ",
+          "start": 77.38,
+          "end": 79.64,
+          "probability": 0.74
+        },
+        {
+          "word": " تَخَافْتْحَ",
+          "start": 79.64,
+          "end": 82.16,
+          "probability": 0.63
+        },
+        {
+          "word": " لَامْ",
+          "start": 82.16,
+          "end": 82.62,
+          "probability": 0.67
+        },
+        {
+          "word": " شَدَّ",
+          "start": 82.62,
+          "end": 82.98,
+          "probability": 0.93
+        },
+        {
+          "word": " خَلْ",
+          "start": 82.98,
+          "end": 83.84,
+          "probability": 0.74
+        },
+        {
+          "word": " لَامْ",
+          "start": 83.84,
+          "end": 84.98,
+          "probability": 0.94
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 84.98,
+          "end": 85.3,
+          "probability": 1.0
+        },
+        {
+          "word": " تَسْكُونْ",
+          "start": 85.3,
+          "end": 86.34,
+          "probability": 0.95
+        },
+        {
+          "word": " لَتْ",
+          "start": 86.34,
+          "end": 87.5,
+          "probability": 0.95
+        },
+        {
+          "word": " تَخَلْ",
+          "start": 87.5,
+          "end": 88.44,
+          "probability": 0.91
+        },
+        {
+          "word": " لَتْ",
+          "start": 88.44,
+          "end": 101.42,
+          "probability": 0.69
+        }
+      ]
+    },
+    {
+      "start": 133.36,
+      "end": 159.5,
+      "text": " وَا فَتْحَ شَا وَا فَتْحَ شِين شَدَّا وَشْشِين فَتْحَ فَا سْكُونْ شَفْ وَا شَفْ عين كَسراعي وَا شَفْعي بَا كَسرا صاد شدَّ بِص صاد فَتْحَ بَا سْكُونْ صابق بِص صابق",
+      "words": [
+        {
+          "word": " وَا",
+          "start": 133.36,
+          "end": 134.46,
+          "probability": 0.16
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 134.46,
+          "end": 134.94,
+          "probability": 0.77
+        },
+        {
+          "word": " شَا",
+          "start": 134.94,
+          "end": 135.46,
+          "probability": 0.35
+        },
+        {
+          "word": " وَا",
+          "start": 135.46,
+          "end": 136.72,
+          "probability": 0.7
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 136.72,
+          "end": 137.18,
+          "probability": 0.99
+        },
+        {
+          "word": " شِين",
+          "start": 137.18,
+          "end": 137.68,
+          "probability": 0.71
+        },
+        {
+          "word": " شَدَّا",
+          "start": 137.68,
+          "end": 138.3,
+          "probability": 0.7
+        },
+        {
+          "word": " وَشْشِين",
+          "start": 138.3,
+          "end": 140.5,
+          "probability": 0.72
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 140.5,
+          "end": 140.92,
+          "probability": 0.98
+        },
+        {
+          "word": " فَا",
+          "start": 140.92,
+          "end": 141.34,
+          "probability": 0.74
+        },
+        {
+          "word": " سْكُونْ",
+          "start": 141.34,
+          "end": 142.0,
+          "probability": 0.55
+        },
+        {
+          "word": " شَفْ",
+          "start": 142.0,
+          "end": 143.44,
+          "probability": 0.94
+        },
+        {
+          "word": " وَا",
+          "start": 143.44,
+          "end": 143.82,
+          "probability": 0.58
+        },
+        {
+          "word": " شَفْ",
+          "start": 143.82,
+          "end": 145.62,
+          "probability": 0.82
+        },
+        {
+          "word": " عين",
+          "start": 145.62,
+          "end": 146.2,
+          "probability": 0.8
+        },
+        {
+          "word": " كَسراعي",
+          "start": 146.2,
+          "end": 147.06,
+          "probability": 0.73
+        },
+        {
+          "word": " وَا",
+          "start": 147.06,
+          "end": 148.42,
+          "probability": 0.78
+        },
+        {
+          "word": " شَفْعي",
+          "start": 148.42,
+          "end": 149.98,
+          "probability": 0.75
+        },
+        {
+          "word": " بَا",
+          "start": 149.98,
+          "end": 151.76,
+          "probability": 0.79
+        },
+        {
+          "word": " كَسرا",
+          "start": 151.76,
+          "end": 152.14,
+          "probability": 0.91
+        },
+        {
+          "word": " صاد",
+          "start": 152.14,
+          "end": 152.56,
+          "probability": 0.82
+        },
+        {
+          "word": " شدَّ",
+          "start": 152.56,
+          "end": 153.06,
+          "probability": 0.58
+        },
+        {
+          "word": " بِص",
+          "start": 153.06,
+          "end": 153.5,
+          "probability": 0.7
+        },
+        {
+          "word": " صاد",
+          "start": 153.5,
+          "end": 155.44,
+          "probability": 0.75
+        },
+        {
+          "word": " فَتْحَ",
+          "start": 155.44,
+          "end": 155.82,
+          "probability": 0.93
+        },
+        {
+          "word": " بَا",
+          "start": 155.82,
+          "end": 156.3,
+          "probability": 0.81
+        },
+        {
+          "word": " سْكُونْ",
+          "start": 156.3,
+          "end": 156.82,
+          "probability": 0.96
+        },
+        {
+          "word": " صابق",
+          "start": 156.82,
+          "end": 157.28,
+          "probability": 0.54
+        },
+        {
+          "word": " بِص",
+          "start": 157.28,
+          "end": 158.68,
+          "probability": 0.96
+        },
+        {
+          "word": " صابق",
+          "start": 158.68,
+          "end": 159.5,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 159.5,
+      "end": 164.5,
+      "text": " راكس رري بالصباري",
+      "words": [
+        {
+          "word": " راكس",
+          "start": 159.5,
+          "end": 161.0,
+          "probability": 0.71
+        },
+        {
+          "word": " رري",
+          "start": 161.0,
+          "end": 161.44,
+          "probability": 0.54
+        },
+        {
+          "word": " بالصباري",
+          "start": 161.44,
+          "end": 164.5,
+          "probability": 0.58
+        }
+      ]
+    },
+    {
+      "start": 165.68,
+      "end": 168.72,
+      "text": " وافتح صاد شد وصد",
+      "words": [
+        {
+          "word": " وافتح",
+          "start": 165.68,
+          "end": 166.72,
+          "probability": 0.71
+        },
+        {
+          "word": " صاد",
+          "start": 166.72,
+          "end": 167.2,
+          "probability": 0.87
+        },
+        {
+          "word": " شد",
+          "start": 167.2,
+          "end": 167.54,
+          "probability": 0.75
+        },
+        {
+          "word": " وصد",
+          "start": 167.54,
+          "end": 168.72,
+          "probability": 0.71
+        }
+      ]
+    },
+    {
+      "start": 168.72,
+      "end": 171.42,
+      "text": " صاد فتح ياس كن صي",
+      "words": [
+        {
+          "word": " صاد",
+          "start": 168.72,
+          "end": 169.7,
+          "probability": 0.69
+        },
+        {
+          "word": " فتح",
+          "start": 169.7,
+          "end": 170.06,
+          "probability": 0.97
+        },
+        {
+          "word": " ياس",
+          "start": 170.06,
+          "end": 170.58,
+          "probability": 0.76
+        },
+        {
+          "word": " كن",
+          "start": 170.58,
+          "end": 170.96,
+          "probability": 0.73
+        },
+        {
+          "word": " صي",
+          "start": 170.96,
+          "end": 171.42,
+          "probability": 0.67
+        }
+      ]
+    },
+    {
+      "start": 173.3,
+      "end": 175.78,
+      "text": " وصي فاكس رفي",
+      "words": [
+        {
+          "word": " وصي",
+          "start": 173.3,
+          "end": 174.34,
+          "probability": 0.68
+        },
+        {
+          "word": " فاكس",
+          "start": 174.34,
+          "end": 175.38,
+          "probability": 0.94
+        },
+        {
+          "word": " رفي",
+          "start": 175.38,
+          "end": 175.78,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 176.5,
+      "end": 178.12,
+      "text": " وصي في",
+      "words": [
+        {
+          "word": " وصي",
+          "start": 176.5,
+          "end": 177.8,
+          "probability": 0.82
+        },
+        {
+          "word": " في",
+          "start": 177.8,
+          "end": 178.12,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 179.62,
+      "end": 181.96,
+      "text": " وافتح لام شد ول",
+      "words": [
+        {
+          "word": " وافتح",
+          "start": 179.62,
+          "end": 180.66,
+          "probability": 0.98
+        },
+        {
+          "word": " لام",
+          "start": 180.66,
+          "end": 181.08,
+          "probability": 0.73
+        },
+        {
+          "word": " شد",
+          "start": 181.08,
+          "end": 181.42,
+          "probability": 0.98
+        },
+        {
+          "word": " ول",
+          "start": 181.42,
+          "end": 181.96,
+          "probability": 0.47
+        }
+      ]
+    },
+    {
+      "start": 182.5,
+      "end": 185.6,
+      "text": " لام فتح ياس كن لي",
+      "words": [
+        {
+          "word": " لام",
+          "start": 182.5,
+          "end": 183.88,
+          "probability": 0.73
+        },
+        {
+          "word": " فتح",
+          "start": 183.88,
+          "end": 184.24,
+          "probability": 1.0
+        },
+        {
+          "word": " ياس",
+          "start": 184.24,
+          "end": 184.78,
+          "probability": 0.99
+        },
+        {
+          "word": " كن",
+          "start": 184.78,
+          "end": 185.22,
+          "probability": 0.98
+        },
+        {
+          "word": " لي",
+          "start": 185.22,
+          "end": 185.6,
+          "probability": 0.67
+        }
+      ]
+    },
+    {
+      "start": 186.5,
+      "end": 187.5,
+      "text": " واللي",
+      "words": [
+        {
+          "word": " واللي",
+          "start": 186.5,
+          "end": 187.5,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 187.5,
+      "end": 189.94,
+      "text": " لام كصر لي",
+      "words": [
+        {
+          "word": " لام",
+          "start": 187.5,
+          "end": 189.2,
+          "probability": 0.44
+        },
+        {
+          "word": " كصر",
+          "start": 189.2,
+          "end": 189.58,
+          "probability": 0.64
+        },
+        {
+          "word": " لي",
+          "start": 189.58,
+          "end": 189.94,
+          "probability": 0.07
+        }
+      ]
+    },
+    {
+      "start": 190.5,
+      "end": 191.5,
+      "text": " والليلي",
+      "words": [
+        {
+          "word": " والليلي",
+          "start": 190.5,
+          "end": 191.5,
+          "probability": 0.49
+        }
+      ]
+    },
+    {
+      "start": 194.28,
+      "end": 196.96,
+      "text": " وافتح تاش الدوض",
+      "words": [
+        {
+          "word": " وافتح",
+          "start": 194.28,
+          "end": 195.62,
+          "probability": 0.7
+        },
+        {
+          "word": " تاش",
+          "start": 195.62,
+          "end": 196.24,
+          "probability": 0.43
+        },
+        {
+          "word": " الدوض",
+          "start": 196.24,
+          "end": 196.96,
+          "probability": 0.35
+        }
+      ]
+    },
+    {
+      "start": 197.5,
+      "end": 200.94,
+      "text": " تاكس رياس كن لي",
+      "words": [
+        {
+          "word": " تاكس",
+          "start": 197.5,
+          "end": 199.32,
+          "probability": 0.52
+        },
+        {
+          "word": " رياس",
+          "start": 199.32,
+          "end": 199.9,
+          "probability": 0.28
+        },
+        {
+          "word": " كن",
+          "start": 199.9,
+          "end": 200.4,
+          "probability": 0.51
+        },
+        {
+          "word": " لي",
+          "start": 200.4,
+          "end": 200.94,
+          "probability": 0.0
+        }
+      ]
+    },
+    {
+      "start": 201.5,
+      "end": 202.5,
+      "text": " واتي",
+      "words": [
+        {
+          "word": " واتي",
+          "start": 201.5,
+          "end": 202.5,
+          "probability": 0.7
+        }
+      ]
+    },
+    {
+      "start": 203.4,
+      "end": 205.52,
+      "text": " نوكس رني",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 203.4,
+          "end": 205.1,
+          "probability": 0.71
+        },
+        {
+          "word": " رني",
+          "start": 205.1,
+          "end": 205.52,
+          "probability": 0.67
+        }
+      ]
+    },
+    {
+      "start": 205.52,
+      "end": 207.82,
+      "text": " واتيني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 205.52,
+          "end": 207.82,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 209.3,
+      "end": 211.5,
+      "text": " وافتح تاش الدوز",
+      "words": [
+        {
+          "word": " وافتح",
+          "start": 209.3,
+          "end": 210.64,
+          "probability": 0.98
+        },
+        {
+          "word": " تاش",
+          "start": 210.64,
+          "end": 211.26,
+          "probability": 0.59
+        },
+        {
+          "word": " الدوز",
+          "start": 211.26,
+          "end": 211.93,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 213.3,
+      "end": 216.08,
+      "text": " زافتح ياس كن زي",
+      "words": [
+        {
+          "word": " زافتح",
+          "start": 213.3,
+          "end": 214.64,
+          "probability": 0.82
+        },
+        {
+          "word": " ياس",
+          "start": 214.64,
+          "end": 215.16,
+          "probability": 0.92
+        },
+        {
+          "word": " كن",
+          "start": 215.16,
+          "end": 215.58,
+          "probability": 0.99
+        },
+        {
+          "word": " زي",
+          "start": 215.58,
+          "end": 216.08,
+          "probability": 0.79
+        }
+      ]
+    },
+    {
+      "start": 216.08,
+      "end": 217.88,
+      "text": " وزي",
+      "words": [
+        {
+          "word": " وزي",
+          "start": 216.08,
+          "end": 217.88,
+          "probability": 0.48
+        }
+      ]
+    },
+    {
+      "start": 221.82,
+      "end": 225.46,
+      "text": " تاضم واس كن تو",
+      "words": [
+        {
+          "word": " تاضم",
+          "start": 221.82,
+          "end": 223.22,
+          "probability": 0.43
+        },
+        {
+          "word": " واس",
+          "start": 223.22,
+          "end": 223.84,
+          "probability": 0.26
+        },
+        {
+          "word": " كن",
+          "start": 223.84,
+          "end": 224.34,
+          "probability": 0.25
+        },
+        {
+          "word": " تو",
+          "start": 224.34,
+          "end": 225.46,
+          "probability": 0.45
+        }
+      ]
+    },
+    {
+      "start": 225.46,
+      "end": 228.44,
+      "text": " واتيني وزي تو",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 225.46,
+          "end": 226.78,
+          "probability": 0.48
+        },
+        {
+          "word": " وزي",
+          "start": 226.78,
+          "end": 227.6,
+          "probability": 0.92
+        },
+        {
+          "word": " تو",
+          "start": 227.6,
+          "end": 228.44,
+          "probability": 0.76
+        }
+      ]
+    },
+    {
+      "start": 229.08,
+      "end": 230.32,
+      "text": " نوكس رني",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 229.08,
+          "end": 229.94,
+          "probability": 0.36
+        },
+        {
+          "word": " رني",
+          "start": 229.94,
+          "end": 230.32,
+          "probability": 0.25
+        }
+      ]
+    },
+    {
+      "start": 231.08,
+      "end": 234.08,
+      "text": " واتيني وزي توني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 231.08,
+          "end": 232.46,
+          "probability": 0.97
+        },
+        {
+          "word": " وزي",
+          "start": 232.46,
+          "end": 233.26,
+          "probability": 0.97
+        },
+        {
+          "word": " توني",
+          "start": 233.26,
+          "end": 234.08,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "start": 235.1,
+      "end": 238.28,
+      "text": " سين كصر جيم شد سيد",
+      "words": [
+        {
+          "word": " سين",
+          "start": 235.1,
+          "end": 236.36,
+          "probability": 0.59
+        },
+        {
+          "word": " كصر",
+          "start": 236.36,
+          "end": 236.68,
+          "probability": 0.27
+        },
+        {
+          "word": " جيم",
+          "start": 236.68,
+          "end": 237.18,
+          "probability": 0.44
+        },
+        {
+          "word": " شد",
+          "start": 237.18,
+          "end": 237.54,
+          "probability": 0.85
+        },
+        {
+          "word": " سيد",
+          "start": 237.54,
+          "end": 238.28,
+          "probability": 0.31
+        }
+      ]
+    },
+    {
+      "start": 239.08,
+      "end": 242.42,
+      "text": " جيم كصر ياس كن جي",
+      "words": [
+        {
+          "word": " جيم",
+          "start": 239.08,
+          "end": 239.8,
+          "probability": 0.99
+        },
+        {
+          "word": " كصر",
+          "start": 239.8,
+          "end": 240.2,
+          "probability": 0.92
+        },
+        {
+          "word": " ياس",
+          "start": 240.2,
+          "end": 240.7,
+          "probability": 0.78
+        },
+        {
+          "word": " كن",
+          "start": 240.7,
+          "end": 241.18,
+          "probability": 0.92
+        },
+        {
+          "word": " جي",
+          "start": 241.18,
+          "end": 242.42,
+          "probability": 0.69
+        }
+      ]
+    },
+    {
+      "start": 242.42,
+      "end": 244.26,
+      "text": " سجي",
+      "words": [
+        {
+          "word": " سجي",
+          "start": 242.42,
+          "end": 244.26,
+          "probability": 0.77
+        }
+      ]
+    },
+    {
+      "start": 244.26,
+      "end": 245.88,
+      "text": " نوكس رني",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 244.26,
+          "end": 245.34,
+          "probability": 0.05
+        },
+        {
+          "word": " رني",
+          "start": 245.34,
+          "end": 245.88,
+          "probability": 0.03
+        }
+      ]
+    },
+    {
+      "start": 245.88,
+      "end": 248.54,
+      "text": " واتيني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 245.88,
+          "end": 248.54,
+          "probability": 0.02
+        }
+      ]
+    },
+    {
+      "start": 250.08,
+      "end": 253.24,
+      "text": " سين كصر جيم شد سيد",
+      "words": [
+        {
+          "word": " سين",
+          "start": 250.08,
+          "end": 251.44,
+          "probability": 0.02
+        },
+        {
+          "word": " كصر",
+          "start": 251.44,
+          "end": 251.86,
+          "probability": 0.12
+        },
+        {
+          "word": " جيم",
+          "start": 251.86,
+          "end": 252.34,
+          "probability": 0.35
+        },
+        {
+          "word": " شد",
+          "start": 252.34,
+          "end": 252.68,
+          "probability": 0.69
+        },
+        {
+          "word": " سيد",
+          "start": 252.68,
+          "end": 253.24,
+          "probability": 0.3
+        }
+      ]
+    },
+    {
+      "start": 254.26,
+      "end": 257.24,
+      "text": " جيم كصر ياس كن جي",
+      "words": [
+        {
+          "word": " جيم",
+          "start": 254.26,
+          "end": 255.12,
+          "probability": 0.87
+        },
+        {
+          "word": " كصر",
+          "start": 255.12,
+          "end": 255.5,
+          "probability": 0.79
+        },
+        {
+          "word": " ياس",
+          "start": 255.5,
+          "end": 256.0,
+          "probability": 0.73
+        },
+        {
+          "word": " كن",
+          "start": 256.0,
+          "end": 256.46,
+          "probability": 0.58
+        },
+        {
+          "word": " جي",
+          "start": 256.46,
+          "end": 257.24,
+          "probability": 0.47
+        }
+      ]
+    },
+    {
+      "start": 257.24,
+      "end": 259.4,
+      "text": " سجي",
+      "words": [
+        {
+          "word": " سجي",
+          "start": 257.24,
+          "end": 259.4,
+          "probability": 0.67
+        }
+      ]
+    },
+    {
+      "start": 259.4,
+      "end": 261.18,
+      "text": " نوكس رني",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 259.4,
+          "end": 260.74,
+          "probability": 0.58
+        },
+        {
+          "word": " رني",
+          "start": 260.74,
+          "end": 261.18,
+          "probability": 0.82
+        }
+      ]
+    },
+    {
+      "start": 261.18,
+      "end": 261.72,
+      "text": " واتيني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 261.18,
+          "end": 261.72,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 263.26,
+      "end": 264.04,
+      "text": " سجي",
+      "words": [
+        {
+          "word": " سجي",
+          "start": 263.26,
+          "end": 264.04,
+          "probability": 0.85
+        }
+      ]
+    },
+    {
+      "start": 264.04,
+      "end": 264.72,
+      "text": " نوكس رني",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 264.04,
+          "end": 264.72,
+          "probability": 0.95
+        },
+        {
+          "word": " رني",
+          "start": 264.72,
+          "end": 264.72,
+          "probability": 0.86
+        }
+      ]
+    },
+    {
+      "start": 267.62,
+      "end": 268.98,
+      "text": " واتيني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 267.62,
+          "end": 268.98,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 272.3,
+      "end": 273.66,
+      "text": " واتيني",
+      "words": [
+        {
+          "word": " واتيني",
+          "start": 272.3,
+          "end": 273.66,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 276.72,
+      "end": 278.12,
+      "text": " نوكس",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 276.72,
+          "end": 278.12,
+          "probability": 0.01
+        }
+      ]
+    },
+    {
+      "start": 278.12,
+      "end": 281.24,
+      "text": " ميم ضمانو سكم من",
+      "words": [
+        {
+          "word": " ميم",
+          "start": 278.12,
+          "end": 278.14,
+          "probability": 0.01
+        },
+        {
+          "word": " ضمانو",
+          "start": 278.14,
+          "end": 280.12,
+          "probability": 0.64
+        },
+        {
+          "word": " سكم",
+          "start": 280.12,
+          "end": 280.64,
+          "probability": 0.17
+        },
+        {
+          "word": " من",
+          "start": 280.64,
+          "end": 281.24,
+          "probability": 0.12
+        }
+      ]
+    },
+    {
+      "start": 282.66,
+      "end": 284.76,
+      "text": " فافتح كاف سد فك",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 282.66,
+          "end": 283.48,
+          "probability": 0.73
+        },
+        {
+          "word": " كاف",
+          "start": 283.48,
+          "end": 283.92,
+          "probability": 0.75
+        },
+        {
+          "word": " سد",
+          "start": 283.92,
+          "end": 284.24,
+          "probability": 0.58
+        },
+        {
+          "word": " فك",
+          "start": 284.24,
+          "end": 284.76,
+          "probability": 0.41
+        }
+      ]
+    },
+    {
+      "start": 285.66,
+      "end": 288.88,
+      "text": " كاف كسر ياس كن كي",
+      "words": [
+        {
+          "word": " كاف",
+          "start": 285.66,
+          "end": 286.42,
+          "probability": 0.96
+        },
+        {
+          "word": " كسر",
+          "start": 286.42,
+          "end": 286.78,
+          "probability": 0.55
+        },
+        {
+          "word": " ياس",
+          "start": 286.78,
+          "end": 287.26,
+          "probability": 0.64
+        },
+        {
+          "word": " كن",
+          "start": 287.26,
+          "end": 287.74,
+          "probability": 0.58
+        },
+        {
+          "word": " كي",
+          "start": 287.74,
+          "end": 288.88,
+          "probability": 0.2
+        }
+      ]
+    },
+    {
+      "start": 288.88,
+      "end": 289.92,
+      "text": " نوكس",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 288.88,
+          "end": 289.92,
+          "probability": 0.44
+        }
+      ]
+    },
+    {
+      "start": 291.66,
+      "end": 292.58,
+      "text": " نوكس",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 291.66,
+          "end": 292.58,
+          "probability": 0.61
+        }
+      ]
+    },
+    {
+      "start": 294.66,
+      "end": 295.44,
+      "text": " نوكس",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 294.66,
+          "end": 295.44,
+          "probability": 0.81
+        }
+      ]
+    },
+    {
+      "start": 297.58,
+      "end": 298.98,
+      "text": " نوكس",
+      "words": [
+        {
+          "word": " نوكس",
+          "start": 297.58,
+          "end": 298.98,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "start": 298.98,
+      "end": 300.1,
+      "text": " فكين",
+      "words": [
+        {
+          "word": " فكين",
+          "start": 298.98,
+          "end": 300.1,
+          "probability": 0.23
+        }
+      ]
+    },
+    {
+      "start": 301.98,
+      "end": 303.08,
+      "text": " فافتح ف",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 301.98,
+          "end": 302.88,
+          "probability": 0.6
+        },
+        {
+          "word": " ف",
+          "start": 302.88,
+          "end": 303.08,
+          "probability": 0.0
+        }
+      ]
+    },
+    {
+      "start": 304.98,
+      "end": 307.06,
+      "text": " همزا كصرانو شد إن",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 304.62,
+          "end": 305.32,
+          "probability": 0.69
+        },
+        {
+          "word": " كصرانو",
+          "start": 305.32,
+          "end": 306.06,
+          "probability": 0.53
+        },
+        {
+          "word": " شد",
+          "start": 306.06,
+          "end": 306.54,
+          "probability": 0.65
+        },
+        {
+          "word": " إن",
+          "start": 306.54,
+          "end": 307.06,
+          "probability": 0.4
+        }
+      ]
+    },
+    {
+      "start": 307.98,
+      "end": 309.46,
+      "text": " نون فتحن",
+      "words": [
+        {
+          "word": " نون",
+          "start": 307.98,
+          "end": 308.8,
+          "probability": 0.64
+        },
+        {
+          "word": " فتحن",
+          "start": 308.8,
+          "end": 309.46,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 311.56,
+      "end": 313.74,
+      "text": " فافتح ف",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 311.56,
+          "end": 312.96,
+          "probability": 0.89
+        },
+        {
+          "word": " ف",
+          "start": 312.96,
+          "end": 313.74,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 313.74,
+      "end": 317.04,
+      "text": " همزا كصرانو شد إن",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 313.74,
+          "end": 314.96,
+          "probability": 0.99
+        },
+        {
+          "word": " كصرانو",
+          "start": 314.96,
+          "end": 315.66,
+          "probability": 0.99
+        },
+        {
+          "word": " شد",
+          "start": 315.66,
+          "end": 316.1,
+          "probability": 0.99
+        },
+        {
+          "word": " إن",
+          "start": 316.1,
+          "end": 317.04,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 317.04,
+      "end": 318.48,
+      "text": " نون",
+      "words": [
+        {
+          "word": " نون",
+          "start": 317.04,
+          "end": 318.48,
+          "probability": 0.95
+        }
+      ]
+    },
+    {
+      "start": 322.3,
+      "end": 325.1,
+      "text": " فافتح ف",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 322.3,
+          "end": 323.7,
+          "probability": 0.94
+        },
+        {
+          "word": " ف",
+          "start": 323.7,
+          "end": 325.1,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 325.1,
+      "end": 326.14,
+      "text": " فافتح ف",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 325.1,
+          "end": 325.94,
+          "probability": 0.56
+        },
+        {
+          "word": " ف",
+          "start": 325.94,
+          "end": 326.14,
+          "probability": 0.02
+        }
+      ]
+    },
+    {
+      "start": 327.1,
+      "end": 329.6,
+      "text": " همزا كصرانو شد إن",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 327.1,
+          "end": 327.94,
+          "probability": 0.53
+        },
+        {
+          "word": " كصرانو",
+          "start": 327.94,
+          "end": 328.68,
+          "probability": 0.64
+        },
+        {
+          "word": " شد",
+          "start": 328.68,
+          "end": 329.12,
+          "probability": 0.57
+        },
+        {
+          "word": " إن",
+          "start": 329.12,
+          "end": 329.6,
+          "probability": 0.2
+        }
+      ]
+    },
+    {
+      "start": 331.1,
+      "end": 332.7,
+      "text": " نون فتح لا مشكون",
+      "words": [
+        {
+          "word": " نون",
+          "start": 330.9,
+          "end": 331.6,
+          "probability": 0.74
+        },
+        {
+          "word": " فتح",
+          "start": 331.6,
+          "end": 332.02,
+          "probability": 0.97
+        },
+        {
+          "word": " لا",
+          "start": 332.02,
+          "end": 332.28,
+          "probability": 0.65
+        },
+        {
+          "word": " مشكون",
+          "start": 332.28,
+          "end": 332.7,
+          "probability": 0.6
+        }
+      ]
+    },
+    {
+      "start": 332.7,
+      "end": 335.46,
+      "text": " فإن",
+      "words": [
+        {
+          "word": " فإن",
+          "start": 332.7,
+          "end": 335.46,
+          "probability": 0.42
+        }
+      ]
+    },
+    {
+      "start": 339.1,
+      "end": 341.14,
+      "text": " جيم فتحنو شد جن",
+      "words": [
+        {
+          "word": " جيم",
+          "start": 338.78,
+          "end": 339.48,
+          "probability": 0.32
+        },
+        {
+          "word": " فتحنو",
+          "start": 339.48,
+          "end": 340.22,
+          "probability": 0.78
+        },
+        {
+          "word": " شد",
+          "start": 340.22,
+          "end": 340.64,
+          "probability": 0.97
+        },
+        {
+          "word": " جن",
+          "start": 340.64,
+          "end": 341.14,
+          "probability": 0.89
+        }
+      ]
+    },
+    {
+      "start": 342.1,
+      "end": 343.32,
+      "text": " نون فتحن",
+      "words": [
+        {
+          "word": " نون",
+          "start": 342.0,
+          "end": 342.7,
+          "probability": 0.92
+        },
+        {
+          "word": " فتحن",
+          "start": 342.7,
+          "end": 343.32,
+          "probability": 0.95
+        }
+      ]
+    },
+    {
+      "start": 344.94,
+      "end": 346.34,
+      "text": " فافتح",
+      "words": [
+        {
+          "word": " فافتح",
+          "start": 344.94,
+          "end": 346.34,
+          "probability": 0.5
+        }
+      ]
+    },
+    {
+      "start": 347.1,
+      "end": 348.78,
+      "text": " فإن",
+      "words": [
+        {
+          "word": " فإن",
+          "start": 347.1,
+          "end": 348.78,
+          "probability": 0.47
+        }
+      ]
+    },
+    {
+      "start": 348.78,
+      "end": 350.26,
+      "text": " الجنة",
+      "words": [
+        {
+          "word": " الجنة",
+          "start": 348.78,
+          "end": 350.26,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 352.1,
+      "end": 353.2,
+      "text": " لا مكسر لي",
+      "words": [
+        {
+          "word": " لا",
+          "start": 351.62,
+          "end": 352.32,
+          "probability": 0.44
+        },
+        {
+          "word": " مكسر",
+          "start": 352.32,
+          "end": 352.9,
+          "probability": 0.65
+        },
+        {
+          "word": " لي",
+          "start": 352.9,
+          "end": 353.2,
+          "probability": 0.24
+        }
+      ]
+    },
+    {
+      "start": 353.2,
+      "end": 356.58,
+      "text": " حاضر ما باشد حب",
+      "words": [
+        {
+          "word": " حاضر",
+          "start": 353.2,
+          "end": 355.12,
+          "probability": 0.22
+        },
+        {
+          "word": " ما",
+          "start": 355.12,
+          "end": 355.36,
+          "probability": 0.61
+        },
+        {
+          "word": " باشد",
+          "start": 355.36,
+          "end": 356.08,
+          "probability": 0.8
+        },
+        {
+          "word": " حب",
+          "start": 356.08,
+          "end": 356.58,
+          "probability": 0.53
+        }
+      ]
+    },
+    {
+      "start": 359.2,
+      "end": 360.66,
+      "text": " با كصربي",
+      "words": [
+        {
+          "word": " با",
+          "start": 359.2,
+          "end": 359.98,
+          "probability": 0.65
+        },
+        {
+          "word": " كصربي",
+          "start": 359.98,
+          "end": 360.66,
+          "probability": 0.38
+        }
+      ]
+    },
+    {
+      "start": 361.2,
+      "end": 362.62,
+      "text": " لي حب",
+      "words": [
+        {
+          "word": " لي",
+          "start": 361.2,
+          "end": 362.32,
+          "probability": 0.27
+        },
+        {
+          "word": " حب",
+          "start": 362.32,
+          "end": 362.62,
+          "probability": 0.37
+        }
+      ]
+    },
+    {
+      "start": 364.2,
+      "end": 366.28,
+      "text": " لا مكسر لي",
+      "words": [
+        {
+          "word": " لا",
+          "start": 363.74,
+          "end": 364.44,
+          "probability": 0.28
+        },
+        {
+          "word": " مكسر",
+          "start": 364.44,
+          "end": 365.98,
+          "probability": 0.53
+        },
+        {
+          "word": " لي",
+          "start": 365.98,
+          "end": 366.28,
+          "probability": 0.24
+        }
+      ]
+    },
+    {
+      "start": 367.2,
+      "end": 369.58,
+      "text": " حاضر ما باشد حب",
+      "words": [
+        {
+          "word": " حاضر",
+          "start": 367.2,
+          "end": 368.02,
+          "probability": 0.95
+        },
+        {
+          "word": " ما",
+          "start": 368.02,
+          "end": 368.24,
+          "probability": 0.99
+        },
+        {
+          "word": " باشد",
+          "start": 368.24,
+          "end": 368.84,
+          "probability": 0.99
+        },
+        {
+          "word": " حب",
+          "start": 368.84,
+          "end": 369.58,
+          "probability": 0.97
+        }
+      ]
+    },
+    {
+      "start": 369.58,
+      "end": 371.2,
+      "text": " لي حب",
+      "words": [
+        {
+          "word": " لي",
+          "start": 369.58,
+          "end": 370.66,
+          "probability": 0.82
+        },
+        {
+          "word": " حب",
+          "start": 370.66,
+          "end": 371.36,
+          "probability": 0.72
+        }
+      ]
+    },
+    {
+      "start": 377.2,
+      "end": 379.18,
+      "text": " لا مكسر لي",
+      "words": [
+        {
+          "word": " لا",
+          "start": 376.74,
+          "end": 377.44,
+          "probability": 0.92
+        },
+        {
+          "word": " مكسر",
+          "start": 377.44,
+          "end": 378.84,
+          "probability": 0.99
+        },
+        {
+          "word": " لي",
+          "start": 378.84,
+          "end": 379.18,
+          "probability": 0.93
+        }
+      ]
+    },
+    {
+      "start": 380.2,
+      "end": 382.66,
+      "text": " حاضر ما باشد حب",
+      "words": [
+        {
+          "word": " حاضر",
+          "start": 380.2,
+          "end": 381.16,
+          "probability": 0.99
+        },
+        {
+          "word": " ما",
+          "start": 381.16,
+          "end": 381.42,
+          "probability": 0.99
+        },
+        {
+          "word": " باشد",
+          "start": 381.42,
+          "end": 382.08,
+          "probability": 1.0
+        },
+        {
+          "word": " حب",
+          "start": 382.08,
+          "end": 382.66,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 383.2,
+      "end": 386.2,
+      "text": " با كصر لا مسكون بال",
+      "words": [
+        {
+          "word": " با",
+          "start": 383.2,
+          "end": 384.5,
+          "probability": 0.63
+        },
+        {
+          "word": " كصر",
+          "start": 384.5,
+          "end": 384.86,
+          "probability": 0.43
+        },
+        {
+          "word": " لا",
+          "start": 384.86,
+          "end": 385.18,
+          "probability": 0.3
+        },
+        {
+          "word": " مسكون",
+          "start": 385.18,
+          "end": 385.7,
+          "probability": 0.2
+        },
+        {
+          "word": " بال",
+          "start": 385.7,
+          "end": 386.2,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 387.2,
+      "end": 387.9,
+      "text": " لي حب",
+      "words": [
+        {
+          "word": " لي",
+          "start": 386.92,
+          "end": 387.58,
+          "probability": 0.04
+        },
+        {
+          "word": " حب",
+          "start": 387.58,
+          "end": 387.9,
+          "probability": 0.41
+        }
+      ]
+    },
+    {
+      "start": 389.2,
+      "end": 391.58,
+      "text": " خافت حياس كن خي",
+      "words": [
+        {
+          "word": " خافت",
+          "start": 389.2,
+          "end": 390.12,
+          "probability": 0.35
+        },
+        {
+          "word": " حياس",
+          "start": 390.12,
+          "end": 390.78,
+          "probability": 0.93
+        },
+        {
+          "word": " كن",
+          "start": 390.78,
+          "end": 391.16,
+          "probability": 0.47
+        },
+        {
+          "word": " خي",
+          "start": 391.16,
+          "end": 391.58,
+          "probability": 0.83
+        }
+      ]
+    },
+    {
+      "start": 392.2,
+      "end": 393.72,
+      "text": " را كصر لي",
+      "words": [
+        {
+          "word": " را",
+          "start": 392.2,
+          "end": 392.94,
+          "probability": 0.97
+        },
+        {
+          "word": " كصر",
+          "start": 392.94,
+          "end": 393.44,
+          "probability": 0.95
+        },
+        {
+          "word": " لي",
+          "start": 393.44,
+          "end": 393.72,
+          "probability": 0.47
+        }
+      ]
+    },
+    {
+      "start": 393.72,
+      "end": 395.28,
+      "text": " لي حب",
+      "words": [
+        {
+          "word": " لي",
+          "start": 393.72,
+          "end": 394.82,
+          "probability": 0.05
+        },
+        {
+          "word": " حب",
+          "start": 394.82,
+          "end": 395.28,
+          "probability": 0.93
+        }
+      ]
+    },
+    {
+      "start": 395.28,
+      "end": 396.16,
+      "text": " الخير",
+      "words": [
+        {
+          "word": " الخير",
+          "start": 395.28,
+          "end": 396.16,
+          "probability": 0.83
+        }
+      ]
+    },
+    {
+      "start": 397.9,
+      "end": 400.38,
+      "text": " همزا كصرائي",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 397.9,
+          "end": 399.22,
+          "probability": 0.59
+        },
+        {
+          "word": " كصرائي",
+          "start": 399.22,
+          "end": 400.38,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "start": 400.38,
+      "end": 403.46,
+      "text": " ذال فتح سن شد ذس",
+      "words": [
+        {
+          "word": " ذال",
+          "start": 400.38,
+          "end": 401.5,
+          "probability": 0.59
+        },
+        {
+          "word": " فتح",
+          "start": 401.5,
+          "end": 401.88,
+          "probability": 0.95
+        },
+        {
+          "word": " سن",
+          "start": 401.88,
+          "end": 402.4,
+          "probability": 0.22
+        },
+        {
+          "word": " شد",
+          "start": 402.4,
+          "end": 402.74,
+          "probability": 0.78
+        },
+        {
+          "word": " ذس",
+          "start": 402.74,
+          "end": 403.46,
+          "probability": 0.46
+        }
+      ]
+    },
+    {
+      "start": 404.2,
+      "end": 406.7,
+      "text": " سن فتح سا",
+      "words": [
+        {
+          "word": " سن",
+          "start": 404.2,
+          "end": 404.86,
+          "probability": 0.68
+        },
+        {
+          "word": " فتح",
+          "start": 404.86,
+          "end": 405.22,
+          "probability": 0.99
+        },
+        {
+          "word": " سا",
+          "start": 405.22,
+          "end": 406.7,
+          "probability": 0.44
+        }
+      ]
+    },
+    {
+      "start": 406.7,
+      "end": 408.2,
+      "text": " إذا السا",
+      "words": [
+        {
+          "word": " إذا",
+          "start": 406.7,
+          "end": 407.12,
+          "probability": 0.59
+        },
+        {
+          "word": " السا",
+          "start": 407.12,
+          "end": 408.2,
+          "probability": 0.78
+        }
+      ]
+    },
+    {
+      "start": 410.38,
+      "end": 412.4,
+      "text": " همزا كصرائي",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 410.38,
+          "end": 411.7,
+          "probability": 0.98
+        },
+        {
+          "word": " كصرائي",
+          "start": 411.7,
+          "end": 412.4,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 413.2,
+      "end": 415.9,
+      "text": " ذال فتح سن شد ذس",
+      "words": [
+        {
+          "word": " ذال",
+          "start": 413.2,
+          "end": 414.08,
+          "probability": 0.16
+        },
+        {
+          "word": " فتح",
+          "start": 414.08,
+          "end": 414.42,
+          "probability": 0.77
+        },
+        {
+          "word": " سن",
+          "start": 414.42,
+          "end": 414.96,
+          "probability": 0.08
+        },
+        {
+          "word": " شد",
+          "start": 414.96,
+          "end": 415.3,
+          "probability": 0.53
+        },
+        {
+          "word": " ذس",
+          "start": 415.3,
+          "end": 415.9,
+          "probability": 0.63
+        }
+      ]
+    },
+    {
+      "start": 417.2,
+      "end": 419.64,
+      "text": " سن فتح سا",
+      "words": [
+        {
+          "word": " سن",
+          "start": 417.2,
+          "end": 417.68,
+          "probability": 0.46
+        },
+        {
+          "word": " فتح",
+          "start": 417.68,
+          "end": 418.06,
+          "probability": 0.98
+        },
+        {
+          "word": " سا",
+          "start": 418.06,
+          "end": 419.64,
+          "probability": 0.33
+        }
+      ]
+    },
+    {
+      "start": 419.64,
+      "end": 421.2,
+      "text": " إذا السا",
+      "words": [
+        {
+          "word": " إذا",
+          "start": 419.64,
+          "end": 420.1,
+          "probability": 0.83
+        },
+        {
+          "word": " السا",
+          "start": 420.1,
+          "end": 421.2,
+          "probability": 0.32
+        }
+      ]
+    },
+    {
+      "start": 421.92,
+      "end": 424.6,
+      "text": " مين فتح علي في المد ما",
+      "words": [
+        {
+          "word": " مين",
+          "start": 421.92,
+          "end": 422.5,
+          "probability": 0.57
+        },
+        {
+          "word": " فتح",
+          "start": 422.5,
+          "end": 422.86,
+          "probability": 0.99
+        },
+        {
+          "word": " علي",
+          "start": 422.86,
+          "end": 423.08,
+          "probability": 0.23
+        },
+        {
+          "word": " في",
+          "start": 423.08,
+          "end": 423.26,
+          "probability": 0.14
+        },
+        {
+          "word": " المد",
+          "start": 423.26,
+          "end": 423.68,
+          "probability": 0.92
+        },
+        {
+          "word": " ما",
+          "start": 423.68,
+          "end": 424.6,
+          "probability": 0.72
+        }
+      ]
+    },
+    {
+      "start": 426.2,
+      "end": 427.86,
+      "text": " همزا عظم ما نوز كن",
+      "words": [
+        {
+          "word": " همزا",
+          "start": 426.04,
+          "end": 426.52,
+          "probability": 0.31
+        },
+        {
+          "word": " عظم",
+          "start": 426.52,
+          "end": 426.78,
+          "probability": 0.51
+        },
+        {
+          "word": " ما",
+          "start": 426.78,
+          "end": 426.98,
+          "probability": 0.08
+        },
+        {
+          "word": " نوز",
+          "start": 426.98,
+          "end": 427.38,
+          "probability": 0.6
+        },
+        {
+          "word": " كن",
+          "start": 427.38,
+          "end": 427.86,
+          "probability": 0.53
+        }
+      ]
+    },
+    {
+      "start": 430.2,
+      "end": 431.28,
+      "text": " إذا السما",
+      "words": [
+        {
+          "word": " إذا",
+          "start": 430.0,
+          "end": 430.48,
+          "probability": 0.49
+        },
+        {
+          "word": " السما",
+          "start": 430.48,
+          "end": 431.28,
+          "probability": 0.83
+        }
+      ]
+    },
+    {
+      "start": 433.88,
+      "end": 436.74,
+      "text": " شن فتح قاف شد شق",
+      "words": [
+        {
+          "word": " شن",
+          "start": 433.88,
+          "end": 434.84,
+          "probability": 0.17
+        },
+        {
+          "word": " فتح",
+          "start": 434.84,
+          "end": 435.26,
+          "probability": 0.99
+        },
+        {
+          "word": " قاف",
+          "start": 435.26,
+          "end": 435.74,
+          "probability": 0.5
+        },
+        {
+          "word": " شد",
+          "start": 435.74,
+          "end": 436.08,
+          "probability": 0.66
+        },
+        {
+          "word": " شق",
+          "start": 436.08,
+          "end": 436.74,
+          "probability": 0.64
+        }
+      ]
+    },
+    {
+      "start": 438.2,
+      "end": 440.0,
+      "text": " قاف فتح تاس كن قد",
+      "words": [
+        {
+          "word": " قاف",
+          "start": 437.9,
+          "end": 438.38,
+          "probability": 0.97
+        },
+        {
+          "word": " فتح",
+          "start": 438.38,
+          "end": 438.68,
+          "probability": 0.99
+        },
+        {
+          "word": " تاس",
+          "start": 438.68,
+          "end": 439.2,
+          "probability": 0.45
+        },
+        {
+          "word": " كن",
+          "start": 439.2,
+          "end": 439.56,
+          "probability": 0.82
+        },
+        {
+          "word": " قد",
+          "start": 439.56,
+          "end": 440.0,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 440.0,
+      "end": 442.0,
+      "text": " إذا السما",
+      "words": [
+        {
+          "word": " إذا",
+          "start": 440.0,
+          "end": 441.78,
+          "probability": 0.59
+        },
+        {
+          "word": " السما",
+          "start": 441.78,
+          "end": 442.48,
+          "probability": 0.64
+        }
+      ]
+    },
+    {
+      "start": 442.7,
+      "end": 445.16,
+      "text": " شب قد",
+      "words": [
+        {
+          "word": " شب",
+          "start": 442.7,
+          "end": 444.62,
+          "probability": 0.39
+        },
+        {
+          "word": " قد",
+          "start": 444.62,
+          "end": 445.16,
+          "probability": 0.07
+        }
+      ]
+    },
+    {
+      "start": 447.08,
+      "end": 450.24,
+      "text": " مين فتح شد مط",
+      "words": [
+        {
+          "word": " مين",
+          "start": 447.08,
+          "end": 448.48,
+          "probability": 0.43
+        },
+        {
+          "word": " فتح",
+          "start": 448.48,
+          "end": 448.86,
+          "probability": 0.93
+        },
+        {
+          "word": " شد",
+          "start": 448.86,
+          "end": 449.72,
+          "probability": 0.31
+        },
+        {
+          "word": " مط",
+          "start": 449.72,
+          "end": 450.24,
+          "probability": 0.77
+        }
+      ]
+    },
+    {
+      "start": 451.0,
+      "end": 454.0,
+      "text": " طافت حالف سكون طا",
+      "words": [
+        {
+          "word": " طافت",
+          "start": 451.0,
+          "end": 452.18,
+          "probability": 0.52
+        },
+        {
+          "word": " حالف",
+          "start": 452.18,
+          "end": 452.58,
+          "probability": 0.63
+        },
+        {
+          "word": " سكون",
+          "start": 452.58,
+          "end": 453.04,
+          "probability": 0.75
+        },
+        {
+          "word": " طا",
+          "start": 453.04,
+          "end": 454.0,
+          "probability": 0.77
+        }
+      ]
+    },
+    {
+      "start": 455.82,
+      "end": 456.38,
+      "text": " مط",
+      "words": [
+        {
+          "word": " مط",
+          "start": 455.82,
+          "end": 456.38,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 457.8,
+      "end": 460.0,
+      "text": " راكصر لي",
+      "words": [
+        {
+          "word": " راكصر",
+          "start": 457.8,
+          "end": 459.2,
+          "probability": 0.56
+        },
+        {
+          "word": " لي",
+          "start": 459.2,
+          "end": 460.0,
+          "probability": 0.01
+        }
+      ]
+    },
+    {
+      "start": 461.88,
+      "end": 465.42,
+      "text": " قافض ما نوشد كن",
+      "words": [
+        {
+          "word": " قافض",
+          "start": 461.88,
+          "end": 463.28,
+          "probability": 0.76
+        },
+        {
+          "word": " ما",
+          "start": 463.28,
+          "end": 463.56,
+          "probability": 0.25
+        },
+        {
+          "word": " نوشد",
+          "start": 463.56,
+          "end": 464.3,
+          "probability": 0.5
+        },
+        {
+          "word": " كن",
+          "start": 464.3,
+          "end": 465.42,
+          "probability": 0.49
+        }
+      ]
+    },
+    {
+      "start": 466.0,
+      "end": 468.38,
+      "text": " نوم فتح جيم سكون نج",
+      "words": [
+        {
+          "word": " نوم",
+          "start": 466.0,
+          "end": 466.74,
+          "probability": 0.7
+        },
+        {
+          "word": " فتح",
+          "start": 466.74,
+          "end": 467.1,
+          "probability": 0.98
+        },
+        {
+          "word": " جيم",
+          "start": 467.1,
+          "end": 467.5,
+          "probability": 0.45
+        },
+        {
+          "word": " سكون",
+          "start": 467.5,
+          "end": 467.9,
+          "probability": 0.85
+        },
+        {
+          "word": " نج",
+          "start": 467.9,
+          "end": 468.38,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 470.32,
+      "end": 472.44,
+      "text": " مطارق نج",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 470.32,
+          "end": 471.72,
+          "probability": 0.65
+        },
+        {
+          "word": " نج",
+          "start": 471.72,
+          "end": 472.44,
+          "probability": 0.52
+        }
+      ]
+    },
+    {
+      "start": 473.0,
+      "end": 475.0,
+      "text": " مين ضم موك",
+      "words": [
+        {
+          "word": " مين",
+          "start": 473.0,
+          "end": 474.14,
+          "probability": 0.11
+        },
+        {
+          "word": " ضم",
+          "start": 474.14,
+          "end": 474.48,
+          "probability": 0.89
+        },
+        {
+          "word": " موك",
+          "start": 474.48,
+          "end": 475.18,
+          "probability": 0.28
+        }
+      ]
+    },
+    {
+      "start": 476.24,
+      "end": 478.62,
+      "text": " مطارق نج مو",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 476.24,
+          "end": 477.52,
+          "probability": 0.73
+        },
+        {
+          "word": " نج",
+          "start": 477.52,
+          "end": 478.3,
+          "probability": 0.97
+        },
+        {
+          "word": " مو",
+          "start": 478.3,
+          "end": 478.62,
+          "probability": 0.47
+        }
+      ]
+    },
+    {
+      "start": 480.5,
+      "end": 483.0,
+      "text": " مطارق نج مو",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 480.5,
+          "end": 481.9,
+          "probability": 0.74
+        },
+        {
+          "word": " نج",
+          "start": 481.9,
+          "end": 482.96,
+          "probability": 0.96
+        },
+        {
+          "word": " مو",
+          "start": 482.96,
+          "end": 483.66,
+          "probability": 0.54
+        }
+      ]
+    },
+    {
+      "start": 486.0,
+      "end": 488.42,
+      "text": " مين ضم ما ثا شد موث",
+      "words": [
+        {
+          "word": " مين",
+          "start": 485.86,
+          "end": 486.56,
+          "probability": 0.9
+        },
+        {
+          "word": " ضم",
+          "start": 486.56,
+          "end": 486.84,
+          "probability": 0.98
+        },
+        {
+          "word": " ما",
+          "start": 486.84,
+          "end": 487.06,
+          "probability": 0.04
+        },
+        {
+          "word": " ثا",
+          "start": 487.06,
+          "end": 487.42,
+          "probability": 0.4
+        },
+        {
+          "word": " شد",
+          "start": 487.42,
+          "end": 487.78,
+          "probability": 0.82
+        },
+        {
+          "word": " موث",
+          "start": 487.78,
+          "end": 488.42,
+          "probability": 0.5
+        }
+      ]
+    },
+    {
+      "start": 489.0,
+      "end": 492.22,
+      "text": " تافت حالف سكون ثا",
+      "words": [
+        {
+          "word": " تافت",
+          "start": 489.0,
+          "end": 490.52,
+          "probability": 0.65
+        },
+        {
+          "word": " حالف",
+          "start": 490.52,
+          "end": 490.9,
+          "probability": 0.66
+        },
+        {
+          "word": " سكون",
+          "start": 490.9,
+          "end": 491.34,
+          "probability": 0.32
+        },
+        {
+          "word": " ثا",
+          "start": 491.34,
+          "end": 492.22,
+          "probability": 0.83
+        }
+      ]
+    },
+    {
+      "start": 493.0,
+      "end": 496.0,
+      "text": " مطارق نج موث ثا",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 493.0,
+          "end": 494.68,
+          "probability": 0.98
+        },
+        {
+          "word": " نج",
+          "start": 494.68,
+          "end": 495.38,
+          "probability": 0.99
+        },
+        {
+          "word": " موث",
+          "start": 495.38,
+          "end": 495.9,
+          "probability": 0.72
+        },
+        {
+          "word": " ثا",
+          "start": 495.9,
+          "end": 496.6,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 498.24,
+      "end": 500.34,
+      "text": " قاف كسراقي",
+      "words": [
+        {
+          "word": " قاف",
+          "start": 498.24,
+          "end": 499.64,
+          "probability": 0.04
+        },
+        {
+          "word": " كسراقي",
+          "start": 499.64,
+          "end": 500.34,
+          "probability": 0.38
+        }
+      ]
+    },
+    {
+      "start": 501.6,
+      "end": 502.46,
+      "text": " باض مب",
+      "words": [
+        {
+          "word": " باض",
+          "start": 501.36,
+          "end": 502.06,
+          "probability": 0.53
+        },
+        {
+          "word": " مب",
+          "start": 502.06,
+          "end": 502.46,
+          "probability": 0.41
+        }
+      ]
+    },
+    {
+      "start": 503.6,
+      "end": 507.6,
+      "text": " مطارق نج موث ثاقب",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 503.6,
+          "end": 504.96,
+          "probability": 0.65
+        },
+        {
+          "word": " نج",
+          "start": 504.96,
+          "end": 506.04,
+          "probability": 0.62
+        },
+        {
+          "word": " موث",
+          "start": 506.04,
+          "end": 506.72,
+          "probability": 0.26
+        },
+        {
+          "word": " ثاقب",
+          "start": 506.72,
+          "end": 507.6,
+          "probability": 0.68
+        }
+      ]
+    },
+    {
+      "start": 509.0,
+      "end": 513.08,
+      "text": " مطارق نج موث ثاقب",
+      "words": [
+        {
+          "word": " مطارق",
+          "start": 509.0,
+          "end": 510.22,
+          "probability": 0.59
+        },
+        {
+          "word": " نج",
+          "start": 510.22,
+          "end": 511.22,
+          "probability": 0.98
+        },
+        {
+          "word": " موث",
+          "start": 511.22,
+          "end": 511.66,
+          "probability": 0.89
+        },
+        {
+          "word": " ثاقب",
+          "start": 511.66,
+          "end": 513.08,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 515.6,
+      "end": 517.52,
+      "text": " مين كسر نوش كن",
+      "words": [
+        {
+          "word": " مين",
+          "start": 515.46,
+          "end": 516.16,
+          "probability": 0.41
+        },
+        {
+          "word": " كسر",
+          "start": 516.16,
+          "end": 516.56,
+          "probability": 0.71
+        },
+        {
+          "word": " نوش",
+          "start": 516.56,
+          "end": 517.04,
+          "probability": 0.24
+        },
+        {
+          "word": " كن",
+          "start": 517.04,
+          "end": 517.52,
+          "probability": 0.46
+        }
+      ]
+    },
+    {
+      "start": 518.6,
+      "end": 521.3,
+      "text": " شين فتح را شد شر",
+      "words": [
+        {
+          "word": " شين",
+          "start": 518.6,
+          "end": 519.68,
+          "probability": 0.33
+        },
+        {
+          "word": " فتح",
+          "start": 519.68,
+          "end": 520.04,
+          "probability": 0.93
+        },
+        {
+          "word": " را",
+          "start": 520.04,
+          "end": 520.42,
+          "probability": 0.43
+        },
+        {
+          "word": " شد",
+          "start": 520.42,
+          "end": 520.78,
+          "probability": 0.4
+        },
+        {
+          "word": " شر",
+          "start": 520.78,
+          "end": 521.3,
+          "probability": 0.87
+        }
+      ]
+    },
+    {
+      "start": 522.6,
+      "end": 523.2,
+      "text": " مين شر",
+      "words": [
+        {
+          "word": " مين",
+          "start": 522.14,
+          "end": 522.84,
+          "probability": 0.65
+        },
+        {
+          "word": " شر",
+          "start": 522.84,
+          "end": 523.2,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "start": 524.4,
+      "end": 526.84,
+      "text": " راكصر لي سكون رل",
+      "words": [
+        {
+          "word": " راكصر",
+          "start": 524.4,
+          "end": 525.52,
+          "probability": 0.47
+        },
+        {
+          "word": " لي",
+          "start": 525.52,
+          "end": 525.8,
+          "probability": 0.0
+        },
+        {
+          "word": " سكون",
+          "start": 525.8,
+          "end": 526.28,
+          "probability": 0.36
+        },
+        {
+          "word": " رل",
+          "start": 526.28,
+          "end": 526.84,
+          "probability": 0.75
+        }
+      ]
+    },
+    {
+      "start": 528.2,
+      "end": 529.48,
+      "text": " مين شر",
+      "words": [
+        {
+          "word": " مين",
+          "start": 528.2,
+          "end": 528.82,
+          "probability": 0.33
+        },
+        {
+          "word": " شر",
+          "start": 528.82,
+          "end": 529.48,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 530.76,
+      "end": 533.18,
+      "text": " وفتح سين سكون وس",
+      "words": [
+        {
+          "word": " وفتح",
+          "start": 530.76,
+          "end": 531.88,
+          "probability": 0.46
+        },
+        {
+          "word": " سين",
+          "start": 531.88,
+          "end": 532.28,
+          "probability": 0.51
+        },
+        {
+          "word": " سكون",
+          "start": 532.28,
+          "end": 532.72,
+          "probability": 0.85
+        },
+        {
+          "word": " وس",
+          "start": 532.72,
+          "end": 533.18,
+          "probability": 0.58
+        }
+      ]
+    },
+    {
+      "start": 534.2,
+      "end": 536.42,
+      "text": " وفتح حالف سكون و",
+      "words": [
+        {
+          "word": " وفتح",
+          "start": 534.2,
+          "end": 535.12,
+          "probability": 0.85
+        },
+        {
+          "word": " حالف",
+          "start": 535.12,
+          "end": 535.4,
+          "probability": 0.34
+        },
+        {
+          "word": " سكون",
+          "start": 535.4,
+          "end": 535.96,
+          "probability": 0.93
+        },
+        {
+          "word": " و",
+          "start": 535.96,
+          "end": 536.42,
+          "probability": 0.8
+        }
+      ]
+    },
+    {
+      "start": 537.2,
+      "end": 539.18,
+      "text": " مين شر",
+      "words": [
+        {
+          "word": " مين",
+          "start": 537.2,
+          "end": 538.6,
+          "probability": 0.51
+        },
+        {
+          "word": " شر",
+          "start": 538.6,
+          "end": 539.18,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 539.18,
+      "end": 540.5,
+      "text": " وسو",
+      "words": [
+        {
+          "word": " وسو",
+          "start": 539.18,
+          "end": 540.5,
+          "probability": 0.44
+        }
+      ]
+    },
+    {
+      "start": 540.5,
+      "end": 544.2,
+      "text": " سين كسر لي سكون سل",
+      "words": [
+        {
+          "word": " سين",
+          "start": 540.5,
+          "end": 542.2,
+          "probability": 0.86
+        },
+        {
+          "word": " كسر",
+          "start": 542.2,
+          "end": 542.5,
+          "probability": 0.51
+        },
+        {
+          "word": " لي",
+          "start": 542.5,
+          "end": 542.78,
+          "probability": 0.61
+        },
+        {
+          "word": " سكون",
+          "start": 542.78,
+          "end": 543.34,
+          "probability": 0.96
+        },
+        {
+          "word": " سل",
+          "start": 543.34,
+          "end": 544.2,
+          "probability": 0.93
+        }
+      ]
+    },
+    {
+      "start": 544.84,
+      "end": 547.36,
+      "text": " خافت حن شد خن",
+      "words": [
+        {
+          "word": " خافت",
+          "start": 544.84,
+          "end": 545.62,
+          "probability": 0.6
+        },
+        {
+          "word": " حن",
+          "start": 545.62,
+          "end": 546.0,
+          "probability": 0.83
+        },
+        {
+          "word": " شد",
+          "start": 546.0,
+          "end": 546.54,
+          "probability": 0.54
+        },
+        {
+          "word": " خن",
+          "start": 546.54,
+          "end": 547.36,
+          "probability": 0.64
+        }
+      ]
+    },
+    {
+      "start": 548.2,
+      "end": 551.6,
+      "text": " نوم فتح لف سكون نا",
+      "words": [
+        {
+          "word": " نوم",
+          "start": 548.2,
+          "end": 548.8,
+          "probability": 0.33
+        },
+        {
+          "word": " فتح",
+          "start": 548.8,
+          "end": 550.26,
+          "probability": 0.98
+        },
+        {
+          "word": " لف",
+          "start": 550.26,
+          "end": 550.5,
+          "probability": 0.28
+        },
+        {
+          "word": " سكون",
+          "start": 550.5,
+          "end": 551.02,
+          "probability": 0.6
+        },
+        {
+          "word": " نا",
+          "start": 551.02,
+          "end": 551.6,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 554.2,
+      "end": 557.9,
+      "text": " من شر الوسواص الخن",
+      "words": [
+        {
+          "word": " من",
+          "start": 553.92,
+          "end": 554.62,
+          "probability": 0.85
+        },
+        {
+          "word": " شر",
+          "start": 554.62,
+          "end": 555.52,
+          "probability": 0.97
+        },
+        {
+          "word": " الوسواص",
+          "start": 555.52,
+          "end": 556.84,
+          "probability": 0.58
+        },
+        {
+          "word": " الخن",
+          "start": 556.84,
+          "end": 557.9,
+          "probability": 0.7
+        }
+      ]
+    },
+    {
+      "start": 559.2,
+      "end": 560.96,
+      "text": " سين كسرس",
+      "words": [
+        {
+          "word": " سين",
+          "start": 559.2,
+          "end": 560.4,
+          "probability": 0.21
+        },
+        {
+          "word": " كسرس",
+          "start": 560.4,
+          "end": 560.96,
+          "probability": 0.55
+        }
+      ]
+    },
+    {
+      "start": 560.96,
+      "end": 565.86,
+      "text": " من شر الوسواص الخن",
+      "words": [
+        {
+          "word": " من",
+          "start": 560.96,
+          "end": 562.16,
+          "probability": 0.85
+        },
+        {
+          "word": " شر",
+          "start": 562.16,
+          "end": 563.2,
+          "probability": 1.0
+        },
+        {
+          "word": " الوسواص",
+          "start": 563.2,
+          "end": 564.5,
+          "probability": 0.99
+        },
+        {
+          "word": " الخن",
+          "start": 564.5,
+          "end": 565.86,
+          "probability": 0.98
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": " ادَّرسُ",
+      "start": 7.42,
+      "end": 8.82
+    },
+    {
+      "word": " الرابع",
+      "start": 8.82,
+      "end": 9.46
+    },
+    {
+      "word": " عشر",
+      "start": 9.46,
+      "end": 9.9
+    },
+    {
+      "word": " تدريباتٌ",
+      "start": 9.9,
+      "end": 12.28
+    },
+    {
+      "word": " على",
+      "start": 12.28,
+      "end": 12.52
+    },
+    {
+      "word": " الشدَّة",
+      "start": 12.52,
+      "end": 13.22
+    },
+    {
+      "word": " والسُكُون",
+      "start": 13.22,
+      "end": 14.06
+    },
+    {
+      "word": " مِنْ",
+      "start": 14.06,
+      "end": 16.78
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 16.78,
+      "end": 17.14
+    },
+    {
+      "word": " رَاجَ",
+      "start": 17.14,
+      "end": 17.72
+    },
+    {
+      "word": " الدَّى",
+      "start": 17.72,
+      "end": 18.1
+    },
+    {
+      "word": " مَرْدْ",
+      "start": 18.1,
+      "end": 18.76
+    },
+    {
+      "word": " رَاطَمَّ",
+      "start": 18.76,
+      "end": 20.66
+    },
+    {
+      "word": " وَوْسْكُونْ",
+      "start": 20.66,
+      "end": 21.52
+    },
+    {
+      "word": " هُوْ",
+      "start": 21.52,
+      "end": 22.9
+    },
+    {
+      "word": " مَرْرُوْكِ",
+      "start": 22.9,
+      "end": 24.72
+    },
+    {
+      "word": " رَافَتْحَ",
+      "start": 28.5,
+      "end": 29.9
+    },
+    {
+      "word": " بِالسُكُونْ",
+      "start": 29.9,
+      "end": 29.98
+    },
+    {
+      "word": " هُوْ",
+      "start": 29.98,
+      "end": 29.98
+    },
+    {
+      "word": " مَرْرُوكِ",
+      "start": 29.98,
+      "end": 29.98
+    },
+    {
+      "word": " بَا",
+      "start": 29.98,
+      "end": 30.32
+    },
+    {
+      "word": " شَدَّ",
+      "start": 30.32,
+      "end": 30.82
+    },
+    {
+      "word": " رَبْ",
+      "start": 30.82,
+      "end": 31.82
+    },
+    {
+      "word": " بَا",
+      "start": 31.82,
+      "end": 33.42
+    },
+    {
+      "word": " كَسْرَيَا",
+      "start": 33.42,
+      "end": 34.06
+    },
+    {
+      "word": " سُكُونْ",
+      "start": 34.06,
+      "end": 34.64
+    },
+    {
+      "word": " بِرَبِّ",
+      "start": 34.64,
+      "end": 37.46
+    },
+    {
+      "word": " مِنْ",
+      "start": 37.46,
+      "end": 39.86
+    },
+    {
+      "word": " ضَمَّ",
+      "start": 39.86,
+      "end": 40.22
+    },
+    {
+      "word": " دَالْ",
+      "start": 40.22,
+      "end": 40.76
+    },
+    {
+      "word": " شَدَّ",
+      "start": 40.76,
+      "end": 41.08
+    },
+    {
+      "word": " مُدْ",
+      "start": 41.08,
+      "end": 42.62
+    },
+    {
+      "word": " دَالْ",
+      "start": 42.62,
+      "end": 43.28
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 43.28,
+      "end": 43.62
+    },
+    {
+      "word": " تَسْكُونْ",
+      "start": 43.62,
+      "end": 44.6
+    },
+    {
+      "word": " دَتْ",
+      "start": 44.6,
+      "end": 45.34
+    },
+    {
+      "word": " مُتَّتْ",
+      "start": 45.34,
+      "end": 48.22
+    },
+    {
+      "word": " حَا",
+      "start": 48.22,
+      "end": 48.94
+    },
+    {
+      "word": " ضُمَّ",
+      "start": 48.94,
+      "end": 49.26
+    },
+    {
+      "word": " قَافْ",
+      "start": 49.26,
+      "end": 49.86
+    },
+    {
+      "word": " شَدَّ",
+      "start": 49.86,
+      "end": 50.3
+    },
+    {
+      "word": " حُقْ",
+      "start": 50.3,
+      "end": 50.98
+    },
+    {
+      "word": " قَافْتْحَ",
+      "start": 51.98,
+      "end": 53.12
+    },
+    {
+      "word": " تَسْكُونْ",
+      "start": 53.12,
+      "end": 54.06
+    },
+    {
+      "word": " قَتْ",
+      "start": 54.06,
+      "end": 54.66
+    },
+    {
+      "word": " حُقْطْ",
+      "start": 54.66,
+      "end": 57.16
+    },
+    {
+      "word": " خَافْتْحَ",
+      "start": 57.16,
+      "end": 59.5
+    },
+    {
+      "word": " فَا",
+      "start": 59.5,
+      "end": 59.92
+    },
+    {
+      "word": " شَدَّ",
+      "start": 59.92,
+      "end": 60.36
+    },
+    {
+      "word": " خَفْ",
+      "start": 60.36,
+      "end": 62.1
+    },
+    {
+      "word": " فَا",
+      "start": 62.1,
+      "end": 62.98
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 62.98,
+      "end": 63.4
+    },
+    {
+      "word": " تَسْكُونْ",
+      "start": 63.4,
+      "end": 64.38
+    },
+    {
+      "word": " فَتْ",
+      "start": 64.38,
+      "end": 65.52
+    },
+    {
+      "word": " خَفْتْ",
+      "start": 65.52,
+      "end": 67.78
+    },
+    {
+      "word": " تَفْتْحَ",
+      "start": 67.78,
+      "end": 69.62
+    },
+    {
+      "word": " بَا",
+      "start": 69.62,
+      "end": 70.06
+    },
+    {
+      "word": " شَدَّ",
+      "start": 70.06,
+      "end": 70.44
+    },
+    {
+      "word": " تَبْ",
+      "start": 70.44,
+      "end": 71.44
+    },
+    {
+      "word": " بَا",
+      "start": 72.0,
+      "end": 72.7
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 72.7,
+      "end": 73.08
+    },
+    {
+      "word": " تَسْكُونْ",
+      "start": 73.08,
+      "end": 74.08
+    },
+    {
+      "word": " بَتْ",
+      "start": 74.08,
+      "end": 74.62
+    },
+    {
+      "word": " تَبْتْ",
+      "start": 74.62,
+      "end": 77.38
+    },
+    {
+      "word": " تَفْتْحَ",
+      "start": 77.38,
+      "end": 79.64
+    },
+    {
+      "word": " تَخَافْتْحَ",
+      "start": 79.64,
+      "end": 82.16
+    },
+    {
+      "word": " لَامْ",
+      "start": 82.16,
+      "end": 82.62
+    },
+    {
+      "word": " شَدَّ",
+      "start": 82.62,
+      "end": 82.98
+    },
+    {
+      "word": " خَلْ",
+      "start": 82.98,
+      "end": 83.84
+    },
+    {
+      "word": " لَامْ",
+      "start": 83.84,
+      "end": 84.98
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 84.98,
+      "end": 85.3
+    },
+    {
+      "word": " تَسْكُونْ",
+      "start": 85.3,
+      "end": 86.34
+    },
+    {
+      "word": " لَتْ",
+      "start": 86.34,
+      "end": 87.5
+    },
+    {
+      "word": " تَخَلْ",
+      "start": 87.5,
+      "end": 88.44
+    },
+    {
+      "word": " لَتْ",
+      "start": 88.44,
+      "end": 101.42
+    },
+    {
+      "word": " وَا",
+      "start": 133.36,
+      "end": 134.46
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 134.46,
+      "end": 134.94
+    },
+    {
+      "word": " شَا",
+      "start": 134.94,
+      "end": 135.46
+    },
+    {
+      "word": " وَا",
+      "start": 135.46,
+      "end": 136.72
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 136.72,
+      "end": 137.18
+    },
+    {
+      "word": " شِين",
+      "start": 137.18,
+      "end": 137.68
+    },
+    {
+      "word": " شَدَّا",
+      "start": 137.68,
+      "end": 138.3
+    },
+    {
+      "word": " وَشْشِين",
+      "start": 138.3,
+      "end": 140.5
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 140.5,
+      "end": 140.92
+    },
+    {
+      "word": " فَا",
+      "start": 140.92,
+      "end": 141.34
+    },
+    {
+      "word": " سْكُونْ",
+      "start": 141.34,
+      "end": 142.0
+    },
+    {
+      "word": " شَفْ",
+      "start": 142.0,
+      "end": 143.44
+    },
+    {
+      "word": " وَا",
+      "start": 143.44,
+      "end": 143.82
+    },
+    {
+      "word": " شَفْ",
+      "start": 143.82,
+      "end": 145.62
+    },
+    {
+      "word": " عين",
+      "start": 145.62,
+      "end": 146.2
+    },
+    {
+      "word": " كَسراعي",
+      "start": 146.2,
+      "end": 147.06
+    },
+    {
+      "word": " وَا",
+      "start": 147.06,
+      "end": 148.42
+    },
+    {
+      "word": " شَفْعي",
+      "start": 148.42,
+      "end": 149.98
+    },
+    {
+      "word": " بَا",
+      "start": 149.98,
+      "end": 151.76
+    },
+    {
+      "word": " كَسرا",
+      "start": 151.76,
+      "end": 152.14
+    },
+    {
+      "word": " صاد",
+      "start": 152.14,
+      "end": 152.56
+    },
+    {
+      "word": " شدَّ",
+      "start": 152.56,
+      "end": 153.06
+    },
+    {
+      "word": " بِص",
+      "start": 153.06,
+      "end": 153.5
+    },
+    {
+      "word": " صاد",
+      "start": 153.5,
+      "end": 155.44
+    },
+    {
+      "word": " فَتْحَ",
+      "start": 155.44,
+      "end": 155.82
+    },
+    {
+      "word": " بَا",
+      "start": 155.82,
+      "end": 156.3
+    },
+    {
+      "word": " سْكُونْ",
+      "start": 156.3,
+      "end": 156.82
+    },
+    {
+      "word": " صابق",
+      "start": 156.82,
+      "end": 157.28
+    },
+    {
+      "word": " بِص",
+      "start": 157.28,
+      "end": 158.68
+    },
+    {
+      "word": " صابق",
+      "start": 158.68,
+      "end": 159.5
+    },
+    {
+      "word": " راكس",
+      "start": 159.5,
+      "end": 161.0
+    },
+    {
+      "word": " رري",
+      "start": 161.0,
+      "end": 161.44
+    },
+    {
+      "word": " بالصباري",
+      "start": 161.44,
+      "end": 164.5
+    },
+    {
+      "word": " وافتح",
+      "start": 165.68,
+      "end": 166.72
+    },
+    {
+      "word": " صاد",
+      "start": 166.72,
+      "end": 167.2
+    },
+    {
+      "word": " شد",
+      "start": 167.2,
+      "end": 167.54
+    },
+    {
+      "word": " وصد",
+      "start": 167.54,
+      "end": 168.72
+    },
+    {
+      "word": " صاد",
+      "start": 168.72,
+      "end": 169.7
+    },
+    {
+      "word": " فتح",
+      "start": 169.7,
+      "end": 170.06
+    },
+    {
+      "word": " ياس",
+      "start": 170.06,
+      "end": 170.58
+    },
+    {
+      "word": " كن",
+      "start": 170.58,
+      "end": 170.96
+    },
+    {
+      "word": " صي",
+      "start": 170.96,
+      "end": 171.42
+    },
+    {
+      "word": " وصي",
+      "start": 173.3,
+      "end": 174.34
+    },
+    {
+      "word": " فاكس",
+      "start": 174.34,
+      "end": 175.38
+    },
+    {
+      "word": " رفي",
+      "start": 175.38,
+      "end": 175.78
+    },
+    {
+      "word": " وصي",
+      "start": 176.5,
+      "end": 177.8
+    },
+    {
+      "word": " في",
+      "start": 177.8,
+      "end": 178.12
+    },
+    {
+      "word": " وافتح",
+      "start": 179.62,
+      "end": 180.66
+    },
+    {
+      "word": " لام",
+      "start": 180.66,
+      "end": 181.08
+    },
+    {
+      "word": " شد",
+      "start": 181.08,
+      "end": 181.42
+    },
+    {
+      "word": " ول",
+      "start": 181.42,
+      "end": 181.96
+    },
+    {
+      "word": " لام",
+      "start": 182.5,
+      "end": 183.88
+    },
+    {
+      "word": " فتح",
+      "start": 183.88,
+      "end": 184.24
+    },
+    {
+      "word": " ياس",
+      "start": 184.24,
+      "end": 184.78
+    },
+    {
+      "word": " كن",
+      "start": 184.78,
+      "end": 185.22
+    },
+    {
+      "word": " لي",
+      "start": 185.22,
+      "end": 185.6
+    },
+    {
+      "word": " واللي",
+      "start": 186.5,
+      "end": 187.5
+    },
+    {
+      "word": " لام",
+      "start": 187.5,
+      "end": 189.2
+    },
+    {
+      "word": " كصر",
+      "start": 189.2,
+      "end": 189.58
+    },
+    {
+      "word": " لي",
+      "start": 189.58,
+      "end": 189.94
+    },
+    {
+      "word": " والليلي",
+      "start": 190.5,
+      "end": 191.5
+    },
+    {
+      "word": " وافتح",
+      "start": 194.28,
+      "end": 195.62
+    },
+    {
+      "word": " تاش",
+      "start": 195.62,
+      "end": 196.24
+    },
+    {
+      "word": " الدوض",
+      "start": 196.24,
+      "end": 196.96
+    },
+    {
+      "word": " تاكس",
+      "start": 197.5,
+      "end": 199.32
+    },
+    {
+      "word": " رياس",
+      "start": 199.32,
+      "end": 199.9
+    },
+    {
+      "word": " كن",
+      "start": 199.9,
+      "end": 200.4
+    },
+    {
+      "word": " لي",
+      "start": 200.4,
+      "end": 200.94
+    },
+    {
+      "word": " واتي",
+      "start": 201.5,
+      "end": 202.5
+    },
+    {
+      "word": " نوكس",
+      "start": 203.4,
+      "end": 205.1
+    },
+    {
+      "word": " رني",
+      "start": 205.1,
+      "end": 205.52
+    },
+    {
+      "word": " واتيني",
+      "start": 205.52,
+      "end": 207.82
+    },
+    {
+      "word": " وافتح",
+      "start": 209.3,
+      "end": 210.64
+    },
+    {
+      "word": " تاش",
+      "start": 210.64,
+      "end": 211.26
+    },
+    {
+      "word": " الدوز",
+      "start": 211.26,
+      "end": 211.93
+    },
+    {
+      "word": " زافتح",
+      "start": 213.3,
+      "end": 214.64
+    },
+    {
+      "word": " ياس",
+      "start": 214.64,
+      "end": 215.16
+    },
+    {
+      "word": " كن",
+      "start": 215.16,
+      "end": 215.58
+    },
+    {
+      "word": " زي",
+      "start": 215.58,
+      "end": 216.08
+    },
+    {
+      "word": " وزي",
+      "start": 216.08,
+      "end": 217.88
+    },
+    {
+      "word": " تاضم",
+      "start": 221.82,
+      "end": 223.22
+    },
+    {
+      "word": " واس",
+      "start": 223.22,
+      "end": 223.84
+    },
+    {
+      "word": " كن",
+      "start": 223.84,
+      "end": 224.34
+    },
+    {
+      "word": " تو",
+      "start": 224.34,
+      "end": 225.46
+    },
+    {
+      "word": " واتيني",
+      "start": 225.46,
+      "end": 226.78
+    },
+    {
+      "word": " وزي",
+      "start": 226.78,
+      "end": 227.6
+    },
+    {
+      "word": " تو",
+      "start": 227.6,
+      "end": 228.44
+    },
+    {
+      "word": " نوكس",
+      "start": 229.08,
+      "end": 229.94
+    },
+    {
+      "word": " رني",
+      "start": 229.94,
+      "end": 230.32
+    },
+    {
+      "word": " واتيني",
+      "start": 231.08,
+      "end": 232.46
+    },
+    {
+      "word": " وزي",
+      "start": 232.46,
+      "end": 233.26
+    },
+    {
+      "word": " توني",
+      "start": 233.26,
+      "end": 234.08
+    },
+    {
+      "word": " سين",
+      "start": 235.1,
+      "end": 236.36
+    },
+    {
+      "word": " كصر",
+      "start": 236.36,
+      "end": 236.68
+    },
+    {
+      "word": " جيم",
+      "start": 236.68,
+      "end": 237.18
+    },
+    {
+      "word": " شد",
+      "start": 237.18,
+      "end": 237.54
+    },
+    {
+      "word": " سيد",
+      "start": 237.54,
+      "end": 238.28
+    },
+    {
+      "word": " جيم",
+      "start": 239.08,
+      "end": 239.8
+    },
+    {
+      "word": " كصر",
+      "start": 239.8,
+      "end": 240.2
+    },
+    {
+      "word": " ياس",
+      "start": 240.2,
+      "end": 240.7
+    },
+    {
+      "word": " كن",
+      "start": 240.7,
+      "end": 241.18
+    },
+    {
+      "word": " جي",
+      "start": 241.18,
+      "end": 242.42
+    },
+    {
+      "word": " سجي",
+      "start": 242.42,
+      "end": 244.26
+    },
+    {
+      "word": " نوكس",
+      "start": 244.26,
+      "end": 245.34
+    },
+    {
+      "word": " رني",
+      "start": 245.34,
+      "end": 245.88
+    },
+    {
+      "word": " واتيني",
+      "start": 245.88,
+      "end": 248.54
+    },
+    {
+      "word": " سين",
+      "start": 250.08,
+      "end": 251.44
+    },
+    {
+      "word": " كصر",
+      "start": 251.44,
+      "end": 251.86
+    },
+    {
+      "word": " جيم",
+      "start": 251.86,
+      "end": 252.34
+    },
+    {
+      "word": " شد",
+      "start": 252.34,
+      "end": 252.68
+    },
+    {
+      "word": " سيد",
+      "start": 252.68,
+      "end": 253.24
+    },
+    {
+      "word": " جيم",
+      "start": 254.26,
+      "end": 255.12
+    },
+    {
+      "word": " كصر",
+      "start": 255.12,
+      "end": 255.5
+    },
+    {
+      "word": " ياس",
+      "start": 255.5,
+      "end": 256.0
+    },
+    {
+      "word": " كن",
+      "start": 256.0,
+      "end": 256.46
+    },
+    {
+      "word": " جي",
+      "start": 256.46,
+      "end": 257.24
+    },
+    {
+      "word": " سجي",
+      "start": 257.24,
+      "end": 259.4
+    },
+    {
+      "word": " نوكس",
+      "start": 259.4,
+      "end": 260.74
+    },
+    {
+      "word": " رني",
+      "start": 260.74,
+      "end": 261.18
+    },
+    {
+      "word": " واتيني",
+      "start": 261.18,
+      "end": 261.72
+    },
+    {
+      "word": " سجي",
+      "start": 263.26,
+      "end": 264.04
+    },
+    {
+      "word": " نوكس",
+      "start": 264.04,
+      "end": 264.72
+    },
+    {
+      "word": " رني",
+      "start": 264.72,
+      "end": 264.72
+    },
+    {
+      "word": " واتيني",
+      "start": 267.62,
+      "end": 268.98
+    },
+    {
+      "word": " واتيني",
+      "start": 272.3,
+      "end": 273.66
+    },
+    {
+      "word": " نوكس",
+      "start": 276.72,
+      "end": 278.12
+    },
+    {
+      "word": " ميم",
+      "start": 278.12,
+      "end": 278.14
+    },
+    {
+      "word": " ضمانو",
+      "start": 278.14,
+      "end": 280.12
+    },
+    {
+      "word": " سكم",
+      "start": 280.12,
+      "end": 280.64
+    },
+    {
+      "word": " من",
+      "start": 280.64,
+      "end": 281.24
+    },
+    {
+      "word": " فافتح",
+      "start": 282.66,
+      "end": 283.48
+    },
+    {
+      "word": " كاف",
+      "start": 283.48,
+      "end": 283.92
+    },
+    {
+      "word": " سد",
+      "start": 283.92,
+      "end": 284.24
+    },
+    {
+      "word": " فك",
+      "start": 284.24,
+      "end": 284.76
+    },
+    {
+      "word": " كاف",
+      "start": 285.66,
+      "end": 286.42
+    },
+    {
+      "word": " كسر",
+      "start": 286.42,
+      "end": 286.78
+    },
+    {
+      "word": " ياس",
+      "start": 286.78,
+      "end": 287.26
+    },
+    {
+      "word": " كن",
+      "start": 287.26,
+      "end": 287.74
+    },
+    {
+      "word": " كي",
+      "start": 287.74,
+      "end": 288.88
+    },
+    {
+      "word": " نوكس",
+      "start": 288.88,
+      "end": 289.92
+    },
+    {
+      "word": " نوكس",
+      "start": 291.66,
+      "end": 292.58
+    },
+    {
+      "word": " نوكس",
+      "start": 294.66,
+      "end": 295.44
+    },
+    {
+      "word": " نوكس",
+      "start": 297.58,
+      "end": 298.98
+    },
+    {
+      "word": " فكين",
+      "start": 298.98,
+      "end": 300.1
+    },
+    {
+      "word": " فافتح",
+      "start": 301.98,
+      "end": 302.88
+    },
+    {
+      "word": " ف",
+      "start": 302.88,
+      "end": 303.08
+    },
+    {
+      "word": " همزا",
+      "start": 304.62,
+      "end": 305.32
+    },
+    {
+      "word": " كصرانو",
+      "start": 305.32,
+      "end": 306.06
+    },
+    {
+      "word": " شد",
+      "start": 306.06,
+      "end": 306.54
+    },
+    {
+      "word": " إن",
+      "start": 306.54,
+      "end": 307.06
+    },
+    {
+      "word": " نون",
+      "start": 307.98,
+      "end": 308.8
+    },
+    {
+      "word": " فتحن",
+      "start": 308.8,
+      "end": 309.46
+    },
+    {
+      "word": " فافتح",
+      "start": 311.56,
+      "end": 312.96
+    },
+    {
+      "word": " ف",
+      "start": 312.96,
+      "end": 313.74
+    },
+    {
+      "word": " همزا",
+      "start": 313.74,
+      "end": 314.96
+    },
+    {
+      "word": " كصرانو",
+      "start": 314.96,
+      "end": 315.66
+    },
+    {
+      "word": " شد",
+      "start": 315.66,
+      "end": 316.1
+    },
+    {
+      "word": " إن",
+      "start": 316.1,
+      "end": 317.04
+    },
+    {
+      "word": " نون",
+      "start": 317.04,
+      "end": 318.48
+    },
+    {
+      "word": " فافتح",
+      "start": 322.3,
+      "end": 323.7
+    },
+    {
+      "word": " ف",
+      "start": 323.7,
+      "end": 325.1
+    },
+    {
+      "word": " فافتح",
+      "start": 325.1,
+      "end": 325.94
+    },
+    {
+      "word": " ف",
+      "start": 325.94,
+      "end": 326.14
+    },
+    {
+      "word": " همزا",
+      "start": 327.1,
+      "end": 327.94
+    },
+    {
+      "word": " كصرانو",
+      "start": 327.94,
+      "end": 328.68
+    },
+    {
+      "word": " شد",
+      "start": 328.68,
+      "end": 329.12
+    },
+    {
+      "word": " إن",
+      "start": 329.12,
+      "end": 329.6
+    },
+    {
+      "word": " نون",
+      "start": 330.9,
+      "end": 331.6
+    },
+    {
+      "word": " فتح",
+      "start": 331.6,
+      "end": 332.02
+    },
+    {
+      "word": " لا",
+      "start": 332.02,
+      "end": 332.28
+    },
+    {
+      "word": " مشكون",
+      "start": 332.28,
+      "end": 332.7
+    },
+    {
+      "word": " فإن",
+      "start": 332.7,
+      "end": 335.46
+    },
+    {
+      "word": " جيم",
+      "start": 338.78,
+      "end": 339.48
+    },
+    {
+      "word": " فتحنو",
+      "start": 339.48,
+      "end": 340.22
+    },
+    {
+      "word": " شد",
+      "start": 340.22,
+      "end": 340.64
+    },
+    {
+      "word": " جن",
+      "start": 340.64,
+      "end": 341.14
+    },
+    {
+      "word": " نون",
+      "start": 342.0,
+      "end": 342.7
+    },
+    {
+      "word": " فتحن",
+      "start": 342.7,
+      "end": 343.32
+    },
+    {
+      "word": " فافتح",
+      "start": 344.94,
+      "end": 346.34
+    },
+    {
+      "word": " فإن",
+      "start": 347.1,
+      "end": 348.78
+    },
+    {
+      "word": " الجنة",
+      "start": 348.78,
+      "end": 350.26
+    },
+    {
+      "word": " لا",
+      "start": 351.62,
+      "end": 352.32
+    },
+    {
+      "word": " مكسر",
+      "start": 352.32,
+      "end": 352.9
+    },
+    {
+      "word": " لي",
+      "start": 352.9,
+      "end": 353.2
+    },
+    {
+      "word": " حاضر",
+      "start": 353.2,
+      "end": 355.12
+    },
+    {
+      "word": " ما",
+      "start": 355.12,
+      "end": 355.36
+    },
+    {
+      "word": " باشد",
+      "start": 355.36,
+      "end": 356.08
+    },
+    {
+      "word": " حب",
+      "start": 356.08,
+      "end": 356.58
+    },
+    {
+      "word": " با",
+      "start": 359.2,
+      "end": 359.98
+    },
+    {
+      "word": " كصربي",
+      "start": 359.98,
+      "end": 360.66
+    },
+    {
+      "word": " لي",
+      "start": 361.2,
+      "end": 362.32
+    },
+    {
+      "word": " حب",
+      "start": 362.32,
+      "end": 362.62
+    },
+    {
+      "word": " لا",
+      "start": 363.74,
+      "end": 364.44
+    },
+    {
+      "word": " مكسر",
+      "start": 364.44,
+      "end": 365.98
+    },
+    {
+      "word": " لي",
+      "start": 365.98,
+      "end": 366.28
+    },
+    {
+      "word": " حاضر",
+      "start": 367.2,
+      "end": 368.02
+    },
+    {
+      "word": " ما",
+      "start": 368.02,
+      "end": 368.24
+    },
+    {
+      "word": " باشد",
+      "start": 368.24,
+      "end": 368.84
+    },
+    {
+      "word": " حب",
+      "start": 368.84,
+      "end": 369.58
+    },
+    {
+      "word": " لي",
+      "start": 369.58,
+      "end": 370.66
+    },
+    {
+      "word": " حب",
+      "start": 370.66,
+      "end": 371.36
+    },
+    {
+      "word": " لا",
+      "start": 376.74,
+      "end": 377.44
+    },
+    {
+      "word": " مكسر",
+      "start": 377.44,
+      "end": 378.84
+    },
+    {
+      "word": " لي",
+      "start": 378.84,
+      "end": 379.18
+    },
+    {
+      "word": " حاضر",
+      "start": 380.2,
+      "end": 381.16
+    },
+    {
+      "word": " ما",
+      "start": 381.16,
+      "end": 381.42
+    },
+    {
+      "word": " باشد",
+      "start": 381.42,
+      "end": 382.08
+    },
+    {
+      "word": " حب",
+      "start": 382.08,
+      "end": 382.66
+    },
+    {
+      "word": " با",
+      "start": 383.2,
+      "end": 384.5
+    },
+    {
+      "word": " كصر",
+      "start": 384.5,
+      "end": 384.86
+    },
+    {
+      "word": " لا",
+      "start": 384.86,
+      "end": 385.18
+    },
+    {
+      "word": " مسكون",
+      "start": 385.18,
+      "end": 385.7
+    },
+    {
+      "word": " بال",
+      "start": 385.7,
+      "end": 386.2
+    },
+    {
+      "word": " لي",
+      "start": 386.92,
+      "end": 387.58
+    },
+    {
+      "word": " حب",
+      "start": 387.58,
+      "end": 387.9
+    },
+    {
+      "word": " خافت",
+      "start": 389.2,
+      "end": 390.12
+    },
+    {
+      "word": " حياس",
+      "start": 390.12,
+      "end": 390.78
+    },
+    {
+      "word": " كن",
+      "start": 390.78,
+      "end": 391.16
+    },
+    {
+      "word": " خي",
+      "start": 391.16,
+      "end": 391.58
+    },
+    {
+      "word": " را",
+      "start": 392.2,
+      "end": 392.94
+    },
+    {
+      "word": " كصر",
+      "start": 392.94,
+      "end": 393.44
+    },
+    {
+      "word": " لي",
+      "start": 393.44,
+      "end": 393.72
+    },
+    {
+      "word": " لي",
+      "start": 393.72,
+      "end": 394.82
+    },
+    {
+      "word": " حب",
+      "start": 394.82,
+      "end": 395.28
+    },
+    {
+      "word": " الخير",
+      "start": 395.28,
+      "end": 396.16
+    },
+    {
+      "word": " همزا",
+      "start": 397.9,
+      "end": 399.22
+    },
+    {
+      "word": " كصرائي",
+      "start": 399.22,
+      "end": 400.38
+    },
+    {
+      "word": " ذال",
+      "start": 400.38,
+      "end": 401.5
+    },
+    {
+      "word": " فتح",
+      "start": 401.5,
+      "end": 401.88
+    },
+    {
+      "word": " سن",
+      "start": 401.88,
+      "end": 402.4
+    },
+    {
+      "word": " شد",
+      "start": 402.4,
+      "end": 402.74
+    },
+    {
+      "word": " ذس",
+      "start": 402.74,
+      "end": 403.46
+    },
+    {
+      "word": " سن",
+      "start": 404.2,
+      "end": 404.86
+    },
+    {
+      "word": " فتح",
+      "start": 404.86,
+      "end": 405.22
+    },
+    {
+      "word": " سا",
+      "start": 405.22,
+      "end": 406.7
+    },
+    {
+      "word": " إذا",
+      "start": 406.7,
+      "end": 407.12
+    },
+    {
+      "word": " السا",
+      "start": 407.12,
+      "end": 408.2
+    },
+    {
+      "word": " همزا",
+      "start": 410.38,
+      "end": 411.7
+    },
+    {
+      "word": " كصرائي",
+      "start": 411.7,
+      "end": 412.4
+    },
+    {
+      "word": " ذال",
+      "start": 413.2,
+      "end": 414.08
+    },
+    {
+      "word": " فتح",
+      "start": 414.08,
+      "end": 414.42
+    },
+    {
+      "word": " سن",
+      "start": 414.42,
+      "end": 414.96
+    },
+    {
+      "word": " شد",
+      "start": 414.96,
+      "end": 415.3
+    },
+    {
+      "word": " ذس",
+      "start": 415.3,
+      "end": 415.9
+    },
+    {
+      "word": " سن",
+      "start": 417.2,
+      "end": 417.68
+    },
+    {
+      "word": " فتح",
+      "start": 417.68,
+      "end": 418.06
+    },
+    {
+      "word": " سا",
+      "start": 418.06,
+      "end": 419.64
+    },
+    {
+      "word": " إذا",
+      "start": 419.64,
+      "end": 420.1
+    },
+    {
+      "word": " السا",
+      "start": 420.1,
+      "end": 421.2
+    },
+    {
+      "word": " مين",
+      "start": 421.92,
+      "end": 422.5
+    },
+    {
+      "word": " فتح",
+      "start": 422.5,
+      "end": 422.86
+    },
+    {
+      "word": " علي",
+      "start": 422.86,
+      "end": 423.08
+    },
+    {
+      "word": " في",
+      "start": 423.08,
+      "end": 423.26
+    },
+    {
+      "word": " المد",
+      "start": 423.26,
+      "end": 423.68
+    },
+    {
+      "word": " ما",
+      "start": 423.68,
+      "end": 424.6
+    },
+    {
+      "word": " همزا",
+      "start": 426.04,
+      "end": 426.52
+    },
+    {
+      "word": " عظم",
+      "start": 426.52,
+      "end": 426.78
+    },
+    {
+      "word": " ما",
+      "start": 426.78,
+      "end": 426.98
+    },
+    {
+      "word": " نوز",
+      "start": 426.98,
+      "end": 427.38
+    },
+    {
+      "word": " كن",
+      "start": 427.38,
+      "end": 427.86
+    },
+    {
+      "word": " إذا",
+      "start": 430.0,
+      "end": 430.48
+    },
+    {
+      "word": " السما",
+      "start": 430.48,
+      "end": 431.28
+    },
+    {
+      "word": " شن",
+      "start": 433.88,
+      "end": 434.84
+    },
+    {
+      "word": " فتح",
+      "start": 434.84,
+      "end": 435.26
+    },
+    {
+      "word": " قاف",
+      "start": 435.26,
+      "end": 435.74
+    },
+    {
+      "word": " شد",
+      "start": 435.74,
+      "end": 436.08
+    },
+    {
+      "word": " شق",
+      "start": 436.08,
+      "end": 436.74
+    },
+    {
+      "word": " قاف",
+      "start": 437.9,
+      "end": 438.38
+    },
+    {
+      "word": " فتح",
+      "start": 438.38,
+      "end": 438.68
+    },
+    {
+      "word": " تاس",
+      "start": 438.68,
+      "end": 439.2
+    },
+    {
+      "word": " كن",
+      "start": 439.2,
+      "end": 439.56
+    },
+    {
+      "word": " قد",
+      "start": 439.56,
+      "end": 440.0
+    },
+    {
+      "word": " إذا",
+      "start": 440.0,
+      "end": 441.78
+    },
+    {
+      "word": " السما",
+      "start": 441.78,
+      "end": 442.48
+    },
+    {
+      "word": " شب",
+      "start": 442.7,
+      "end": 444.62
+    },
+    {
+      "word": " قد",
+      "start": 444.62,
+      "end": 445.16
+    },
+    {
+      "word": " مين",
+      "start": 447.08,
+      "end": 448.48
+    },
+    {
+      "word": " فتح",
+      "start": 448.48,
+      "end": 448.86
+    },
+    {
+      "word": " شد",
+      "start": 448.86,
+      "end": 449.72
+    },
+    {
+      "word": " مط",
+      "start": 449.72,
+      "end": 450.24
+    },
+    {
+      "word": " طافت",
+      "start": 451.0,
+      "end": 452.18
+    },
+    {
+      "word": " حالف",
+      "start": 452.18,
+      "end": 452.58
+    },
+    {
+      "word": " سكون",
+      "start": 452.58,
+      "end": 453.04
+    },
+    {
+      "word": " طا",
+      "start": 453.04,
+      "end": 454.0
+    },
+    {
+      "word": " مط",
+      "start": 455.82,
+      "end": 456.38
+    },
+    {
+      "word": " راكصر",
+      "start": 457.8,
+      "end": 459.2
+    },
+    {
+      "word": " لي",
+      "start": 459.2,
+      "end": 460.0
+    },
+    {
+      "word": " قافض",
+      "start": 461.88,
+      "end": 463.28
+    },
+    {
+      "word": " ما",
+      "start": 463.28,
+      "end": 463.56
+    },
+    {
+      "word": " نوشد",
+      "start": 463.56,
+      "end": 464.3
+    },
+    {
+      "word": " كن",
+      "start": 464.3,
+      "end": 465.42
+    },
+    {
+      "word": " نوم",
+      "start": 466.0,
+      "end": 466.74
+    },
+    {
+      "word": " فتح",
+      "start": 466.74,
+      "end": 467.1
+    },
+    {
+      "word": " جيم",
+      "start": 467.1,
+      "end": 467.5
+    },
+    {
+      "word": " سكون",
+      "start": 467.5,
+      "end": 467.9
+    },
+    {
+      "word": " نج",
+      "start": 467.9,
+      "end": 468.38
+    },
+    {
+      "word": " مطارق",
+      "start": 470.32,
+      "end": 471.72
+    },
+    {
+      "word": " نج",
+      "start": 471.72,
+      "end": 472.44
+    },
+    {
+      "word": " مين",
+      "start": 473.0,
+      "end": 474.14
+    },
+    {
+      "word": " ضم",
+      "start": 474.14,
+      "end": 474.48
+    },
+    {
+      "word": " موك",
+      "start": 474.48,
+      "end": 475.18
+    },
+    {
+      "word": " مطارق",
+      "start": 476.24,
+      "end": 477.52
+    },
+    {
+      "word": " نج",
+      "start": 477.52,
+      "end": 478.3
+    },
+    {
+      "word": " مو",
+      "start": 478.3,
+      "end": 478.62
+    },
+    {
+      "word": " مطارق",
+      "start": 480.5,
+      "end": 481.9
+    },
+    {
+      "word": " نج",
+      "start": 481.9,
+      "end": 482.96
+    },
+    {
+      "word": " مو",
+      "start": 482.96,
+      "end": 483.66
+    },
+    {
+      "word": " مين",
+      "start": 485.86,
+      "end": 486.56
+    },
+    {
+      "word": " ضم",
+      "start": 486.56,
+      "end": 486.84
+    },
+    {
+      "word": " ما",
+      "start": 486.84,
+      "end": 487.06
+    },
+    {
+      "word": " ثا",
+      "start": 487.06,
+      "end": 487.42
+    },
+    {
+      "word": " شد",
+      "start": 487.42,
+      "end": 487.78
+    },
+    {
+      "word": " موث",
+      "start": 487.78,
+      "end": 488.42
+    },
+    {
+      "word": " تافت",
+      "start": 489.0,
+      "end": 490.52
+    },
+    {
+      "word": " حالف",
+      "start": 490.52,
+      "end": 490.9
+    },
+    {
+      "word": " سكون",
+      "start": 490.9,
+      "end": 491.34
+    },
+    {
+      "word": " ثا",
+      "start": 491.34,
+      "end": 492.22
+    },
+    {
+      "word": " مطارق",
+      "start": 493.0,
+      "end": 494.68
+    },
+    {
+      "word": " نج",
+      "start": 494.68,
+      "end": 495.38
+    },
+    {
+      "word": " موث",
+      "start": 495.38,
+      "end": 495.9
+    },
+    {
+      "word": " ثا",
+      "start": 495.9,
+      "end": 496.6
+    },
+    {
+      "word": " قاف",
+      "start": 498.24,
+      "end": 499.64
+    },
+    {
+      "word": " كسراقي",
+      "start": 499.64,
+      "end": 500.34
+    },
+    {
+      "word": " باض",
+      "start": 501.36,
+      "end": 502.06
+    },
+    {
+      "word": " مب",
+      "start": 502.06,
+      "end": 502.46
+    },
+    {
+      "word": " مطارق",
+      "start": 503.6,
+      "end": 504.96
+    },
+    {
+      "word": " نج",
+      "start": 504.96,
+      "end": 506.04
+    },
+    {
+      "word": " موث",
+      "start": 506.04,
+      "end": 506.72
+    },
+    {
+      "word": " ثاقب",
+      "start": 506.72,
+      "end": 507.6
+    },
+    {
+      "word": " مطارق",
+      "start": 509.0,
+      "end": 510.22
+    },
+    {
+      "word": " نج",
+      "start": 510.22,
+      "end": 511.22
+    },
+    {
+      "word": " موث",
+      "start": 511.22,
+      "end": 511.66
+    },
+    {
+      "word": " ثاقب",
+      "start": 511.66,
+      "end": 513.08
+    },
+    {
+      "word": " مين",
+      "start": 515.46,
+      "end": 516.16
+    },
+    {
+      "word": " كسر",
+      "start": 516.16,
+      "end": 516.56
+    },
+    {
+      "word": " نوش",
+      "start": 516.56,
+      "end": 517.04
+    },
+    {
+      "word": " كن",
+      "start": 517.04,
+      "end": 517.52
+    },
+    {
+      "word": " شين",
+      "start": 518.6,
+      "end": 519.68
+    },
+    {
+      "word": " فتح",
+      "start": 519.68,
+      "end": 520.04
+    },
+    {
+      "word": " را",
+      "start": 520.04,
+      "end": 520.42
+    },
+    {
+      "word": " شد",
+      "start": 520.42,
+      "end": 520.78
+    },
+    {
+      "word": " شر",
+      "start": 520.78,
+      "end": 521.3
+    },
+    {
+      "word": " مين",
+      "start": 522.14,
+      "end": 522.84
+    },
+    {
+      "word": " شر",
+      "start": 522.84,
+      "end": 523.2
+    },
+    {
+      "word": " راكصر",
+      "start": 524.4,
+      "end": 525.52
+    },
+    {
+      "word": " لي",
+      "start": 525.52,
+      "end": 525.8
+    },
+    {
+      "word": " سكون",
+      "start": 525.8,
+      "end": 526.28
+    },
+    {
+      "word": " رل",
+      "start": 526.28,
+      "end": 526.84
+    },
+    {
+      "word": " مين",
+      "start": 528.2,
+      "end": 528.82
+    },
+    {
+      "word": " شر",
+      "start": 528.82,
+      "end": 529.48
+    },
+    {
+      "word": " وفتح",
+      "start": 530.76,
+      "end": 531.88
+    },
+    {
+      "word": " سين",
+      "start": 531.88,
+      "end": 532.28
+    },
+    {
+      "word": " سكون",
+      "start": 532.28,
+      "end": 532.72
+    },
+    {
+      "word": " وس",
+      "start": 532.72,
+      "end": 533.18
+    },
+    {
+      "word": " وفتح",
+      "start": 534.2,
+      "end": 535.12
+    },
+    {
+      "word": " حالف",
+      "start": 535.12,
+      "end": 535.4
+    },
+    {
+      "word": " سكون",
+      "start": 535.4,
+      "end": 535.96
+    },
+    {
+      "word": " و",
+      "start": 535.96,
+      "end": 536.42
+    },
+    {
+      "word": " مين",
+      "start": 537.2,
+      "end": 538.6
+    },
+    {
+      "word": " شر",
+      "start": 538.6,
+      "end": 539.18
+    },
+    {
+      "word": " وسو",
+      "start": 539.18,
+      "end": 540.5
+    },
+    {
+      "word": " سين",
+      "start": 540.5,
+      "end": 542.2
+    },
+    {
+      "word": " كسر",
+      "start": 542.2,
+      "end": 542.5
+    },
+    {
+      "word": " لي",
+      "start": 542.5,
+      "end": 542.78
+    },
+    {
+      "word": " سكون",
+      "start": 542.78,
+      "end": 543.34
+    },
+    {
+      "word": " سل",
+      "start": 543.34,
+      "end": 544.2
+    },
+    {
+      "word": " خافت",
+      "start": 544.84,
+      "end": 545.62
+    },
+    {
+      "word": " حن",
+      "start": 545.62,
+      "end": 546.0
+    },
+    {
+      "word": " شد",
+      "start": 546.0,
+      "end": 546.54
+    },
+    {
+      "word": " خن",
+      "start": 546.54,
+      "end": 547.36
+    },
+    {
+      "word": " نوم",
+      "start": 548.2,
+      "end": 548.8
+    },
+    {
+      "word": " فتح",
+      "start": 548.8,
+      "end": 550.26
+    },
+    {
+      "word": " لف",
+      "start": 550.26,
+      "end": 550.5
+    },
+    {
+      "word": " سكون",
+      "start": 550.5,
+      "end": 551.02
+    },
+    {
+      "word": " نا",
+      "start": 551.02,
+      "end": 551.6
+    },
+    {
+      "word": " من",
+      "start": 553.92,
+      "end": 554.62
+    },
+    {
+      "word": " شر",
+      "start": 554.62,
+      "end": 555.52
+    },
+    {
+      "word": " الوسواص",
+      "start": 555.52,
+      "end": 556.84
+    },
+    {
+      "word": " الخن",
+      "start": 556.84,
+      "end": 557.9
+    },
+    {
+      "word": " سين",
+      "start": 559.2,
+      "end": 560.4
+    },
+    {
+      "word": " كسرس",
+      "start": 560.4,
+      "end": 560.96
+    },
+    {
+      "word": " من",
+      "start": 560.96,
+      "end": 562.16
+    },
+    {
+      "word": " شر",
+      "start": 562.16,
+      "end": 563.2
+    },
+    {
+      "word": " الوسواص",
+      "start": 563.2,
+      "end": 564.5
+    },
+    {
+      "word": " الخن",
+      "start": 564.5,
+      "end": 565.86
+    }
+  ]
+}
