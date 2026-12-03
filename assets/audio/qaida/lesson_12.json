@@ -700,10 +700,10 @@
       "tahaajji_text": "تهجئة ونطق أُثٌّ",
       "direct_text": "أُثٌّ",
       "single_tap_start_ms": 456000,
-      "single_tap_end_ms": 464000,
-      "tahaajji_sequence_end_ms": 464000,
+      "single_tap_end_ms": 465289,
+      "tahaajji_sequence_end_ms": 465289,
       "direct_only_start_ms": 456000,
-      "direct_only_end_ms": 464000,
+      "direct_only_end_ms": 465289,
       "has_combo_or_direct": false,
       "ai_edited": true,
       "ai_note": "🎯 دمج شطري التهجئة للشدة بالكامل واستبعاد السكوت والتلعثمات (+220ms/+180ms)"

@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 PORT = 8765
-BASE_DIR = Path(r"C:\islam")
+BASE_DIR = Path(__file__).resolve().parent
 AUDIO_DIR = BASE_DIR / "assets" / "audio" / "qaida"
 
 def map_time_after_cuts(t, merged_cuts):

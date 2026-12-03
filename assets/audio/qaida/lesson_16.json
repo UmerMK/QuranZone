@@ -141,10 +141,10 @@
       "tahaajji_text": "تهجئة ونطق فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلۡكُبۡرَىٰ",
       "direct_text": "فَإِذَا جَآءَتِ ٱلطَّآمَّةُ ٱلۡكُبۡرَىٰ",
       "single_tap_start_ms": 280865,
-      "single_tap_end_ms": 336800,
-      "tahaajji_sequence_end_ms": 336800,
+      "single_tap_end_ms": 337052,
+      "tahaajji_sequence_end_ms": 337052,
       "direct_only_start_ms": 280865,
-      "direct_only_end_ms": 336800,
+      "direct_only_end_ms": 337052,
       "has_combo_or_direct": false,
       "ai_edited": true,
       "ai_note": "🎯 ضبط نهاية البوكس بدقة واستبعاد 40 ثانية من الحوارات الجانبية في نهاية التسجيل (+220ms)"
